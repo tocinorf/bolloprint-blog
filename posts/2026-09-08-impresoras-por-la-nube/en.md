@@ -1,7 +1,7 @@
 ---
 slug: connect-bambu-lab-printers-cloud
-title: "Connect your Bambu Lab printers to BolloPrint in five minutes"
-description: Nothing to install and no password. You type your Bambu Lab account email, confirm a code and your printers show up on their own, with what they're printing and their whole history.
+title: "Bambu Cloud: all your Bambu Lab printers in one dashboard"
+description: "Link your Bambu Cloud account to BolloPrint with no password and nothing to install, and see what every printer is printing, and its full history, in one place."
 date: 2026-10-12
 updated: 2026-10-16
 tags: [tutorials]

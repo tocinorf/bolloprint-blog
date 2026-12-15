@@ -1,7 +1,7 @@
 ---
 slug: organize-your-3d-printing-catalog
-title: "Od plików STL do produktów w twoim sklepie: jak uporządkować katalog druku 3D"
-description: Dowiedz się, jak uporządkować pliki STL, liczyć koszt każdej części i tworzyć warianty produktów do swojego sklepu z drukiem 3D bez komplikacji.
+title: "Uporządkuj pliki STL i zamień je w produkty"
+description: "Z BolloPrint luźne pliki STL zamienisz w uporządkowany katalog: projekty, części z ich kosztem i produkty z wariantami, gotowe do twojego sklepu z drukiem 3D."
 date: 2026-10-18
 tags: [poradniki]
 cover: 01-portada.webp

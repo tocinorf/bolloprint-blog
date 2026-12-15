@@ -1,7 +1,7 @@
 ---
 slug: connect-printers-local-network-agent
-title: "Connect your printers over your own network: the local agent, step by step"
-description: Bambu Lab, Prusa, Elegoo, Anycubic, FlashForge, Snapmaker, Klipper… A small agent on a computer in your workshop, your whole fleet inside BolloPrint, and no need to touch the router.
+title: "Connect your 3D printers over your own network, no cloud"
+description: "With BolloPrint you connect Prusa, Klipper, Elegoo, Anycubic and Bambu Lab (in LAN mode) over your local network, without Bambu Cloud: every print and its camera in one dashboard."
 date: 2026-10-12
 updated: 2026-10-16
 tags: [tutorials]

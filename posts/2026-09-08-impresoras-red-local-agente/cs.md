@@ -1,7 +1,7 @@
 ---
 slug: connect-printers-local-network-agent
-title: "Připojte tiskárny přes vlastní síť: místní agent krok za krokem"
-description: Bambu Lab, Prusa, Elegoo, Anycubic, FlashForge, Snapmaker, Klipper… Malý agent na počítači v dílně, celá vaše flotila v BolloPrint a žádné zásahy do routeru.
+title: "Připojte 3D tiskárny přes svou síť, bez cloudu"
+description: "S BolloPrint připojíte Prusu, Klipper, Elegoo, Anycubic i Bambu Lab (v režimu LAN) přes místní síť, bez Bambu Cloud: každý tisk a jeho kamera na jednom panelu."
 date: 2026-10-12
 updated: 2026-10-16
 tags: [návody]

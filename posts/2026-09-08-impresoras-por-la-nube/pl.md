@@ -1,7 +1,7 @@
 ---
 slug: connect-bambu-lab-printers-cloud
-title: "Podłącz drukarki Bambu Lab do BolloPrint w pięć minut"
-description: Bez instalowania czegokolwiek i bez hasła. Wpisujesz e-mail swojego konta Bambu Lab, potwierdzasz kod, a drukarki pojawiają się same — z tym, co właśnie drukują, i z całą swoją historią.
+title: "Bambu Cloud: wszystkie drukarki Bambu Lab w jednym panelu"
+description: "Połącz konto Bambu Cloud z BolloPrint bez hasła i bez instalowania czegokolwiek i zobacz w jednym miejscu, co drukuje każda drukarka, wraz z całą jej historią."
 date: 2026-10-12
 updated: 2026-10-16
 tags: [poradniki]

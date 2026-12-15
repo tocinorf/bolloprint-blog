@@ -1,7 +1,7 @@
 ---
 slug: organize-your-3d-printing-catalog
-title: "Van STL-bestanden naar producten in je winkel: zo organiseer je je 3D-printcatalogus"
-description: Leer hoe je je STL-bestanden structureert, de kosten per onderdeel berekent en productvarianten maakt voor je 3D-printwinkel, zonder gedoe.
+title: "Organiseer je STL-bestanden en maak er producten van"
+description: "Met BolloPrint ga je van losse STL-bestanden naar een overzichtelijke catalogus: ontwerpen, onderdelen met hun kosten en producten met varianten, klaar voor je 3D-printwinkel."
 date: 2026-10-18
 tags: [handleidingen]
 cover: 01-portada.webp

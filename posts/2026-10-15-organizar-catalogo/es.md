@@ -1,7 +1,7 @@
 ---
 slug: organize-your-3d-printing-catalog
-title: "De archivos STL a productos en tu tienda: cómo organizar tu catálogo de impresión 3D"
-description: Aprende a estructurar tus archivos STL, calcular costes por pieza y crear variantes de productos para tu tienda de impresión 3D sin complicaciones.
+title: "Organiza tus archivos STL y conviértelos en productos"
+description: "Con BolloPrint pasas de STL sueltos a un catálogo ordenado: diseños, piezas con su coste y productos con variantes, listos para tu tienda de impresión 3D."
 date: 2026-10-18
 tags: [tutoriales]
 cover: 01-portada.webp

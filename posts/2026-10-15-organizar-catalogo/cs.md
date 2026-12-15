@@ -1,7 +1,7 @@
 ---
 slug: organize-your-3d-printing-catalog
-title: "Od souborů STL k produktům ve vašem obchodě: jak uspořádat katalog 3D tisku"
-description: Naučte se uspořádat soubory STL, spočítat náklady na díl a vytvářet varianty produktů pro svůj obchod s 3D tiskem bez komplikací.
+title: "Uspořádejte soubory STL a udělejte z nich produkty"
+description: "S BolloPrint z roztroušených souborů STL uděláte přehledný katalog: návrhy, díly s jejich náklady a produkty s variantami, připravené pro váš obchod s 3D tiskem."
 date: 2026-10-18
 tags: [návody]
 cover: 01-portada.webp

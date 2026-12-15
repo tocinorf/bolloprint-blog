@@ -1,7 +1,7 @@
 ---
 slug: organize-your-3d-printing-catalog
-title: "Von STL-Dateien zu Produkten in deinem Shop: So organisierst du deinen 3D-Druck-Katalog"
-description: So strukturierst du deine STL-Dateien, berechnest die Kosten pro Stück und legst Produktvarianten für deinen 3D-Druck-Shop an, ganz ohne Chaos.
+title: "Ordne deine STL-Dateien und mach daraus Produkte"
+description: "Mit BolloPrint wird aus losen STL-Dateien ein geordneter Katalog: Designs, Teile mit ihren Kosten und Produkte mit Varianten, bereit für deinen 3D-Druck-Shop."
 date: 2026-10-18
 tags: [anleitungen]
 cover: 01-portada.webp

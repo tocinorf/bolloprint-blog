@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "Neuigkeiten: BolloPrint geht auf den Markt! Verkaufe vor Ort, kassiere und behalte deinen Laden im Griff"
-description: "Die wichtigsten Verbesserungen aus der zweiten Novemberwoche 2026: Kasse und Events für deine Maker-Messen und Märkte, Dienstleistungen und Material im Verkauf, Zahlungen und Kassenbuch – und ein Bestand, der sich endlich von selbst aktualisiert."
+title: "Neu: verkaufe im Laden und auf Maker-Events"
+description: "Neu im November: Kasse für Maker-Märkte, Dienstleistungen und Material im Verkauf, Zahlungen mit Kassenbuch und ein Bestand, der sich selbst abgleicht."
 date: 2026-11-16
 tags: [neuigkeiten]
 cover: 01-bollo-feria.jpg

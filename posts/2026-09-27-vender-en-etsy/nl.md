@@ -1,7 +1,7 @@
 ---
 slug: sell-on-etsy-with-bolloprint
-title: "Verkopen op Etsy vanuit BolloPrint: zo bespaar je tijd door je verkoop te automatiseren"
-description: Koppel je winkel, synchroniseer je catalogus in beide richtingen en ontvang de bestellingen kant-en-klaar in Productie. Een snelle gids om het vandaag nog werkend te krijgen.
+title: "Verkopen op Etsy, alles gesynchroniseerd"
+description: "Koppel je Etsy-winkel, synchroniseer je catalogus in beide richtingen en ontvang bestellingen klaar in Productie. Automatiseer Etsy vandaag nog."
 date: 2026-09-27
 updated: 2026-10-16
 tags: [handleidingen]

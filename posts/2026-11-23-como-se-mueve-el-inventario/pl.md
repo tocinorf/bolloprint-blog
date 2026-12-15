@@ -1,7 +1,7 @@
 ---
 slug: how-your-inventory-keeps-itself-up-to-date
-title: "Automatyczny stan magazynowy: tak Twój magazyn sam dopasowuje się do sprzedaży"
-description: Sprzedajesz figurkę, szpulę filamentu albo jedziesz na wydarzenie maker, a Twój magazyn sam pozostaje aktualny. Pokazujemy, co BolloPrint robi z Twoim stanem w każdej sytuacji.
+title: "Magazyn, który aktualizuje się sam"
+description: "Sprzedajesz figurkę lub szpulę albo jedziesz na wydarzenie maker, a Twój magazyn sam pozostaje aktualny. Tak robi to BolloPrint w każdej sytuacji."
 date: 2026-11-23
 tags: [poradniki]
 cover: 08-stock-del-pedido-en.png

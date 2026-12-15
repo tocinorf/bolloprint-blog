@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "Novità: BolloPrint va in fiera! Vendi di persona, incassa e gestisci il tuo negozio fisico"
-description: "I miglioramenti più importanti della seconda settimana di novembre 2026: punto vendita ed eventi per le tue fiere maker e i mercatini, servizi e materiale in vendita, incassi e giornale di cassa, e uno stock che finalmente si aggiorna da solo."
+title: "Novità: vendi in negozio e agli eventi maker"
+description: "Novità di novembre: punto vendita per fiere maker, servizi e materiale in vendita, incassi, giornale di cassa e stock che si sincronizza da solo."
 date: 2026-11-16
 tags: [novita]
 cover: 01-bollo-feria.jpg

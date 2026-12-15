@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "Kolik doopravdy stojí vytištěný díl (a jak to jednoduše spočítat)"
-description: Díl za 1,60 € filamentu vás ve skutečnosti stojí 9,36 €. Ukážeme vám, jak rozpočítat výdaje dílny do hodin tisku, aby je BolloPrint sám uplatnil u každého dílu.
+title: "Kolik doopravdy stojí 3D tištěný díl"
+description: "Díl za 1,60 € filamentu vás ve skutečnosti stojí 9,36 €. Takhle se výdaje dílny rozpočítají do hodin tisku. BolloPrint to spočítá sám."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [návody]

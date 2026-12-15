@@ -1,7 +1,7 @@
 ---
 slug: getting-started-with-bolloprint
-title: Je eerste minuten in BolloPrint
-description: Je registreert je, komt in het dashboard… en nu? Een assistent van een minuut, de Eerste stappen op Start en de rondleiding, zodat je niets hoeft te raden.
+title: "Eerste stappen: wat te doen na je registratie"
+description: "Je registreert je, komt in het dashboard… en nu? Een assistent van een minuut, de Eerste stappen op Start en een rondleiding: je hoeft niets te raden."
 date: 2026-09-20
 updated: 2026-10-16
 tags: [handleidingen]

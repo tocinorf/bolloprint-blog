@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "Nowości: BolloPrint jedzie na targi! Sprzedawaj osobiście, przyjmuj płatności i prowadź swój sklep stacjonarny"
-description: "Najważniejsze ulepszenia z drugiego tygodnia listopada 2026: punkt sprzedaży i wydarzenia na targi maker i jarmarki, usługi i materiały na sprzedaż, płatności i dziennik kasowy oraz stan magazynowy, który wreszcie aktualizuje się sam."
+title: "Nowości: sprzedawaj w sklepie i na targach maker"
+description: "Nowości listopada: punkt sprzedaży na targi maker, usługi i materiały na sprzedaż, płatności z dziennikiem kasowym i magazyn, który sam się aktualizuje."
 date: 2026-11-16
 tags: [nowości]
 cover: 01-bollo-feria.jpg

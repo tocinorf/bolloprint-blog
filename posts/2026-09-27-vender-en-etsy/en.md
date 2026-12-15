@@ -1,7 +1,7 @@
 ---
 slug: sell-on-etsy-with-bolloprint
-title: "Selling on Etsy from BolloPrint: how to start saving time by automating your sales"
-description: Connect your store, sync your catalogue both ways and get your orders ready and waiting in Production. A quick guide to leaving it up and running today.
+title: "Selling on Etsy: orders and catalogue in sync"
+description: "Connect your Etsy shop, sync your catalogue both ways and get orders already created in Production. Automate your Etsy sales today."
 date: 2026-09-27
 updated: 2026-10-16
 tags: [tutorials]

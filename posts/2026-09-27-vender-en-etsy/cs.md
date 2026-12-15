@@ -1,7 +1,7 @@
 ---
 slug: sell-on-etsy-with-bolloprint
-title: "Prodej na Etsy z BolloPrint: jak začít šetřit čas automatizací prodejů"
-description: Propojte obchod, synchronizujte katalog oběma směry a přijímejte objednávky rovnou připravené ve Výrobě. Rychlý průvodce, jak to rozběhnout ještě dnes.
+title: "Prodej na Etsy: objednávky a katalog synchronně"
+description: "Propojte obchod na Etsy, synchronizujte katalog oběma směry a přijímejte objednávky rovnou vytvořené ve Výrobě. Automatizujte prodej na Etsy ještě dnes."
 date: 2026-09-27
 updated: 2026-10-16
 tags: [návody]

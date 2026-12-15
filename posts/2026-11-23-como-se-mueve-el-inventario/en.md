@@ -1,7 +1,7 @@
 ---
 slug: how-your-inventory-keeps-itself-up-to-date
-title: "Automatic stock: how your inventory adjusts itself as you sell"
-description: You sell a figure or a spool of filament, or you head off to a maker event, and your inventory keeps itself up to date. Here's what BolloPrint does with your stock in each situation.
+title: "Inventory that adjusts itself automatically"
+description: "You sell a figure or a spool, or head off to a maker event, and your inventory stays up to date on its own. Here's how BolloPrint handles each case."
 date: 2026-11-23
 tags: [tutorials]
 cover: 08-stock-del-pedido-en.png

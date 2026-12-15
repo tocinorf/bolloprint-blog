@@ -1,7 +1,7 @@
 ---
 slug: filament-inventory-from-a-photo
-title: "Manage your inventory with your phone's camera: how to add filaments and resins in BolloPrint"
-description: Take photos of the labels on your spools and resin bottles and BolloPrint adds them to your inventory. Here's how it works, step by step.
+title: "Add filament and resin to inventory by photo"
+description: "Take photos of the labels on your spools and resin bottles and BolloPrint adds them to your inventory. Here's how it works, step by step."
 date: 2026-11-23
 tags: [tutorials]
 cover: 03-camara-etiquetas-en-marco.webp

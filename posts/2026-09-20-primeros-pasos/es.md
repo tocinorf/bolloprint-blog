@@ -1,7 +1,7 @@
 ---
 slug: getting-started-with-bolloprint
-title: Tus primeros minutos en BolloPrint
-description: Te registras, entras al panel… ¿y ahora qué? Un asistente de un minuto, los Primeros pasos del Inicio y el recorrido guiado, para que no tengas que adivinar nada.
+title: "Primeros pasos: qué hacer al registrarte"
+description: "Te registras, entras al panel… ¿y ahora qué? Un asistente de un minuto, los Primeros pasos del Inicio y un recorrido guiado para no adivinar nada."
 date: 2026-09-20
 updated: 2026-10-16
 tags: [tutoriales]

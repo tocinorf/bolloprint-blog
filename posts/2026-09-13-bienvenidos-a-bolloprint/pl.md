@@ -1,7 +1,7 @@
 ---
 slug: welcome-to-bolloprint-3d-printing-management
-title: "Witaj w BolloPrint: dlaczego powstaliśmy i czym się tu zajmujemy"
-description: Powstaliśmy z własnego problemu — warsztatu druku 3D, który tonął w karteczkach, ręcznym wrzucaniu ofert na Etsy i zagubionych plikach .stl. Oto, co zbudowaliśmy, i to, co znajdziesz na tym blogu.
+title: "Witaj: dlaczego powstaliśmy i co robimy"
+description: "Byliśmy małym warsztatem druku 3D tonącym w karteczkach, ręcznym wrzucaniu ofert na Etsy i zagubionych STL. Oto, co zbudowaliśmy, by to rozwiązać."
 date: 2026-09-13
 updated: 2026-10-16
 tags: [nowości]

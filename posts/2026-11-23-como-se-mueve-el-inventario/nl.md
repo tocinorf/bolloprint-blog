@@ -1,7 +1,7 @@
 ---
 slug: how-your-inventory-keeps-itself-up-to-date
-title: "Automatische voorraad: zo past je voorraad zich vanzelf aan bij je verkopen"
-description: Je verkoopt een figuur, een spoel filament of je gaat naar een maker-evenement, en je voorraad blijft vanzelf bij. We vertellen wat BolloPrint in elke situatie met je voorraad doet.
+title: "Een voorraad die zichzelf bijwerkt"
+description: "Je verkoopt een figuur of een spoel, of gaat naar een maker-evenement, en je voorraad blijft vanzelf bij. Zo doet BolloPrint het in elke situatie."
 date: 2026-11-23
 tags: [handleidingen]
 cover: 08-stock-del-pedido-en.png

@@ -1,7 +1,7 @@
 ---
 slug: how-your-inventory-keeps-itself-up-to-date
-title: "Automatischer Bestand: So passt sich dein Materialbestand mit jedem Verkauf von selbst an"
-description: Du verkaufst eine Figur, eine Filamentspule oder fährst zu einem Maker-Event, und dein Bestand bleibt von selbst aktuell. Wir zeigen dir, was BolloPrint in jeder Situation mit deinem Bestand macht.
+title: "Ein Bestand, der sich von selbst anpasst"
+description: "Du verkaufst eine Figur oder Spule oder fährst zu einem Maker-Event, und dein Bestand bleibt von selbst aktuell. So macht es BolloPrint in jedem Fall."
 date: 2026-11-23
 tags: [anleitungen]
 cover: 08-stock-del-pedido-en.png

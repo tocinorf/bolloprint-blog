@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "Wat een geprint onderdeel je echt kost (en hoe je dat zonder gedoe berekent)"
-description: Dat onderdeel met € 1,60 aan filament kost je € 9,36. We laten je zien hoe je de kosten van je werkplaats over je printuren verdeelt, zodat BolloPrint ze vanzelf bij elk onderdeel optelt.
+title: "Wat een 3D-geprint onderdeel je echt kost"
+description: "Een onderdeel met € 1,60 aan filament kost je eigenlijk € 9,36. Zo verdeel je de werkplaatskosten over je printuren. BolloPrint rekent het zelf uit."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [handleidingen]

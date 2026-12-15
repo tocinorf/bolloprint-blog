@@ -1,7 +1,7 @@
 ---
 slug: whats-new-september-november-2026
-title: "BolloPrint gets an update! What's new to help you run your 3D printing workshop"
-description: "Everything new in BolloPrint from 14 September to 3 November 2026: from the local agent without containers to legal invoices and the brand-new Finance."
+title: "Autumn update: e-invoicing and more"
+description: "What's new from 14 September to 3 November 2026: the local agent without containers, legal invoices and the brand-new Finance."
 date: 2026-11-03
 tags: [news]
 cover: 01-bollo.webp

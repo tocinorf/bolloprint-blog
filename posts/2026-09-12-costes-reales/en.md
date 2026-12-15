@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "What a printed piece really costs you (and how to work it out simply)"
-description: That piece with €1.60 of filament actually costs you €9.36. We show you how to spread your workshop's expenses across your print hours so that BolloPrint applies it to every piece automatically.
+title: "What a 3D printed piece really costs"
+description: "A piece with €1.60 of filament actually costs you €9.36. Here's how to spread workshop costs across your print hours. BolloPrint works it out for you."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [tutorials]

@@ -1,7 +1,7 @@
 ---
 slug: welcome-to-bolloprint-3d-printing-management
-title: "Bienvenidos a BolloPrint: por qué nacemos y qué hacemos aquí"
-description: Nacimos de un problema propio, el de un taller de impresión 3D ahogado entre notitas, subidas a mano a Etsy y archivos .stl perdidos. Esto es lo que hemos construido y lo que vas a encontrar en este blog.
+title: "Bienvenidos: por qué nacemos y qué hacemos"
+description: "Éramos un pequeño taller de impresión 3D ahogado entre notitas, subidas a mano a Etsy y STL perdidos. Esto es lo que hemos construido para resolverlo."
 date: 2026-09-13
 updated: 2026-10-16
 tags: [novedades]

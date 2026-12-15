@@ -1,7 +1,7 @@
 ---
 slug: filament-inventory-from-a-photo
-title: "Gestisci l'inventario con la fotocamera del telefono: così si aggiungono filamenti e resine in BolloPrint"
-description: Fotografa le etichette delle tue bobine e dei flaconi di resina e BolloPrint li aggiunge al tuo inventario. Ti spieghiamo come funziona, passo dopo passo.
+title: "Filamenti e resine in inventario con una foto"
+description: "Fotografa le etichette delle tue bobine e dei flaconi di resina e BolloPrint li aggiunge al tuo inventario. Ecco come funziona, passo dopo passo."
 date: 2026-11-23
 tags: [tutorial]
 cover: 03-camara-etiquetas-en-marco.webp

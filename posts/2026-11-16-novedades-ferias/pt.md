@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "Novidades: a BolloPrint vai à feira! Vende em pessoa, recebe e controla a tua loja física"
-description: "As melhorias mais importantes da segunda semana de novembro de 2026: ponto de venda e eventos para as tuas feiras maker e mercados, serviços e material à venda, recebimentos e diário de caixa, e um stock que finalmente se atualiza sozinho."
+title: "Novidades: vende na tua loja e em eventos maker"
+description: "Novidades de novembro: ponto de venda para feiras maker, serviços e material à venda, recebimentos com diário de caixa e stock que se sincroniza sozinho."
 date: 2026-11-16
 tags: [novidades]
 cover: 01-bollo-feria.jpg

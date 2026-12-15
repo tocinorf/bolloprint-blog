@@ -1,7 +1,7 @@
 ---
 slug: welcome-to-bolloprint-3d-printing-management
-title: "Welcome to BolloPrint: why we exist and what we do here"
-description: We were born out of our own problem — a 3D printing workshop drowning in sticky notes, manual Etsy uploads and lost .stl files. Here's what we've built and what you'll find on this blog.
+title: "Welcome: why we started and what we do"
+description: "We were a small 3D printing workshop drowning in sticky notes, manual Etsy uploads and lost STL files. This is what we built to fix it."
 date: 2026-09-13
 updated: 2026-10-16
 tags: [news]

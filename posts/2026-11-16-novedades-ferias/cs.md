@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "Novinky: BolloPrint vyráží na trhy! Prodávejte osobně, inkasujte a mějte přehled o své kamenné prodejně"
-description: "Nejdůležitější vylepšení z druhého listopadového týdne 2026: pokladna a akce pro vaše maker veletrhy a trhy, služby a materiál na prodej, platby a pokladní deník a sklad, který se konečně aktualizuje sám."
+title: "Novinky: prodávejte v obchodě i na trzích"
+description: "Listopadové novinky: pokladna pro maker trhy, služby a materiál na prodej, platby s pokladním deníkem a sklad, který se synchronizuje sám."
 date: 2026-11-16
 tags: [novinky]
 cover: 01-bollo-feria.jpg

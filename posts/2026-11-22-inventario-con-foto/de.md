@@ -1,7 +1,7 @@
 ---
 slug: filament-inventory-from-a-photo
-title: "Verwalte deinen Materialbestand mit der Handykamera: So fügst du Filamente und Harze in BolloPrint hinzu"
-description: Fotografiere die Etiketten deiner Filamentspulen und Harzflaschen, und BolloPrint fügt sie deinem Materialbestand hinzu. Wir zeigen dir Schritt für Schritt, wie es funktioniert.
+title: "Filamente und Harze per Foto in den Bestand"
+description: "Fotografiere die Etiketten deiner Spulen und Harzflaschen, und BolloPrint fügt sie deinem Materialbestand hinzu. So funktioniert es, Schritt für Schritt."
 date: 2026-11-23
 tags: [anleitungen]
 cover: 03-camara-etiquetas-en-marco.webp

@@ -1,7 +1,7 @@
 ---
 slug: welcome-to-bolloprint-3d-printing-management
-title: "Willkommen bei BolloPrint: warum es uns gibt und was wir hier machen"
-description: Entstanden sind wir aus einem eigenen Problem – einer 3D-Druck-Werkstatt, die in Zetteln, manuellen Etsy-Uploads und verlorenen .stl-Dateien unterging. Das haben wir gebaut, und das findest du in diesem Blog.
+title: "Willkommen: warum es uns gibt und was wir tun"
+description: "Wir waren eine kleine 3D-Druck-Werkstatt voller Zettel, manueller Etsy-Uploads und verlorener STL-Dateien. Das haben wir gebaut, um das zu lösen."
 date: 2026-09-13
 updated: 2026-10-16
 tags: [neuigkeiten]

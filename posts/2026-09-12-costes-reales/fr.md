@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "Ce que coûte vraiment une pièce imprimée (et comment le calculer simplement)"
-description: Cette pièce à 1,60 € de filament vous coûte 9,36 €. Nous vous montrons comment répartir les dépenses de votre atelier sur vos heures d'impression pour que BolloPrint l'applique tout seul à chaque pièce.
+title: "Ce que coûte vraiment une pièce imprimée en 3D"
+description: "Une pièce à 1,60 € de filament vous coûte en réalité 9,36 €. Voici comment répartir les frais de l'atelier par heure d'impression. BolloPrint le calcule."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [tutoriels]

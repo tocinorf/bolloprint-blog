@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "Nieuws: BolloPrint gaat naar de markt! Verkoop persoonlijk, reken af en houd je fysieke winkel bij"
-description: "De belangrijkste verbeteringen uit de tweede week van november 2026: kassa en evenementen voor je makerbeurzen en markten, diensten en materiaal te koop, betalingen en een kasboek, en een voorraad die zichzelf eindelijk bijwerkt."
+title: "Nieuw: verkoop in je winkel en op makerbeurzen"
+description: "Nieuw in november: kassa voor makerbeurzen en markten, diensten en materiaal te koop, betalingen met kasboek en een voorraad die zichzelf bijwerkt."
 date: 2026-11-16
 tags: [nieuws]
 cover: 01-bollo-feria.jpg

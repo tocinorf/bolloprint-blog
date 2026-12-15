@@ -1,7 +1,7 @@
 ---
 slug: filament-inventory-from-a-photo
-title: "Beheer je materiaalvoorraad met de camera van je telefoon: zo voeg je filamenten en harsen toe in BolloPrint"
-description: Maak foto's van de etiketten op je spoelen en harsflessen en BolloPrint zet ze in je materiaalvoorraad. We leggen stap voor stap uit hoe het werkt.
+title: "Filament en hars in je voorraad met een foto"
+description: "Maak foto's van de etiketten op je spoelen en harsflessen en BolloPrint zet ze in je materiaalvoorraad. We leggen stap voor stap uit hoe het werkt."
 date: 2026-11-23
 tags: [handleidingen]
 cover: 03-camara-etiquetas-en-marco.webp

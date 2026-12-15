@@ -1,7 +1,7 @@
 ---
 slug: filament-inventory-from-a-photo
-title: "Zarządzaj magazynem aparatem w telefonie: tak dodasz filamenty i żywice w BolloPrint"
-description: Zrób zdjęcia etykiet swoich szpul i butelek żywicy, a BolloPrint doda je do Twojego magazynu materiałów. Pokazujemy krok po kroku, jak to działa.
+title: "Filamenty i żywice do magazynu jednym zdjęciem"
+description: "Zrób zdjęcia etykiet swoich szpul i butelek żywicy, a BolloPrint doda je do Twojego magazynu materiałów. Pokazujemy krok po kroku, jak to działa."
 date: 2026-11-23
 tags: [poradniki]
 cover: 03-camara-etiquetas-en-marco.webp

@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "Ile naprawdę kosztuje wydrukowana część (i jak to policzyć bez komplikacji)"
-description: Ta część za 1,60 € filamentu kosztuje cię 9,36 €. Pokażemy ci, jak rozłożyć wydatki warsztatu na godziny druku, żeby BolloPrint sam doliczał je do każdej części.
+title: "Ile naprawdę kosztuje część wydrukowana w 3D"
+description: "Część za 1,60 € filamentu kosztuje cię naprawdę 9,36 €. Tak rozkłada się wydatki warsztatu na godziny druku. BolloPrint liczy to sam."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [poradniki]

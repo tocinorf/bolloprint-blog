@@ -1,7 +1,7 @@
 ---
 slug: getting-started-with-bolloprint
-title: Vaše první minuty v BolloPrint
-description: Zaregistrujete se, vstoupíte do aplikace… a co dál? Minutový průvodce úvodním nastavením, První kroky na Úvodu a interaktivní prohlídka, ať nemusíte nic hádat.
+title: "První kroky: co dělat po registraci"
+description: "Zaregistrujete se, vstoupíte do aplikace… a co dál? Minutový průvodce, První kroky na Úvodu a interaktivní prohlídka, ať nemusíte nic hádat."
 date: 2026-09-20
 updated: 2026-10-16
 tags: [návody]

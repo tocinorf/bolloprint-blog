@@ -1,7 +1,7 @@
 ---
 slug: welcome-to-bolloprint-3d-printing-management
-title: "Welkom bij BolloPrint: waarom we zijn begonnen en wat we hier doen"
-description: We zijn ontstaan uit ons eigen probleem, dat van een 3D-printwerkplaats die verdronk in briefjes, handmatige uploads naar Etsy en zoekgeraakte .stl-bestanden. Dit is wat we hebben gebouwd en wat je op deze blog gaat vinden.
+title: "Welkom: waarom we bestaan en wat we doen"
+description: "We waren een kleine 3D-printwerkplaats die verdronk in briefjes, handmatige Etsy-uploads en zoekgeraakte STL's. Dit hebben we gebouwd om dat op te lossen."
 date: 2026-09-13
 updated: 2026-10-16
 tags: [nieuws]

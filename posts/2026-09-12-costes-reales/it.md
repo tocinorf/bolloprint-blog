@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "Quanto costa davvero un pezzo stampato (e come calcolarlo senza complicazioni)"
-description: Quel pezzo da 1,60 € di filamento ti costa 9,36 €. Ti mostriamo come ripartire le spese del tuo laboratorio tra le tue ore di stampa perché BolloPrint lo applichi da solo a ogni pezzo.
+title: "Quanto costa davvero un pezzo stampato in 3D"
+description: "Un pezzo da 1,60 € di filamento ti costa in realtà 9,36 €. Ecco come ripartire le spese del laboratorio per ore di stampa. BolloPrint lo calcola da solo."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [tutorial]

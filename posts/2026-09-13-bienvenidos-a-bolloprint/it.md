@@ -1,7 +1,7 @@
 ---
 slug: welcome-to-bolloprint-3d-printing-management
-title: "Benvenuti su BolloPrint: perché nasciamo e cosa facciamo qui"
-description: Siamo nati da un problema tutto nostro — un laboratorio di stampa 3D sommerso da foglietti, caricamenti manuali su Etsy e file .stl perduti. Ecco cosa abbiamo costruito e cosa troverai in questo blog.
+title: "Benvenuti: perché nasciamo e cosa facciamo"
+description: "Eravamo un piccolo laboratorio di stampa 3D sommerso da foglietti, caricamenti manuali su Etsy e STL perduti. Ecco cosa abbiamo costruito per risolverlo."
 date: 2026-09-13
 updated: 2026-10-16
 tags: [novita]

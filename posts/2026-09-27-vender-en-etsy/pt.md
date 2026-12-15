@@ -1,7 +1,7 @@
 ---
 slug: sell-on-etsy-with-bolloprint
-title: "Vender no Etsy a partir do BolloPrint: como começar a poupar tempo automatizando as tuas vendas"
-description: Liga a tua loja, sincroniza o catálogo nos dois sentidos e recebe as encomendas já montadas em Produção. Guia rápido para deixar tudo a funcionar hoje mesmo.
+title: "Vender no Etsy com tudo sincronizado"
+description: "Liga a tua loja Etsy, sincroniza o catálogo nos dois sentidos e recebe as encomendas já criadas em Produção. Automatiza hoje as tuas vendas no Etsy."
 date: 2026-09-27
 updated: 2026-10-16
 tags: [tutoriais]

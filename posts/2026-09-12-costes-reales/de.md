@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "Was ein gedrucktes Teil wirklich kostet (und wie du es einfach berechnest)"
-description: Das Teil mit 1,60 € Filament kostet dich 9,36 €. Wir zeigen dir, wie du die Ausgaben deiner Werkstatt auf deine Druckstunden verteilst, damit BolloPrint das automatisch auf jedes Teil anwendet.
+title: "Was ein 3D-gedrucktes Teil wirklich kostet"
+description: "Ein Teil mit 1,60 € Filament kostet dich in Wahrheit 9,36 €. So verteilst du die Werkstattkosten auf die Druckstunden. BolloPrint rechnet es selbst."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [anleitungen]

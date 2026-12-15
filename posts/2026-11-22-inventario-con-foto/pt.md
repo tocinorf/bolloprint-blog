@@ -1,7 +1,7 @@
 ---
 slug: filament-inventory-from-a-photo
-title: "Gere o inventário com a câmara do teu telemóvel: assim se adicionam filamentos e resinas na BolloPrint"
-description: Tira fotos às etiquetas das tuas bobinas e frascos de resina e a BolloPrint adiciona-os ao teu inventário. Contamos-te como funciona, passo a passo.
+title: "Filamentos e resinas no inventário com uma foto"
+description: "Tira fotos às etiquetas das tuas bobinas e frascos de resina e a BolloPrint adiciona-os ao teu inventário. Contamos-te como funciona, passo a passo."
 date: 2026-11-23
 tags: [tutoriais]
 cover: 03-camara-etiquetas-en-marco.webp

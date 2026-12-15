@@ -1,7 +1,7 @@
 ---
 slug: how-your-inventory-keeps-itself-up-to-date
-title: "Automatický sklad: takhle se váš sklad sám upravuje podle prodejů"
-description: Prodáte figurku, cívku filamentu nebo vyrazíte na akci pro makery a váš sklad zůstane aktuální sám. Ukážeme vám, co BolloPrint s vaší zásobou v každé situaci dělá.
+title: "Sklad, který se upravuje sám"
+description: "Prodáte figurku nebo cívku či vyrazíte na akci pro makery a váš sklad zůstane aktuální sám. Ukážeme, co BolloPrint dělá v každé situaci."
 date: 2026-11-23
 tags: [návody]
 cover: 08-stock-del-pedido-en.png

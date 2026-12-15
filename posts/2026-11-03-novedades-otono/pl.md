@@ -1,7 +1,7 @@
 ---
 slug: whats-new-september-november-2026
-title: "BolloPrint się zmienia! Nowości, które pomagają w Twoim warsztacie druku 3D"
-description: "Wszystkie nowości w BolloPrint od 14 września do 3 listopada 2026: od agenta lokalnego bez kontenerów po faktury zgodne z prawem i zupełnie nowe Finanse."
+title: "Jesienne nowości: e-faktury i więcej"
+description: "Nowości od 14 września do 3 listopada 2026: agent lokalny bez kontenerów, faktury zgodne z prawem i zupełnie nowe Finanse."
 date: 2026-11-03
 tags: [nowości]
 cover: 01-bollo.webp

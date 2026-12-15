@@ -1,7 +1,7 @@
 ---
 slug: how-your-inventory-keeps-itself-up-to-date
-title: "Stock automatique : votre inventaire s'ajuste tout seul avec vos ventes"
-description: Vous vendez une figurine, une bobine de filament ou vous partez sur un salon maker, et votre inventaire reste à jour tout seul. On vous explique ce que fait BolloPrint de votre stock dans chaque situation.
+title: "Un inventaire qui s'ajuste automatiquement"
+description: "Vous vendez une figurine, une bobine ou partez sur un salon maker, et votre inventaire reste à jour tout seul. Voici ce que fait BolloPrint."
 date: 2026-11-23
 tags: [tutoriels]
 cover: 08-stock-del-pedido-en.png

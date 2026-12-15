@@ -1,7 +1,7 @@
 ---
 slug: how-your-inventory-keeps-itself-up-to-date
-title: "Stock automatico: così il tuo inventario si aggiorna da solo con le vendite"
-description: Vendi una statuina, una bobina di filamento o parti per un evento maker, e il tuo inventario resta aggiornato da solo. Ti spieghiamo cosa fa BolloPrint con il tuo stock in ogni situazione.
+title: "Un inventario che si aggiorna da solo"
+description: "Vendi una statuina, una bobina o parti per un evento maker, e il tuo inventario resta aggiornato da solo. Ecco cosa fa BolloPrint in ogni caso."
 date: 2026-11-23
 tags: [tutorial]
 cover: 08-stock-del-pedido-en.png

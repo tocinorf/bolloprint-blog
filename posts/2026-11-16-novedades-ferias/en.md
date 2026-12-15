@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "What's new: BolloPrint goes to market! Sell in person, take payments and run your physical shop"
-description: "The biggest improvements from the second week of November 2026: point of sale and events for your maker markets, services and material for sale, payments and a cash book, and stock that finally updates itself."
+title: "What's new: sell in-shop and at maker events"
+description: "New in November: point of sale for maker markets, services and material for sale, payments with a cash book and stock that syncs itself."
 date: 2026-11-16
 tags: [news]
 cover: 01-bollo-feria.jpg

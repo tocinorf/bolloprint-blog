@@ -1,7 +1,7 @@
 ---
 slug: whats-new-september-november-2026
-title: "BolloPrint is vernieuwd! Het nieuws dat je helpt in je 3D-printwerkplaats"
-description: "Alles wat er nieuw is in BolloPrint van 14 september tot 3 november 2026: van de lokale agent zonder containers tot wettelijke facturen en het gloednieuwe Financiën."
+title: "Herfstnieuws: e-facturen en meer"
+description: "Nieuw van 14 september tot 3 november 2026: de lokale agent zonder containers, wettelijke facturen en het gloednieuwe Financiën."
 date: 2026-11-03
 tags: [nieuws]
 cover: 01-bollo.webp

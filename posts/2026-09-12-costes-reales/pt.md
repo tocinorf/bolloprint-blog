@@ -1,7 +1,7 @@
 ---
 slug: calculate-your-3d-printing-costs
-title: "Quanto custa realmente uma peça impressa (e como calculá-lo sem complicações)"
-description: Essa peça de 1,60 € de filamento custa-te 9,36 €. Mostramos-te como repartir as despesas da tua oficina pelas tuas horas de impressão para que o BolloPrint o aplique sozinho a cada peça.
+title: "Quanto custa realmente uma peça impressa em 3D"
+description: "Uma peça de 1,60 € de filamento custa-te na verdade 9,36 €. Assim se repartem as despesas da oficina por horas de impressão. O BolloPrint calcula sozinho."
 date: 2026-10-15
 updated: 2026-10-16
 tags: [tutoriais]

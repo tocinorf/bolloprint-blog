@@ -1,7 +1,7 @@
 ---
 slug: welcome-to-bolloprint-3d-printing-management
-title: "Vítejte v BolloPrint: proč vznikáme a co tu děláme"
-description: Vznikli jsme z vlastního problému – z dílny na 3D tisk, která se topila v lístečcích, ručním nahrávání na Etsy a ztracených souborech .stl. Tohle jsme postavili a tohle najdete na tomto blogu.
+title: "Vítejte: proč vznikáme a co děláme"
+description: "Byli jsme malá dílna na 3D tisk, která se topila v lístečcích, ručním nahrávání na Etsy a ztracených STL. Tohle jsme postavili, abychom to vyřešili."
 date: 2026-09-13
 updated: 2026-10-16
 tags: [novinky]

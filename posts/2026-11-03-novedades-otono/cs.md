@@ -1,7 +1,7 @@
 ---
 slug: whats-new-september-november-2026
-title: "BolloPrint se zlepšuje! Novinky, které vám pomohou ve vaší dílně 3D tisku"
-description: "Všechny novinky v BolloPrint od 14. září do 3. listopadu 2026: od místního agenta bez kontejnerů po právně platné faktury a zcela nové Finance."
+title: "Podzimní novinky: e-faktury a další"
+description: "Novinky od 14. září do 3. listopadu 2026: místní agent bez kontejnerů, právně platné faktury a zcela nové Finance."
 date: 2026-11-03
 tags: [novinky]
 cover: 01-bollo.webp

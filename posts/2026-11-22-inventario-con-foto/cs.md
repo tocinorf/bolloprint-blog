@@ -1,7 +1,7 @@
 ---
 slug: filament-inventory-from-a-photo
-title: "Spravujte sklad fotoaparátem v mobilu: takhle se v BolloPrintu přidávají filamenty a pryskyřice"
-description: Vyfoťte štítky svých cívek a lahví s pryskyřicí a BolloPrint je přidá do vašeho skladu. Krok za krokem vám ukážeme, jak to funguje.
+title: "Filamenty a pryskyřice do skladu jednou fotkou"
+description: "Vyfoťte štítky svých cívek a lahví s pryskyřicí a BolloPrint je přidá do vašeho skladu. Krok za krokem vám ukážeme, jak to funguje."
 date: 2026-11-23
 tags: [návody]
 cover: 03-camara-etiquetas-en-marco.webp

@@ -1,7 +1,7 @@
 ---
 slug: whats-new-november-2026
-title: "Nouveautés : BolloPrint part en salon ! Vendez en personne, encaissez et gérez votre boutique physique"
-description: "Les améliorations phares de la deuxième semaine de novembre 2026 : point de vente et événements pour vos salons et marchés, services et matériel à la vente, encaissements et journal de caisse, et un stock qui se met enfin à jour tout seul."
+title: "Nouveautés : vendez en boutique et en salon"
+description: "Nouveautés de novembre : point de vente pour vos salons, services et matériel à la vente, encaissements, journal de caisse et stock synchronisé tout seul."
 date: 2026-11-16
 tags: [nouveautes]
 cover: 01-bollo-feria.jpg

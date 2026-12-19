@@ -87,7 +87,7 @@ TrueNAS downloads the agent and starts it. A minute later it shows up under
 2. The page says the agent doesn't belong to any workshop yet and shows an
    eight-character **code**. Press **Link with BolloPrint**.
 
-![The agent's page on TrueNAS, not linked yet, with its code and the Link with BolloPrint button](/blog/media/2026-11-03-truenas-agent/05-agent-page.png)
+![The agent's page on TrueNAS, not linked yet, with its code and the Link with BolloPrint button](/blog/media/2026-11-03-truenas-agent/05-agent-page.png "60%")
 
 3. BolloPrint opens. Sign in if you aren't already, and pick the workshop you're
    adding it to.
@@ -95,12 +95,12 @@ TrueNAS downloads the agent and starts it. A minute later it shows up under
    **the same code** the agent's page showed, give the agent a name and press
    **Add to workshop**.
 
-<!-- SCREENSHOT 06-bolloprint-add-agent.png: BolloPrint (English UI), the «Add an agent to <workshop>» screen — Device «truenas · TrueNAS», the code, the Agent name field and the Add to workshop button. -->
+![BolloPrint asking to add the agent: the device, truenas · TrueNAS, the same code as the agent's page, the agent's name and Add to workshop](/blog/media/2026-11-03-truenas-agent/06-bolloprint-add-agent.png "60%")
 
 That's it. Back in **Settings → Printers → Local agent**, the new agent shows the
 TrueNAS logo and **Online**, and its page now says it's linked to your workshop.
 
-<!-- SCREENSHOT 07-bolloprint-agent-online.png: BolloPrint (English UI), Settings → Printers → Local agent — the TrueNAS agent in the list, Online, with its version. -->
+![The TrueNAS agent Online in BolloPrint's Local agent tab, with the TrueNAS logo and its version](/blog/media/2026-11-03-truenas-agent/07-bolloprint-agent-online.png "75%")
 
 :::warning Only confirm what you just started
 If you ever get a link to "add an agent" that you didn't ask for, close it. An

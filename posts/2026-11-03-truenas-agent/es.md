@@ -88,7 +88,7 @@ TrueNAS descarga el agente y lo arranca. En un minuto aparece en
 2. La página dice que el agente todavía no pertenece a ningún taller y enseña un
    **código** de ocho caracteres. Pulsa **Vincular con BolloPrint**.
 
-![La página del agente en TrueNAS, aún sin vincular, con su código y el botón Vincular con BolloPrint](/blog/media/2026-11-03-truenas-agent/05-agent-page.png)
+![La página del agente en TrueNAS, aún sin vincular, con su código y el botón Vincular con BolloPrint](/blog/media/2026-11-03-truenas-agent/05-agent-page.png "60%")
 
 3. Se abre BolloPrint. Inicia sesión si no la tienes iniciada y elige el taller
    al que lo añades.
@@ -96,13 +96,13 @@ TrueNAS descarga el agente y lo arranca. En un minuto aparece en
    es **el mismo código** que salía en la página del agente, ponle un nombre al
    agente y pulsa **Añadir al taller**.
 
-<!-- SCREENSHOT 06-bolloprint-add-agent.png: BolloPrint (English UI), the «Add an agent to <workshop>» screen — Device «truenas · TrueNAS», the code, the Agent name field and the Add to workshop button. -->
+![BolloPrint pide confirmar el agente: el equipo, truenas · TrueNAS, el mismo código que la página del agente, el nombre del agente y Añadir al taller](/blog/media/2026-11-03-truenas-agent/06-bolloprint-add-agent.png "60%")
 
 Ya está. De vuelta en **Configuración → Impresoras → Agente local**, el agente
 nuevo sale con el logo de TrueNAS y **En línea**, y su página ahora dice que está
 vinculado a tu taller.
 
-<!-- SCREENSHOT 07-bolloprint-agent-online.png: BolloPrint (English UI), Settings → Printers → Local agent — the TrueNAS agent in the list, Online, with its version. -->
+![El agente de TrueNAS En línea en la pestaña Agente local de BolloPrint, con el logo de TrueNAS y su versión](/blog/media/2026-11-03-truenas-agent/07-bolloprint-agent-online.png "75%")
 
 :::warning Confirma solo lo que acabas de pulsar tú
 Si alguna vez te llega un enlace para «añadir un agente» que no has pedido,

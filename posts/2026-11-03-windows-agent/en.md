@@ -106,8 +106,7 @@ with BolloPrint**.
 BolloPrint opens. Sign in with the owner's account if you aren't already. If you
 own more than one workshop, it asks **which workshop** to add the agent to.
 
-<!-- SCREENSHOT: 06-choose-workshop.png — bolloprint.com (English) «Add an agent to your workshop» asking which workshop to add it to, with two workshops listed. Only if the account owns more than one; otherwise drop this image. -->
-<!-- PENDING (uncomment when the screenshot exists): ![Choosing which workshop to add the agent to](/blog/media/2026-11-03-windows-agent/06-choose-workshop.png "75%") -->
+![Choosing which workshop to add the agent to](/blog/media/2026-11-03-windows-agent/06-choose-workshop.png "60%")
 
 Then you see the confirmation: your PC's name and a **code**. Check it's the
 same code as on the agent's page, give the agent a name you'll recognise (where

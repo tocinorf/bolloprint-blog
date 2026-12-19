@@ -108,8 +108,7 @@ Se abre BolloPrint. Inicia sesión con la cuenta del dueño si no la tenías
 abierta. Si eres dueño de más de un taller, te pregunta **¿A qué taller lo
 añades?**
 
-<!-- SCREENSHOT: 06-choose-workshop.png — bolloprint.com (English) «Add an agent to your workshop» asking which workshop to add it to, with two workshops listed. Only if the account owns more than one; otherwise drop this image. -->
-<!-- PENDING (uncomment when the screenshot exists): ![Elegir a qué taller se añade el agente](/blog/media/2026-11-03-windows-agent/06-choose-workshop.png "75%") -->
+![Elegir a qué taller se añade el agente](/blog/media/2026-11-03-windows-agent/06-choose-workshop.png "60%")
 
 Luego ves la confirmación: el nombre de tu PC y un **código**. Comprueba que es
 el mismo código que el de la página del agente, ponle al agente un nombre que

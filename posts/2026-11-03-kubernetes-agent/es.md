@@ -74,6 +74,15 @@ Guárdalo como `bolloprint-agent.yaml` y aplícalo:
 kubectl apply -f bolloprint-agent.yaml
 ```
 
+Responde con una línea por cada pieza que crea. La última solo sale si marcaste
+el volumen persistente:
+
+```
+secret/bolloprint-agent created
+deployment.apps/bolloprint-agent created
+persistentvolumeclaim/bolloprint-agent created
+```
+
 El manifiesto no lleva namespace, así que se crea en el que tengas activo. Si lo
 prefieres aparte:
 
@@ -92,15 +101,17 @@ kubectl get pods -l app=bolloprint-agent
 kubectl logs deployment/bolloprint-agent --tail 50
 ```
 
-<!-- SCREENSHOT: 03-kubectl.png — a terminal (dark) showing `kubectl apply -f bolloprint-agent.yaml` creating secret/deployment(/persistentvolumeclaim) and `kubectl get pods -l app=bolloprint-agent` with the pod Running. Needs a real cluster (k3s is enough). -->
-<!-- PENDING (uncomment when the screenshot exists): ![kubectl aplicando el manifiesto y el pod del agente en Running](/blog/media/2026-11-03-kubernetes-agent/03-kubectl.png) -->
+Cuando va bien, `kubectl get pods` enseña el pod del agente en **Running** (el
+final de su nombre cambia en cada clúster):
+
+```
+NAME                                READY   STATUS    RESTARTS   AGE
+bolloprint-agent-6f9c8d7b5c-q2xkm   1/1     Running   0          45s
+```
 
 Un pod que se queda en **Pending** es casi siempre el volumen persistente sin
 StorageClass por defecto. Copia el manifiesto otra vez sin la casilla marcada, o
 crea la StorageClass.
-
-<!-- SCREENSHOT: 04-online.png — BolloPrint (English UI, dark theme), Settings → Printers → Local agent: an agent with the Kubernetes logo Online, with the node's name and its version. Needs that real cluster connected to the dev workshop. -->
-<!-- PENDING (uncomment when the screenshot exists): ![El agente de Kubernetes En línea en BolloPrint](/blog/media/2026-11-03-kubernetes-agent/04-online.png) -->
 
 A partir de aquí, tus impresoras aparecen solas, listas para **Añadir**: el resto
 lo tienes en

@@ -74,6 +74,15 @@ Save it as `bolloprint-agent.yaml` and apply it:
 kubectl apply -f bolloprint-agent.yaml
 ```
 
+It answers with one line per piece it creates. The last one only appears if you
+ticked the persistent volume:
+
+```
+secret/bolloprint-agent created
+deployment.apps/bolloprint-agent created
+persistentvolumeclaim/bolloprint-agent created
+```
+
 The manifest has no namespace, so it lands in your current one. If you'd rather
 keep it apart:
 
@@ -92,15 +101,17 @@ kubectl get pods -l app=bolloprint-agent
 kubectl logs deployment/bolloprint-agent --tail 50
 ```
 
-<!-- SCREENSHOT: 03-kubectl.png — a terminal (dark) showing `kubectl apply -f bolloprint-agent.yaml` creating secret/deployment(/persistentvolumeclaim) and `kubectl get pods -l app=bolloprint-agent` with the pod Running. Needs a real cluster (k3s is enough). -->
-<!-- PENDING (uncomment when the screenshot exists): ![kubectl applying the manifest and the agent's pod Running](/blog/media/2026-11-03-kubernetes-agent/03-kubectl.png) -->
+When it's working, `kubectl get pods` shows the agent's pod **Running** (the end
+of its name changes in every cluster):
+
+```
+NAME                                READY   STATUS    RESTARTS   AGE
+bolloprint-agent-6f9c8d7b5c-q2xkm   1/1     Running   0          45s
+```
 
 A pod stuck in **Pending** is nearly always the persistent volume with no default
 StorageClass. Copy the manifest again without the box ticked, or create the
 StorageClass.
-
-<!-- SCREENSHOT: 04-online.png — BolloPrint (English UI, dark theme), Settings → Printers → Local agent: an agent with the Kubernetes logo Online, with the node's name and its version. Needs that real cluster connected to the dev workshop. -->
-<!-- PENDING (uncomment when the screenshot exists): ![The Kubernetes agent Online in BolloPrint](/blog/media/2026-11-03-kubernetes-agent/04-online.png) -->
 
 From here, your printers show up by themselves, ready to **Add**: the rest is in
 [connect your printers over your own network](/blog/connect-printers-local-network-agent).

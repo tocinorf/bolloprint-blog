@@ -94,8 +94,38 @@ docker compose up -d
 **Portainer.** Ve a **Stacks → Add stack**, ponle de nombre `bolloprint-agent`,
 pega el manifiesto en el **Web editor** y pulsa **Deploy the stack**.
 
-<!-- SCREENSHOT: 04-portainer.png — Portainer (English UI, dark theme if possible), Stacks → Add stack: name «bolloprint-agent», the manifest pasted into the Web editor with its keys covered, and the Deploy the stack button visible. -->
-<!-- PENDING (uncomment when the screenshot exists): ![La pantalla Add stack de Portainer con el manifiesto del agente pegado en el editor web](/blog/media/2026-11-03-docker-agent/04-portainer.png "75%") -->
+Lo que pegas es el manifiesto entero, que se parece a esto. El tuyo lleva tus
+dos claves donde aquí pone `<…>`: copia siempre el de BolloPrint, no este.
+
+```yaml
+services:
+  bolloprint-agent:
+    image: ghcr.io/bolloprint/bolloprint-agent:2026.1.14
+    container_name: bolloprint_agent
+    restart: unless-stopped
+    network_mode: host
+    mem_limit: 512m
+    pids_limit: 512
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    environment:
+      BP_AGENT_CODE: <el código de tu agente>
+      BP_AGENT_INSTANCE_ID: <la identidad de tu agente>
+      BP_PLATFORM: docker
+    volumes:
+      - identity:/var/lib/bolloprint
+
+volumes:
+  identity:
+    name: bolloprint_agent_identity
+```
 
 **El gestor de contenedores de tu NAS.** Si tu NAS trae el suyo (el **Container
 Manager** de Synology, por ejemplo), crea un **proyecto** nuevo y pega el

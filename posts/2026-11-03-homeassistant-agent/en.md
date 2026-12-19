@@ -22,11 +22,6 @@ workshop with one button.
 - **It looks after itself**: the agent updates on its own, and the app updates
   whenever Home Assistant offers it.
 
-:::info Beta
-The Home Assistant app is in beta. If something doesn't look right, tell us from
-**Help** in BolloPrint.
-:::
-
 ## What you need
 
 - **Home Assistant OS**. That's the installation type with an app store. If your

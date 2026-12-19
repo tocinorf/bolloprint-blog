@@ -22,11 +22,6 @@ button.
 - **You don't touch the router**: no open ports, no fixed IP.
 - **It updates itself**: when a new version comes out, it installs it on its own.
 
-:::info Beta
-The Windows agent is in beta. If something doesn't look right, tell us from
-**Help** in BolloPrint.
-:::
-
 ## What you need
 
 - A **64-bit Windows 10 or 11 PC** with an Intel or AMD processor.

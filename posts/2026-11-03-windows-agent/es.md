@@ -22,11 +22,6 @@ taller con un botón.
 - **No tocas el router**: ni puertos abiertos ni IP fija.
 - **Se actualiza solo**: cuando sale una versión nueva, la instala él.
 
-:::info Beta
-El agente para Windows está en beta. Si algo no te cuadra, cuéntanoslo desde
-**Ayuda** en BolloPrint.
-:::
-
 ## Lo que necesitas
 
 - Un **PC con Windows 10 u 11 de 64 bits**, con procesador Intel o AMD.

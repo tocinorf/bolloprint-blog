@@ -24,11 +24,6 @@ značky podporuje a jak přidat jednotlivé tiskárny, najdete v
 němu, až budete tady hotovi.
 :::
 
-:::warning Balíček pro Synology je v betě
-Funguje, ale některý krok se ještě může změnit. Pokud něco na vaší obrazovce
-neodpovídá tomu, co tu čtete, dejte nám vědět.
-:::
-
 ## Proč na NAS, a ne na notebooku
 
 Protože agent je užitečný jen tehdy, když je vzhůru. Pokud běží na počítači,

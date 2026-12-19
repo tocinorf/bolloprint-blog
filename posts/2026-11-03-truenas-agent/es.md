@@ -25,11 +25,6 @@ de referencia, con lo que hacer si algo falla, es
 [Agente en TrueNAS](/help/agente-en-truenas), en el manual.
 :::
 
-:::warning Beta
-El agente para TrueNAS está en **beta**: funciona, pero aún puede cambiar algún
-paso. Si algo no cuadra con lo que ves en tu pantalla, cuéntanoslo.
-:::
-
 ## Lo que necesitas
 
 - **TrueNAS 24.10 o posterior** (Community Edition). Las versiones anteriores no

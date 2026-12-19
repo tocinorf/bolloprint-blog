@@ -139,7 +139,7 @@ antes de la actualización automática) tienes que hacer algo, y es poco: cambia
 **solo la versión** del final de la línea `image:` y volver a desplegar.
 
 ```yaml
-    image: ghcr.io/bolloprint/bolloprint-agent:2026.1.1
+    image: ghcr.io/bolloprint/bolloprint-agent:2026.1.14
 ```
 
 La versión que toca es la de la línea `image:` en la pestaña **Despliegue** del
@@ -208,8 +208,8 @@ contenedor en tu equipo (`docker compose down`). Sus impresoras conservan su
 número y su historial si las vuelves a añadir más adelante.
 
 :::info 💡 ¿Necesitas ayuda?
-Escríbenos desde la [página de contacto](/contact) o en
-[nuestro Discord](/help/soporte-por-discord). Las últimas líneas de
+Abre un caso en [soporte](/help/soporte), desde **Ayuda** en BolloPrint. Las
+últimas líneas de
 `docker logs bolloprint_agent` son lo primero que te vamos a pedir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-qnap
 title: "El agente de BolloPrint en un QNAP: instálalo desde el App Center, sin Docker"
-description: Si en tu taller ya hay un QNAP, el agente puede vivir ahí como una aplicación más. Descargas un fichero desde BolloPrint, lo instalas en el App Center y lo vinculas pulsando un botón. Ya en beta.
+description: Si en tu taller ya hay un QNAP, el agente puede vivir ahí como una aplicación más. Descargas un fichero desde BolloPrint, lo instalas en el App Center y lo vinculas pulsando un botón.
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutoriales]
@@ -20,11 +20,9 @@ comandos, sin plantillas, sin códigos que copiar y sin tocar nada del router.
 
 Calcula diez minutos, casi todos esperando al App Center.
 
-:::warning 🧪 Esto es una beta
-Lo hemos probado de principio a fin en QTS 5.2 con procesador Intel. Los
-paquetes para procesadores ARM también están publicados, pero aún no los hemos
-visto funcionar en un QNAP de verdad. Si tienes uno, cuéntanos cómo te ha ido:
-vaya bien o mal, nos ayuda.
+:::info 💡 ¿Tu QNAP tiene procesador ARM?
+Hay paquete para ARM igual que para Intel. Donde más rodaje tiene el agente es en
+QTS 5.2 con Intel: si el tuyo es ARM, cuéntanos cómo te ha ido.
 :::
 
 :::info
@@ -198,14 +196,13 @@ que volver a vincular nada.
   Red**.
 - **No encuentra ninguna impresora**: si el QNAP y las impresoras están en
   redes distintas, añádelas por IP. Si están en la misma red y aun así no
-  salen, añádelas por IP y cuéntanoslo: nos ayuda a terminar la beta.
+  salen, añádelas por IP y cuéntanoslo: nos ayuda a mejorarlo.
 
 La lista completa está en la [guía del agente en QNAP](/help/agente-en-qnap).
 
 :::info 💡 ¿Necesitas ayuda?
-Escríbenos desde la [página de contacto](/contact) o abre un hilo en
-[nuestro Discord](/help/soporte-por-discord). Dinos tu modelo de QNAP y te
-ayudamos con el resto.
+Abre un caso en [soporte](/help/soporte), desde **Ayuda** en BolloPrint. Dinos
+tu modelo de QNAP y te ayudamos con el resto.
 :::
 
 Que disfrutes de tener tus impresoras a la vista, con tu QNAP haciendo de puente.

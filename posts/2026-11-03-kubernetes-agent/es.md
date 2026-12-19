@@ -145,8 +145,8 @@ se quedaría con eso. Cambia solo la versión de la imagen.
   donde guardes tus otros secretos, nunca en un repositorio público.
 
 :::info 💡 ¿Necesitas ayuda?
-Escríbenos desde la [página de contacto](/contact) o en
-[nuestro Discord](/help/soporte-por-discord), con las últimas líneas de
+Abre un caso en [soporte](/help/soporte), desde **Ayuda** en BolloPrint, con las
+últimas líneas de
 `kubectl logs deployment/bolloprint-agent`.
 :::
 

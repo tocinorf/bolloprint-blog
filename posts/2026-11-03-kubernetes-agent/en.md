@@ -141,8 +141,8 @@ and your Secret would end up with that. Change only the image version.
   wherever you keep your other secrets, never in a public repository.
 
 :::info 💡 Need help?
-Write to us from the [contact page](/contact) or on
-[our Discord](/help/soporte-por-discord), with the last lines of
+Open a case in [support](/help/soporte), from **Help** in BolloPrint, with the
+last lines of
 `kubectl logs deployment/bolloprint-agent`.
 :::
 

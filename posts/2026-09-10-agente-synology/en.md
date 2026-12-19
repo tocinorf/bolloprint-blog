@@ -23,11 +23,6 @@ agent is, which brands it supports and how to add each printer is in the
 to it when you're done here.
 :::
 
-:::warning The Synology package is in beta
-It works, but a step or two may still change. If something on your screen
-doesn't match what you read here, tell us.
-:::
-
 ## Why on the NAS and not on your laptop
 
 Because the agent is only useful while it's awake. If it runs on the computer

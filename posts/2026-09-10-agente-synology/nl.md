@@ -24,11 +24,6 @@ in de [handleiding over het lokale netwerk](/blog/connect-printers-local-network
 Ga daar verder als je hier klaar bent.
 :::
 
-:::warning Het pakket voor Synology is in bèta
-Het werkt, maar er kan nog een stap of twee veranderen. Klopt iets op je scherm
-niet met wat je hier leest, laat het ons dan weten.
-:::
-
 ## Waarom op de NAS en niet op je laptop
 
 Omdat de agent alleen iets oplevert zolang hij wakker is. Draait hij op de

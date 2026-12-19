@@ -24,11 +24,6 @@ marcas admite y cómo das de alta cada impresora está en el
 termines aquí, sigue por ahí.
 :::
 
-:::warning El paquete para Synology está en beta
-Funciona, pero aún puede cambiar algún paso. Si algo de tu pantalla no cuadra
-con lo que lees aquí, cuéntanoslo.
-:::
-
 ## Por qué en el NAS y no en tu portátil
 
 Porque el agente solo sirve si está despierto. Si lo pones en el ordenador que

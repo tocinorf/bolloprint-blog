@@ -24,11 +24,6 @@ jakie marki obsługuje i jak dodać każdą drukarkę, znajdziesz w
 do niego, gdy skończysz tutaj.
 :::
 
-:::warning Pakiet dla Synology jest w becie
-Działa, ale któryś krok może się jeszcze zmienić. Jeśli coś na twoim ekranie nie
-zgadza się z tym, co tu czytasz, daj nam znać.
-:::
-
 ## Dlaczego na NAS-ie, a nie na twoim laptopie
 
 Bo agent przydaje się tylko wtedy, gdy nie śpi. Jeśli działa na komputerze,

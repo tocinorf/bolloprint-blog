@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-qnap
 title: "The BolloPrint agent on a QNAP: install it from App Center, no Docker needed"
-description: If your workshop already has a QNAP, the agent can live there as just another app. Download one file from BolloPrint, install it in App Center, press one button to link it. Now in beta.
+description: If your workshop already has a QNAP, the agent can live there as just another app. Download one file from BolloPrint, install it in App Center, press one button to link it.
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutorials]
@@ -20,10 +20,9 @@ templates, no codes to copy, and nothing to change on the router.
 
 Count on ten minutes, most of them waiting for App Center.
 
-:::warning 🧪 It's a beta
-We've tested it end to end on QTS 5.2 with an Intel processor. The packages
-for ARM processors are published too, but we haven't seen them running on a
-real QNAP yet. If you have one, tell us how it went — good or bad, it helps.
+:::info 💡 Does your QNAP have an ARM processor?
+There's a package for ARM just as for Intel. Where the agent has run the most is
+QTS 5.2 on Intel: if yours is ARM, tell us how it went.
 :::
 
 :::info
@@ -103,8 +102,9 @@ installed. You'll need it again for the next update.
 
 ## Step 3: install the package
 
-1. In App Center, press **Install Manually** (the manual install button at the
-   top right).
+1. In App Center, press the **manual install** icon: a few small boxes with a
+   **+**, at the top right, just left of the ⚙. It has no label; hover over it
+   and it says **Install Manually**.
 2. Choose the `.qpkg` file you downloaded and press **Install**.
 
 <!-- SCREENSHOT 04-install-manually-en.png: QTS (English), App Center «Install Manually» dialog with BolloPrintAgent_<version>_x86_64.qpkg selected. -->
@@ -165,7 +165,7 @@ it.
 Only if BolloPrint tells you that your agent needs a **manual update** do you
 install the new package over the old one: download it from the same QNAP card
 in BolloPrint (for the same processor), check that the unsigned-apps option is
-still on, and use **Install Manually** again. QTS replaces the program and
+still on, and use the manual install icon again. QTS replaces the program and
 keeps its data, so the agent stays linked with its printers and their history.
 There's nothing to link again.
 
@@ -191,14 +191,13 @@ There's nothing to link again.
   access. Check its connection and DNS under **Control Panel → Network**.
 - **No printers are found**: if the QNAP and the printers are on different
   networks, add them by IP. If they're on the same network and still don't
-  show up, add them by IP and tell us — it helps us finish the beta.
+  show up, add them by IP and tell us — it helps us improve it.
 
 The full list is in the [QNAP agent guide](/help/agente-en-qnap).
 
 :::info 💡 Need help?
-Write to us from the [contact page](/contact) or open a thread on
-[our Discord](/help/soporte-por-discord). Tell us your QNAP model and we'll
-help you with the rest.
+Open a case in [support](/help/soporte), from **Help** in BolloPrint. Tell us
+your QNAP model and we'll help you with the rest.
 :::
 
 Enjoy having your printers in view, with your QNAP as the bridge.

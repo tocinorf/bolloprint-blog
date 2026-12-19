@@ -23,11 +23,6 @@ taller con un botón.
 - **Se cuida solo**: el agente se actualiza solo, y la app cuando Home Assistant
   te lo ofrece.
 
-:::info Beta
-La app de Home Assistant está en beta. Si algo no encaja, cuéntanoslo desde
-**Ayuda** en BolloPrint.
-:::
-
 ## Lo que necesitas
 
 - **Home Assistant OS**, que es la instalación que trae tienda de apps. Si tu

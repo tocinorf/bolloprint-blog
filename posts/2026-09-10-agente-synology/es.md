@@ -104,6 +104,8 @@ Abre el **menú principal** de DSM (el icono de arriba a la izquierda) y pulsa
 **BolloPrint Agent**. Se abre en una pestaña nueva la página del propio agente:
 dice que todavía no pertenece a ningún taller y enseña un **código** corto.
 
+![El menú principal de DSM con el icono de BolloPrint Agent marcado](/blog/media/2026-09-10-agente-synology/04a-dsm-main-menu.webp "75%")
+
 ![La página del agente, aún sin vincular, con su código y el botón Vincular con BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Pulsa **Vincular con BolloPrint**. Se abre BolloPrint (inicia sesión si hace

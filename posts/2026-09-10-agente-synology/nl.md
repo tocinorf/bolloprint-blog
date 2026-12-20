@@ -109,6 +109,8 @@ Open het **hoofdmenu** van DSM (het pictogram linksboven) en klik op **BolloPrin
 Agent**. Hij opent in een nieuw tabblad met de eigen pagina van de agent: daar
 staat dat de agent nog bij geen enkele werkplaats hoort, met een korte **code**.
 
+![Het hoofdmenu van DSM met het pictogram van BolloPrint Agent gemarkeerd](/blog/media/2026-09-10-agente-synology/04a-dsm-main-menu.webp "75%")
+
 ![De pagina van de agent, nog niet gekoppeld, met zijn code en de knop Koppelen met BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Klik op **Koppelen met BolloPrint**. BolloPrint gaat open (log in als dat nodig

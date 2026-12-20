@@ -106,6 +106,8 @@ Otevřete **hlavní nabídku** DSM (ikona vlevo nahoře) a klikněte na
 **BolloPrint Agent**. Na nové kartě se otevře vlastní stránka agenta: stojí na
 ní, že agent zatím nepatří k žádné dílně, a zobrazuje krátký **kód**.
 
+![Hlavní nabídka DSM s označenou ikonou BolloPrint Agent](/blog/media/2026-09-10-agente-synology/04a-dsm-main-menu.webp "75%")
+
 ![Stránka agenta, zatím nepropojená, s kódem a tlačítkem Propojit s BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Klikněte na **Propojit s BolloPrint**. Otevře se BolloPrint (pokud je potřeba,

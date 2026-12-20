@@ -104,6 +104,8 @@ Open the DSM **main menu** (the icon at the top left) and click **BolloPrint
 Agent**. It opens in a new tab with the agent's own page: it says the agent
 doesn't belong to any workshop yet and shows a short **code**.
 
+![DSM's main menu with the BolloPrint Agent icon marked](/blog/media/2026-09-10-agente-synology/04a-dsm-main-menu.webp "75%")
+
 ![The agent's page, not linked yet, with its code and the Link with BolloPrint button](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Click **Link with BolloPrint**. BolloPrint opens (sign in if you need to) and

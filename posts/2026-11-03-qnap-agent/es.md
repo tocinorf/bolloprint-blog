@@ -96,7 +96,7 @@ permiso para instalarla.
 3. Activa **Permitir la instalación de aplicaciones sin una firma digital
    válida** y guarda.
 
-<!-- SCREENSHOT 03-app-center-settings-en.png: QTS (English), App Center → Settings, the «Allow installation of applications without a valid digital signature» option turned on. -->
+![Ajustes del App Center en QTS con «Allow installation of applications without a valid digital signature» marcada](/blog/media/2026-11-03-qnap-agent/03-app-center-settings-en.png "60%")
 
 Si prefieres no dejarla activada, puedes desactivarla en cuanto esté instalado
 el agente. Tendrás que volver a activarla para la próxima actualización.
@@ -104,20 +104,25 @@ el agente. Tendrás que volver a activarla para la próxima actualización.
 ## Paso 3: instala el paquete
 
 1. En el App Center, pulsa el icono de **instalación manual**: unas cajitas con
-   un **+**, arriba a la derecha, justo a la izquierda del ⚙ (al pasar el ratón
-   pone **Instalar**).
-2. Elige el fichero `.qpkg` que has descargado y pulsa **Instalar**.
+   un **+**, arriba a la derecha, justo a la izquierda del ⚙. Se abre un menú
+   pequeño: elige **Instalación manual**.
 
-<!-- SCREENSHOT 04-install-manually-en.png: QTS (English), App Center «Install Manually» dialog with BolloPrintAgent_<version>_x86_64.qpkg selected. -->
+![El icono de instalación manual del App Center, con su menú](/blog/media/2026-11-03-qnap-agent/04a-install-manually-menu-en.png "60%")
+
+2. Pulsa **Examinar…**, elige el fichero `.qpkg` que has descargado, pulsa
+   **Instalar** y confirma con **Aceptar**.
+
+![La ventana Install Manually del App Center con el .qpkg de BolloPrint Agent elegido y el botón Install](/blog/media/2026-11-03-qnap-agent/04-install-manually-en.png "60%")
 
 3. QTS te avisa de que la aplicación no tiene una firma digital válida. Es lo
-   esperado: **acéptalo** y la instalación sigue.
+   esperado: marca **Entiendo los riesgos y quiero instalar esta aplicación** y
+   pulsa **Instalar**.
 
-<!-- SCREENSHOT 05-signature-warning-en.png: QTS (English), the digital signature warning shown while installing the BolloPrint Agent package. -->
+![El aviso de firma digital de QTS con «I understand the risks and want to install this application» marcada](/blog/media/2026-11-03-qnap-agent/05-signature-warning-en.png "60%")
 
 Cuando termine, **BolloPrint Agent** aparece entre tus aplicaciones.
 
-<!-- SCREENSHOT 06-app-center-installed-en.png: QTS (English), App Center → My Apps with «BolloPrint Agent» installed and its «Open» button visible. -->
+![El App Center con BolloPrint Agent entre las apps instaladas y su botón Open](/blog/media/2026-11-03-qnap-agent/06-app-center-installed-en.png "75%")
 
 ## Paso 4: vincúlalo con tu taller
 
@@ -128,7 +133,7 @@ que entre primero.
 La página dice que el agente todavía no pertenece a ningún taller y enseña un
 **código** corto.
 
-![La página del agente en el QNAP: aún sin vincular, con su código y el botón «Vincular con BolloPrint»](/blog/media/2026-11-03-qnap-agent/07-agent-page-en.png)
+![La página del agente en el QNAP: aún sin vincular, con su código y el botón «Vincular con BolloPrint»](/blog/media/2026-11-03-qnap-agent/07-agent-page-en.png "60%")
 
 1. Pulsa **Vincular con BolloPrint**. Se abre BolloPrint en tu navegador (inicia
    sesión si no la tenías abierta).
@@ -136,7 +141,7 @@ La página dice que el agente todavía no pertenece a ningún taller y enseña u
 3. Comprueba que el **código** que enseña BolloPrint es el mismo que el de la
    página del agente y pulsa **Añadir al taller**.
 
-<!-- SCREENSHOT 08-add-to-workshop-en.png: BolloPrint (English UI), the «Add an agent to …» confirmation page with the device name, the code and the «Add to workshop» button. -->
+![BolloPrint pide confirmar el agente: el equipo, QNAP-Demo · QNAP, el mismo código que la página del agente y Añadir al taller](/blog/media/2026-11-03-qnap-agent/08-add-to-workshop-en.png "60%")
 
 4. Vuelves a la página del agente, que ahora dice **Vinculado a** y el nombre
    de tu taller.
@@ -152,7 +157,7 @@ ciérralo.
 Vuelve a **Configuración → Impresoras → Agente local**. En menos de un minuto
 el agente nuevo sale **En línea**, con el logo de QNAP al lado.
 
-<!-- SCREENSHOT 09-agent-online-en.png: BolloPrint (English UI), Settings → Printers → Local agent with the QNAP agent online and the QNAP logo on its row. -->
+![El agente de QNAP En línea en la pestaña Agente local de BolloPrint, con el logo de QNAP y su versión](/blog/media/2026-11-03-qnap-agent/09-agent-online-en.png "75%")
 
 A partir de aquí funciona como cualquier otro agente: las impresoras de tu red
 aparecen solas para que las añadas, o las añades por su IP. El

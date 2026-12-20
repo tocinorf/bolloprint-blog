@@ -38,6 +38,10 @@ workshop with one button.
 
 ## 1. Add BolloPrint to your Home Assistant
 
+There are two ways to add it. Both end in the same place.
+
+### Option A: with the button (automatic)
+
 From a computer or phone on your workshop network, open BolloPrint and go to
 **Settings → Printers → Local agent → New agent**. Under **With a package or an
 installer**, choose **Home Assistant** and click **Add to Home Assistant**.
@@ -45,22 +49,39 @@ installer**, choose **Home Assistant** and click **Add to Home Assistant**.
 ![The Home Assistant card in BolloPrint, with the Add to Home Assistant button and the three install steps](/blog/media/2026-11-03-homeassistant-agent/01-ha-card.png "75%")
 
 The button opens **My Home Assistant**, a Home Assistant page that forwards you
-to your own Home Assistant. The first time, it asks for its address, something
-like `http://homeassistant.local:8123`. Then click **Open link**.
+to your own Home Assistant. It doesn't know where yours is, so **the first time
+it asks for its address**: the same one you type in your browser to open Home
+Assistant, something like `http://homeassistant.local:8123` or
+`http://192.168.1.50:8123`. It's only kept in that browser.
 
-![The My Home Assistant page asking to open the link in your own Home Assistant](/blog/media/2026-11-03-homeassistant-agent/02-my-home-assistant.png "75%")
+![My Home Assistant asking for the address of your Home Assistant, with the note that it's only stored in your browser](/blog/media/2026-11-03-homeassistant-agent/02b-instance-url.png "60%")
+
+From then on it shows **Your instance URL** with that address (the pencil
+changes it) and you just click **Open link**.
+
+![My Home Assistant ready to open the link in your Home Assistant, with the saved address below](/blog/media/2026-11-03-homeassistant-agent/02-my-home-assistant.png "60%")
 
 Your Home Assistant asks whether you want to add BolloPrint's app repository
 (`github.com/bolloprint/agent-home-assistant`). Click **Add**.
 
 ![Home Assistant asking to add the BolloPrint app repository](/blog/media/2026-11-03-homeassistant-agent/03-add-repository.png "60%")
 
-:::info Prefer to do it by hand?
-In Home Assistant go to **Settings → Apps → App store**, open the **⋮** menu
-in the top right corner and choose **Repositories**. Click **Add**, paste
-`https://github.com/bolloprint/agent-home-assistant` and confirm. BolloPrint
-gets its own section in the store.
-:::
+### Option B: by hand
+
+If the button doesn't take you to your Home Assistant (another browser, a
+different address), add the repository yourself:
+
+1. In Home Assistant go to **Settings → Apps → App store**.
+2. Open the **⋮** menu in the top right corner and choose **Repositories**.
+
+![The App store's ⋮ menu with Repositories](/blog/media/2026-11-03-homeassistant-agent/03b-repositories-menu.png "60%")
+
+3. Click **Add**, paste `https://github.com/bolloprint/agent-home-assistant`
+   and click **Add**.
+
+![The Add repository dialog with BolloPrint's repository address](/blog/media/2026-11-03-homeassistant-agent/03c-add-repository.png "60%")
+
+BolloPrint then gets its own section in the store.
 
 ## 2. Install and start the app
 

@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-synology
-title: Instalar el agente de BolloPrint en una Synology
-description: Si tienes una Synology en el taller, ahí va el agente. Un paquete de DSM que se instala desde el Centro de paquetes y se vincula con un clic. Sin Docker, sin códigos que copiar y sin tocar el router.
+title: "Synology: conecta todas tus impresoras 3D"
+description: "Un paquete de DSM: lo instalas desde el Centro de paquetes y lo vinculas con un clic. Tus Bambu Lab, Prusa o Klipper, por tu red local y sin la nube."
 date: 2026-11-02
 updated: 2026-11-02
 tags: [tutoriales]

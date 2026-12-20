@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-kubernetes
-title: "Run the BolloPrint agent on Kubernetes"
-description: Already running k3s or another Kubernetes cluster in the workshop? The agent is one Secret and a one-replica Deployment. Create it in BolloPrint, apply the manifest, and your printers show up.
+title: "Kubernetes: connect all your 3D printers"
+description: "One Secret and a one-replica Deployment on k3s or Kubernetes. Apply the manifest and connect your 3D printers over your local network, no cloud."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutorials]

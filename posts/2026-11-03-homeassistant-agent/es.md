@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-home-assistant
-title: "Instala el agente de BolloPrint en Home Assistant"
-description: ¿Ya tienes Home Assistant en marcha en el taller? Entonces ya tienes dónde poner el agente. Añádelo a Home Assistant con un botón desde BolloPrint, instálalo, pulsa Vincular con BolloPrint y aparecen tus impresoras. Sin códigos y sin tocar el router.
+title: "Home Assistant: conecta todas tus impresoras 3D"
+description: "El agente como app de Home Assistant OS: añádelo con un botón, vincúlalo y conecta tus Bambu Lab, Prusa o Klipper por tu red local, sin la nube."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutoriales]

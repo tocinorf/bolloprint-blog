@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-windows
-title: "Instalar el agente de BolloPrint en un PC con Windows"
-description: ¿Tienes en el taller un PC con Windows que nunca se apaga? Es todo lo que necesita el agente. Descarga el instalador desde BolloPrint, sigue el asistente, pulsa Vincular con BolloPrint y tus impresoras aparecen. Nada que copiar, sin Docker y sin tocar el router.
+title: "Windows: conecta todas tus impresoras 3D"
+description: "¿Un PC del taller que nunca se apaga? Instala el agente con su asistente, vincúlalo y conecta tus Bambu Lab, Prusa o Klipper por tu red local, sin la nube."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutoriales]

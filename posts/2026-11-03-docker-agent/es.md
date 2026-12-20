@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-docker
-title: "Pon en marcha el agente de BolloPrint con Docker"
-description: Un NAS, un mini-PC, una Raspberry Pi o un servidor con Docker es todo lo que necesita el agente. Créalo en BolloPrint, pega el manifiesto que te da, arráncalo y tus impresoras aparecen. Sin tocar el router.
+title: "Docker: conecta todas tus impresoras 3D"
+description: "En un NAS, un mini-PC o una Raspberry Pi con Docker: pega el docker-compose que te da BolloPrint y conecta tus Bambu Lab, Prusa o Klipper por tu red local."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutoriales]

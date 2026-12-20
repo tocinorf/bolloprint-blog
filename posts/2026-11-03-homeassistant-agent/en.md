@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-home-assistant
-title: "Run the BolloPrint agent on Home Assistant"
-description: Already have Home Assistant running in the workshop? Then you already have a home for the agent. Add it to Home Assistant with one button from BolloPrint, install it, press Link with BolloPrint, and your printers show up. No codes, no router changes.
+title: "Home Assistant: connect all your 3D printers"
+description: "The agent as a Home Assistant OS app: add it with one button, link it, and connect your Bambu Lab, Prusa or Klipper over your local network, no cloud."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutorials]

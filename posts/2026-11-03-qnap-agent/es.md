@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-qnap
-title: "El agente de BolloPrint en un QNAP: instálalo desde el App Center"
-description: Si en tu taller ya hay un QNAP, el agente puede vivir ahí como una aplicación más. Descargas un fichero desde BolloPrint, lo instalas en el App Center y lo vinculas pulsando un botón.
+title: "QNAP: conecta todas tus impresoras 3D"
+description: "Una app más en tu QNAP: descárgala de BolloPrint, instálala en el App Center y vincúlala. Tus Bambu Lab, Prusa o Klipper, por tu red local y sin la nube."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutoriales]

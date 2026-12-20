@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-synology
-title: Install the BolloPrint agent on a Synology NAS
-description: If there's a Synology in your workshop, that's where the agent belongs. A native DSM package, installed from Package Center and linked in one click. No Docker, no code to copy, no router changes.
+title: "Synology NAS: connect all your 3D printers"
+description: "A native DSM package: install it from Package Center, link it in one click. Your Bambu Lab, Prusa or Klipper printers over your local network, no cloud."
 date: 2026-11-02
 updated: 2026-11-02
 tags: [tutorials]

@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-kubernetes
-title: "Pon en marcha el agente de BolloPrint en Kubernetes"
-description: ¿Ya tienes k3s u otro clúster de Kubernetes en el taller? El agente es un Secret y un Deployment de una sola réplica. Créalo en BolloPrint, aplica el manifiesto y tus impresoras aparecen.
+title: "Kubernetes: conecta todas tus impresoras 3D"
+description: "Un Secret y un Deployment de una réplica en tu clúster k3s o Kubernetes. Aplica el manifiesto y conecta tus impresoras 3D por tu red local, sin la nube."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutoriales]

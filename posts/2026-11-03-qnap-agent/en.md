@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-qnap
-title: "The BolloPrint agent on a QNAP: install it from App Center"
-description: If your workshop already has a QNAP, the agent can live there as just another app. Download one file from BolloPrint, install it in App Center, press one button to link it.
+title: "QNAP NAS: connect all your 3D printers"
+description: "Just another app on your QNAP: download it, install it in App Center, link it. Your Bambu Lab, Prusa or Klipper printers over your local network, no cloud."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutorials]

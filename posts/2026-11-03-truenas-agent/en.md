@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-truenas
-title: Run the BolloPrint agent on your TrueNAS
-description: Your TrueNAS is already on all day, on the same network as your printers. Paste one YAML into Install via YAML, press one button to link it, and your fleet shows up in BolloPrint. No commands, no router changes.
+title: "TrueNAS: connect all your 3D printers"
+description: "Paste one YAML into Install via YAML on TrueNAS and link it in one click. Your Bambu Lab, Prusa or Klipper over your local network, no cloud. No commands."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutorials]

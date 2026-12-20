@@ -1,7 +1,7 @@
 ---
 slug: install-bolloprint-agent-windows
-title: "Install the BolloPrint agent on a Windows PC"
-description: Got a Windows PC in the workshop that never gets switched off? That's all the agent needs. Download the installer from BolloPrint, click through it, press Link with BolloPrint, and your printers show up. Nothing to copy, no Docker, no router changes.
+title: "Windows: connect all your 3D printers"
+description: "A workshop PC that's always on? Run the installer, link the agent, and connect your Bambu Lab, Prusa or Klipper printers over your local network, no cloud."
 date: 2026-11-03
 updated: 2026-11-03
 tags: [tutorials]

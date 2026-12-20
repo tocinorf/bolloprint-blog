@@ -56,10 +56,12 @@ program. When you open it you'll see a blue **Windows protected your PC**
 screen. That's expected:
 
 1. Click **More info**.
+
+![Windows SmartScreen's warning, with More info marked](/blog/media/2026-11-03-windows-agent/02a-smartscreen.png "60%")
+
 2. Click **Run anyway**.
 
-<!-- SCREENSHOT: 02-smartscreen.png — Windows 11 (English) SmartScreen «Windows protected your PC» AFTER clicking «More info»: app name bolloprint-agent-setup-….exe, publisher Unknown, and the «Run anyway» button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![Windows SmartScreen after More info, with the Run anyway button](/blog/media/2026-11-03-windows-agent/02-smartscreen.png "75%") -->
+![Windows SmartScreen after More info, with the Run anyway button](/blog/media/2026-11-03-windows-agent/02-smartscreen.png "60%")
 
 Windows then asks whether the app may make changes to your device. Click
 **Yes**: the agent needs it to install itself as a service and to be allowed to
@@ -82,14 +84,12 @@ It's a short one:
    it if another program on the PC already uses it; then try **8364**.
 3. Click **Install**.
 
-<!-- SCREENSHOT: 03-port.png — the installer (English) on the «The agent's page» step, with the port field at 8257. -->
-<!-- PENDING (uncomment when the screenshot exists): ![The installer's step for the agent's page, with the port at 8257](/blog/media/2026-11-03-windows-agent/03-port.png "75%") -->
+![The installer's step for the agent's page, with the port at 8257](/blog/media/2026-11-03-windows-agent/03-port.png "75%")
 
 When it's done, keep **Open the agent's page to link it** ticked and click
 **Finish**.
 
-<!-- SCREENSHOT: 04-finish.png — the installer (English) final screen with «Open the agent's page to link it» ticked and the Finish button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![The last step of the installer, with Open the agent's page to link it ticked](/blog/media/2026-11-03-windows-agent/04-finish.png "75%") -->
+![The last step of the installer, with Open the agent's page to link it ticked](/blog/media/2026-11-03-windows-agent/04-finish.png "75%")
 
 By now the agent is already running as a Windows service: it starts with the
 PC, keeps working when nobody is signed in, and has a small **BolloPrint icon**
@@ -101,7 +101,7 @@ The agent's page opens in your browser. It says the agent doesn't belong to any
 workshop yet and shows a short **code**. Make a note of it and click **Link
 with BolloPrint**.
 
-![The agent's page, with its code and the Link with BolloPrint button](/blog/media/2026-11-03-windows-agent/05-agent-page.png "75%")
+![The agent's page, with its code and the Link with BolloPrint button](/blog/media/2026-11-03-windows-agent/05-agent-page.png "60%")
 
 BolloPrint opens. Sign in with the owner's account if you aren't already. If you
 own more than one workshop, it asks **which workshop** to add the agent to.
@@ -113,8 +113,7 @@ same code as on the agent's page, give the agent a name you'll recognise (where
 it is, like "Office", works better than "Agent 1") and click **Add to
 workshop**.
 
-<!-- SCREENSHOT: 07-confirm.png — BolloPrint (English UI) «Add an agent to <workshop>»: Device (the PC's name), Code (matching the one in 05), the agent's name field and the «Add to workshop» button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![Confirming in BolloPrint: the PC, the matching code and the agent's name](/blog/media/2026-11-03-windows-agent/07-confirm.png "75%") -->
+![Confirming in BolloPrint: the PC, the matching code and the agent's name](/blog/media/2026-11-03-windows-agent/07-confirm.png "75%")
 
 :::warning 🔐 Only if you pressed the button yourself
 Only confirm if you've just clicked **Link with BolloPrint** on your own PC. If
@@ -127,8 +126,7 @@ You land on **Settings → Printers → Local agent**, with your new agent in th
 list, **Online**, with the Windows logo. The agent's page on your PC now says
 **Linked to** and your workshop's name.
 
-<!-- SCREENSHOT: 08-online.png — BolloPrint (English UI, dark theme) Settings → Printers → Local agent with the Windows agent Online (Windows logo, version) and, below, Printers on the local network with printers it has found. -->
-<!-- PENDING (uncomment when the screenshot exists): ![The Windows agent online in BolloPrint, with the printers it has found](/blog/media/2026-11-03-windows-agent/08-online.png) -->
+![The Windows agent Online in BolloPrint, with the Windows logo and its version](/blog/media/2026-11-03-windows-agent/08-online.png "75%")
 
 Within a few minutes, the printers it finds on your network start appearing
 under **Printers on the local network** (click **Search now** if you've just
@@ -140,10 +138,10 @@ through each brand.
 
 The BolloPrint icon is your shortcut to the agent. Click it to open the agent's
 page; right-click it to see whether the agent is running, to uninstall it, or
-to hide the icon.
+to hide the icon. If you don't see it next to the clock, it's behind the **^**
+arrow with the hidden icons.
 
-<!-- SCREENSHOT: 09-tray.png — the Windows 11 taskbar (English) with the BolloPrint icon's right-click menu open: «Open the agent's page», «The agent is running», «Uninstall…», «Hide this icon». -->
-<!-- PENDING (uncomment when the screenshot exists): ![The BolloPrint icon's menu in the Windows taskbar](/blog/media/2026-11-03-windows-agent/09-tray.png "50%") -->
+![The BolloPrint icon's menu in the Windows taskbar](/blog/media/2026-11-03-windows-agent/09-tray.png "50%")
 
 Hiding the icon doesn't stop anything: the agent keeps working, and the icon
 comes back the next time you sign in. You'll also find **BolloPrint agent** in

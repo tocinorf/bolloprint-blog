@@ -55,8 +55,7 @@ tu propio Home Assistant. La primera vez te pide su dirección, algo como
 Tu Home Assistant te pregunta si quieres añadir el repositorio de aplicaciones
 de BolloPrint (`github.com/bolloprint/agent-home-assistant`). Pulsa **Añadir**.
 
-<!-- SCREENSHOT: 03-add-repository.png — Home Assistant (English UI) dialog «Add app repository?» showing the BolloPrint repository URL and the Add button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![Home Assistant pidiendo añadir el repositorio de aplicaciones de BolloPrint](/blog/media/2026-11-03-homeassistant-agent/03-add-repository.png "75%") -->
+![Home Assistant pidiendo añadir el repositorio de aplicaciones de BolloPrint](/blog/media/2026-11-03-homeassistant-agent/03-add-repository.png "60%")
 
 :::info ¿Prefieres hacerlo a mano?
 En Home Assistant, ve a **Configuración → Aplicaciones → Tienda de
@@ -72,14 +71,12 @@ tiene su propia sección en la tienda.
 sección de BolloPrint: es la del perro de BolloPrint. Ábrela y pulsa
 **Instalar**. Home Assistant prepara la app él mismo; tarda uno o dos minutos.
 
-<!-- SCREENSHOT: 04-install.png — Home Assistant (English UI) app page of BolloPrint Agent, not installed yet, with the Install button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![La app BolloPrint Agent en Home Assistant, lista para instalar](/blog/media/2026-11-03-homeassistant-agent/04-install.png) -->
+![La app BolloPrint Agent en Home Assistant, lista para instalar](/blog/media/2026-11-03-homeassistant-agent/04-install.png)
 
 Después pulsa **Iniciar** y deja activado **Iniciar en el arranque**, para que el
 agente vuelva solo cada vez que se reinicie Home Assistant.
 
-<!-- SCREENSHOT: 05-started.png — Home Assistant (English UI) app page of BolloPrint Agent, running, with Start on boot on and the Open Web UI button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![La app en marcha, con Iniciar en el arranque activado y el botón Open Web UI](/blog/media/2026-11-03-homeassistant-agent/05-started.png) -->
+![La app en marcha, con Iniciar en el arranque activado y el botón Open Web UI](/blog/media/2026-11-03-homeassistant-agent/05-started.png)
 
 ## 3. Vincúlalo con tu taller
 
@@ -87,8 +84,7 @@ Pulsa **Open Web UI** en la ficha de la app (Home Assistant lo deja en inglés).
 Se abre la página del agente en una pestaña nueva: dice que todavía no
 pertenece a ningún taller y enseña un código corto.
 
-<!-- SCREENSHOT: 06-agent-page.png — the agent's page at http://<home-assistant>:8257 in English: «This agent doesn't belong to any workshop yet», the code and the Link with BolloPrint button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![La página del agente, con su código y el botón Vincular con BolloPrint](/blog/media/2026-11-03-homeassistant-agent/06-agent-page.png "75%") -->
+![La página del agente, con su código y el botón Vincular con BolloPrint](/blog/media/2026-11-03-homeassistant-agent/06-agent-page.png "60%")
 
 Pulsa **Vincular con BolloPrint**. Te lleva a BolloPrint (entra con tu cuenta si
 te lo pide):
@@ -98,8 +94,7 @@ te lo pide):
 3. Revisa el nombre que te propone para el agente, cámbialo si quieres y
    confirma.
 
-<!-- SCREENSHOT: 07-confirm.png — BolloPrint (English UI) link confirmation page: workshop, matching code, agent name, Confirm button. -->
-<!-- PENDING (uncomment when the screenshot exists): ![Confirmando la vinculación en BolloPrint: el taller, el código y el nombre del agente](/blog/media/2026-11-03-homeassistant-agent/07-confirm.png "75%") -->
+![Confirmando la vinculación en BolloPrint: el taller, el código y el nombre del agente](/blog/media/2026-11-03-homeassistant-agent/07-confirm.png "60%")
 
 Vuelves a la página del agente, que ahora dice que está vinculado a tu taller.
 En BolloPrint, en **Configuración → Impresoras → Agente local**, el agente sale

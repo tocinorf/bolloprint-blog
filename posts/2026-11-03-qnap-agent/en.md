@@ -1,6 +1,6 @@
 ---
 slug: install-bolloprint-agent-qnap
-title: "The BolloPrint agent on a QNAP: install it from App Center, no Docker needed"
+title: "The BolloPrint agent on a QNAP: install it from App Center"
 description: If your workshop already has a QNAP, the agent can live there as just another app. Download one file from BolloPrint, install it in App Center, press one button to link it.
 date: 2026-11-03
 updated: 2026-11-03
@@ -12,11 +12,10 @@ If there's a QNAP in your workshop, you already have the best place for the
 agent. It's on around the clock, it sits on the same network as your printers,
 and nobody turns it off at the end of the day.
 
-Until now, putting the agent there meant Container Station and a Docker
-template. Not anymore: the agent now comes as a **native QNAP app**. You
+The agent comes as a **native QNAP app**. You
 download one file from BolloPrint, install it in App Center like any other
 app, and link it to your workshop with a single button. No commands, no
-templates, no codes to copy, and nothing to change on the router.
+codes to copy, and nothing to change on the router.
 
 Count on ten minutes, most of them waiting for App Center.
 

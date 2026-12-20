@@ -77,7 +77,7 @@ Open DSM in your browser and go to **Package Center**. Top right, click
 **Manual Install**, then **Browse**, pick the `.spk` you just downloaded and
 click **Next**.
 
-<!-- SCREENSHOT: 02-manual-install.png — DSM 7 (English UI) Package Center with the «Manual Install» dialog open and bolloprint-agent-…-x64.spk selected, Next button visible. -->
+![DSM's Package Center, Manual Install: the BolloPrint Agent package chosen and the Next button](/blog/media/2026-09-10-agente-synology/02-manual-install.png "60%")
 
 DSM warns you that the package isn't published by Synology. Accept it to carry
 on.
@@ -86,7 +86,7 @@ The wizard then shows a single setting: the **port of the agent's page**, with
 **8257** already filled in. Leave it as it is unless DSM tells you it's taken;
 in that case, type **8364**. Click **Next** and, on the summary, **Done**.
 
-<!-- SCREENSHOT: 03-install-wizard.png — DSM 7 (English UI) BolloPrint Agent install wizard: the page-port field with 8257 and the text «After installing, open BolloPrint Agent from the DSM main menu and press “Link with BolloPrint”…». -->
+![The package's install wizard: the agent page's port, 8257, and what to do after installing](/blog/media/2026-09-10-agente-synology/03-install-wizard.png "60%")
 
 A minute later the package shows as **Running**, and **BolloPrint Agent** appears
 in the DSM main menu.
@@ -104,14 +104,14 @@ Open the DSM **main menu** (the icon at the top left) and click **BolloPrint
 Agent**. It opens in a new tab with the agent's own page: it says the agent
 doesn't belong to any workshop yet and shows a short **code**.
 
-![The agent's page, not linked yet, with its code and the Link with BolloPrint button](/blog/media/2026-09-10-agente-synology/04-agent-page.png)
+![The agent's page, not linked yet, with its code and the Link with BolloPrint button](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Click **Link with BolloPrint**. BolloPrint opens (sign in if you need to) and
 asks which workshop the agent goes to. Then it shows you the **device** — your
 NAS's name and «Synology» — and the **code**. Check that it's **the same code**
 the agent's page showed, and click **Add to workshop**.
 
-<!-- SCREENSHOT: 05-confirm.png — BolloPrint (English UI) «Add an agent to <workshop>» confirmation: Device «<NAS name> · Synology», the same code as 04-agent-page, and the «Add to workshop» button. -->
+![BolloPrint asking to add the agent: the device, AST-SYN01 · Synology, the same code as the agent's page and Add to workshop](/blog/media/2026-09-10-agente-synology/05-confirm.png "60%")
 
 You're taken back to the agent's page, which now says **Linked to** your
 workshop.
@@ -128,7 +128,7 @@ In BolloPrint, **Settings → Printers → Local agent**: the agent is there wit
 your NAS's name and the Synology logo, **Online**. That's the one that counts:
 the whole circuit works.
 
-![The Synology agent Online in Settings → Printers → Local agent, with the printers it found on the local network below](/blog/media/2026-09-10-agente-synology/06-agent-online.png)
+![The Synology agent Online in Settings → Printers → Local agent, with the printers it found on the local network below](/blog/media/2026-09-10-agente-synology/06-agent-online.png "75%")
 
 Within a minute or so it starts finding printers on your network. They appear
 under **Printers on the local network**, and you add them from there; the ones that

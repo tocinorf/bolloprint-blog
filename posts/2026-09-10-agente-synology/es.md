@@ -78,7 +78,7 @@ Abre DSM en el navegador y entra en el **Centro de paquetes**. Arriba a la
 derecha, pulsa **Instalación manual**, luego **Examinar**, elige el `.spk` que
 acabas de descargar y pulsa **Siguiente**.
 
-<!-- SCREENSHOT: 02-manual-install.png — la misma captura que en en.md. -->
+![Instalación manual en el Centro de paquetes de DSM: el paquete del agente elegido y el botón Next](/blog/media/2026-09-10-agente-synology/02-manual-install.png "60%")
 
 DSM te avisa de que el paquete no lo publica Synology. Acéptalo para seguir.
 
@@ -86,7 +86,7 @@ El asistente te enseña un solo ajuste: el **puerto de la página del agente**,
 con **8257** ya puesto. Déjalo así salvo que DSM te diga que está ocupado; en
 ese caso, pon **8364**. Pulsa **Siguiente** y, en el resumen, **Hecho**.
 
-<!-- SCREENSHOT: 03-install-wizard.png — la misma captura que en en.md. -->
+![El asistente de instalación del paquete: el puerto de la página del agente, 8257, y qué hacer después](/blog/media/2026-09-10-agente-synology/03-install-wizard.png "60%")
 
 Al minuto el paquete sale **En ejecución** y **BolloPrint Agent** aparece en el
 menú principal de DSM.
@@ -104,14 +104,14 @@ Abre el **menú principal** de DSM (el icono de arriba a la izquierda) y pulsa
 **BolloPrint Agent**. Se abre en una pestaña nueva la página del propio agente:
 dice que todavía no pertenece a ningún taller y enseña un **código** corto.
 
-![La página del agente, aún sin vincular, con su código y el botón Vincular con BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png)
+![La página del agente, aún sin vincular, con su código y el botón Vincular con BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Pulsa **Vincular con BolloPrint**. Se abre BolloPrint (inicia sesión si hace
 falta) y te pregunta a qué taller va. Luego te enseña el **equipo** —el nombre
 de tu NAS y «Synology»— y el **código**. Comprueba que es **el mismo** que
 enseñaba la página del agente y pulsa **Añadir al taller**.
 
-<!-- SCREENSHOT: 05-confirm.png — la misma captura que en en.md. -->
+![BolloPrint pide confirmar el agente: el equipo, AST-SYN01 · Synology, el mismo código que la página del agente y Añadir al taller](/blog/media/2026-09-10-agente-synology/05-confirm.png "60%")
 
 Vuelves a la página del agente, que ahora dice **Vinculado a** tu taller.
 
@@ -127,7 +127,7 @@ En BolloPrint, **Configuración → Impresoras → Agente local**: ahí está el
 con el nombre de tu NAS y el logo de Synology, **En línea**. Esa es la buena:
 significa que el circuito entero funciona.
 
-![El agente de Synology En línea en Configuración → Impresoras → Agente local, con las impresoras que ha encontrado en la red local debajo](/blog/media/2026-09-10-agente-synology/06-agent-online.png)
+![El agente de Synology En línea en Configuración → Impresoras → Agente local, con las impresoras que ha encontrado en la red local debajo](/blog/media/2026-09-10-agente-synology/06-agent-online.png "75%")
 
 En un minuto o así empieza a encontrar impresoras en tu red. Salen en
 **Impresoras por red local** y las das de alta desde ahí; las que no aparezcan

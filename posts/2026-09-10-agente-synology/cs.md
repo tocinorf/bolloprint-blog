@@ -79,7 +79,7 @@ Otevřete v prohlížeči DSM a přejděte do **Centra balíčků**. Vpravo naho
 klikněte na **Ruční instalace**, potom na **Procházet**, vyberte soubor `.spk`,
 který jste právě stáhli, a klikněte na **Další**.
 
-<!-- SCREENSHOT: 02-manual-install.png — DSM 7 (English UI) Package Center with the «Manual Install» dialog open and bolloprint-agent-…-x64.spk selected, Next button visible. -->
+![Ruční instalace v Centru balíčků DSM: vybraný balíček agenta BolloPrint a tlačítko Next](/blog/media/2026-09-10-agente-synology/02-manual-install.png "60%")
 
 DSM vás upozorní, že balíček nevydává Synology. Pro pokračování to potvrďte.
 
@@ -88,7 +88,7 @@ vyplněno **8257**. Nechte ho tak, pokud vám DSM neoznámí, že je obsazený; 
 takovém případě zadejte **8364**. Klikněte na **Další** a v souhrnu na
 **Hotovo**.
 
-<!-- SCREENSHOT: 03-install-wizard.png — DSM 7 (English UI) BolloPrint Agent install wizard: the page-port field with 8257 and the text «After installing, open BolloPrint Agent from the DSM main menu and press “Link with BolloPrint”…». -->
+![Průvodce instalací balíčku: port stránky agenta, 8257, a co udělat po instalaci](/blog/media/2026-09-10-agente-synology/03-install-wizard.png "60%")
 
 Zhruba za minutu se balíček zobrazí jako **Spuštěno** a v hlavní nabídce DSM se
 objeví **BolloPrint Agent**.
@@ -106,7 +106,7 @@ Otevřete **hlavní nabídku** DSM (ikona vlevo nahoře) a klikněte na
 **BolloPrint Agent**. Na nové kartě se otevře vlastní stránka agenta: stojí na
 ní, že agent zatím nepatří k žádné dílně, a zobrazuje krátký **kód**.
 
-![Stránka agenta, zatím nepropojená, s kódem a tlačítkem Propojit s BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png)
+![Stránka agenta, zatím nepropojená, s kódem a tlačítkem Propojit s BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Klikněte na **Propojit s BolloPrint**. Otevře se BolloPrint (pokud je potřeba,
 přihlaste se) a zeptá se, do které dílny agent patří. Potom vám ukáže
@@ -114,7 +114,7 @@ přihlaste se) a zeptá se, do které dílny agent patří. Potom vám ukáže
 **stejný kód**, jaký ukazovala stránka agenta, a klikněte na
 **Přidat do dílny**.
 
-<!-- SCREENSHOT: 05-confirm.png — BolloPrint (English UI) «Add an agent to <workshop>» confirmation: Device «<NAS name> · Synology», the same code as 04-agent-page, and the «Add to workshop» button. -->
+![BolloPrint žádá o potvrzení agenta: zařízení AST-SYN01 · Synology, stejný kód jako na stránce agenta a tlačítko pro přidání](/blog/media/2026-09-10-agente-synology/05-confirm.png "60%")
 
 Vrátíte se na stránku agenta, kde je teď uvedeno **Propojeno s** vaší dílnou.
 
@@ -130,7 +130,7 @@ V BolloPrint, v **Nastavení → Tiskárny → Místní agent**: agent tam je s 
 vašeho NAS a logem Synology, ve stavu **Online**. Právě na tom záleží: celý
 okruh funguje.
 
-![Agent Synology ve stavu Online v Nastavení → Tiskárny → Místní agent a pod ním tiskárny nalezené v místní síti](/blog/media/2026-09-10-agente-synology/06-agent-online.png)
+![Agent Synology ve stavu Online v Nastavení → Tiskárny → Místní agent a pod ním tiskárny nalezené v místní síti](/blog/media/2026-09-10-agente-synology/06-agent-online.png "75%")
 
 Zhruba do minuty začne hledat tiskárny ve vaší síti. Zobrazí se v sekci
 **Tiskárny v místní síti** a odtud je přidáte; ty, které se neobjeví samy, přes

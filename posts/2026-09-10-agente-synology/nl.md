@@ -81,7 +81,7 @@ Open DSM in je browser en ga naar het **Pakketcentrum**. Klik rechtsboven op
 **Handmatige installatie**, daarna op **Bladeren**, kies het `.spk`-bestand dat
 je net hebt gedownload en klik op **Volgende**.
 
-<!-- SCREENSHOT: 02-manual-install.png — DSM 7 (English UI) Package Center with the «Manual Install» dialog open and bolloprint-agent-…-x64.spk selected, Next button visible. -->
+![Handmatig installeren in het Pakketcentrum van DSM: het pakket van de BolloPrint-agent gekozen en de knop Next](/blog/media/2026-09-10-agente-synology/02-manual-install.png "60%")
 
 DSM waarschuwt je dat het pakket niet door Synology is gepubliceerd. Accepteer
 dat om verder te gaan.
@@ -91,7 +91,7 @@ met **8257** al ingevuld. Laat die zo staan, tenzij DSM zegt dat hij al in
 gebruik is; vul in dat geval **8364** in. Klik op **Volgende** en, in het
 overzicht, op **Klaar**.
 
-<!-- SCREENSHOT: 03-install-wizard.png — DSM 7 (English UI) BolloPrint Agent install wizard: the page-port field with 8257 and the text «After installing, open BolloPrint Agent from the DSM main menu and press “Link with BolloPrint”…». -->
+![De installatiewizard van het pakket: de poort van de agentpagina, 8257, en wat je daarna doet](/blog/media/2026-09-10-agente-synology/03-install-wizard.png "60%")
 
 Een minuut later staat het pakket op **Actief** en verschijnt **BolloPrint
 Agent** in het hoofdmenu van DSM.
@@ -109,7 +109,7 @@ Open het **hoofdmenu** van DSM (het pictogram linksboven) en klik op **BolloPrin
 Agent**. Hij opent in een nieuw tabblad met de eigen pagina van de agent: daar
 staat dat de agent nog bij geen enkele werkplaats hoort, met een korte **code**.
 
-![De pagina van de agent, nog niet gekoppeld, met zijn code en de knop Koppelen met BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png)
+![De pagina van de agent, nog niet gekoppeld, met zijn code en de knop Koppelen met BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Klik op **Koppelen met BolloPrint**. BolloPrint gaat open (log in als dat nodig
 is) en vraagt aan welke werkplaats je de agent toevoegt. Daarna toont het je het
@@ -117,7 +117,7 @@ is) en vraagt aan welke werkplaats je de agent toevoegt. Daarna toont het je het
 het **dezelfde code** is als op de pagina van de agent en klik op **Toevoegen
 aan werkplaats**.
 
-<!-- SCREENSHOT: 05-confirm.png — BolloPrint (English UI) «Add an agent to <workshop>» confirmation: Device «<NAS name> · Synology», the same code as 04-agent-page, and the «Add to workshop» button. -->
+![BolloPrint vraagt de agent te bevestigen: het apparaat, AST-SYN01 · Synology, dezelfde code als op de agentpagina en de knop om hem toe te voegen](/blog/media/2026-09-10-agente-synology/05-confirm.png "60%")
 
 Je komt terug op de pagina van de agent, waar nu **Gekoppeld aan** je werkplaats
 staat.
@@ -135,7 +135,7 @@ Ga in BolloPrint naar **Instellingen → Printers → Lokale agent**: daar staat
 agent met de naam van je NAS en het logo van Synology, **Online**. Dat is wat
 telt: het hele circuit werkt.
 
-![De Synology-agent Online in Instellingen → Printers → Lokale agent, met daaronder de printers die hij op het lokale netwerk heeft gevonden](/blog/media/2026-09-10-agente-synology/06-agent-online.png)
+![De Synology-agent Online in Instellingen → Printers → Lokale agent, met daaronder de printers die hij op het lokale netwerk heeft gevonden](/blog/media/2026-09-10-agente-synology/06-agent-online.png "75%")
 
 Binnen ongeveer een minuut begint hij printers op je netwerk te vinden. Ze
 verschijnen bij **Printers op het lokale netwerk** en van daaruit voeg je ze

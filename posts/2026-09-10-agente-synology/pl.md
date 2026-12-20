@@ -78,7 +78,7 @@ Otwórz DSM w przeglądarce i przejdź do **Centrum pakietów**. W prawym górny
 rogu kliknij **Instalacja ręczna**, potem **Przeglądaj**, wybierz pobrany przed
 chwilą plik `.spk` i kliknij **Dalej**.
 
-<!-- SCREENSHOT: 02-manual-install.png — DSM 7 (English UI) Package Center with the «Manual Install» dialog open and bolloprint-agent-…-x64.spk selected, Next button visible. -->
+![Instalacja ręczna w Centrum pakietów DSM: wybrany pakiet agenta BolloPrint i przycisk Next](/blog/media/2026-09-10-agente-synology/02-manual-install.png "60%")
 
 DSM ostrzeże cię, że pakiet nie jest publikowany przez Synology. Zaakceptuj,
 żeby przejść dalej.
@@ -87,7 +87,7 @@ Kreator pokaże wtedy jedno jedyne ustawienie: **port strony agenta**, z wpisany
 już **8257**. Zostaw go tak, chyba że DSM powie, że jest zajęty; wtedy wpisz
 **8364**. Kliknij **Dalej**, a w podsumowaniu **Gotowe**.
 
-<!-- SCREENSHOT: 03-install-wizard.png — DSM 7 (English UI) BolloPrint Agent install wizard: the page-port field with 8257 and the text «After installing, open BolloPrint Agent from the DSM main menu and press “Link with BolloPrint”…». -->
+![Kreator instalacji pakietu: port strony agenta, 8257, i co zrobić po instalacji](/blog/media/2026-09-10-agente-synology/03-install-wizard.png "60%")
 
 Po minucie pakiet pokazuje się jako **Uruchomiony**, a **BolloPrint Agent**
 pojawia się w menu głównym DSM.
@@ -105,14 +105,14 @@ Otwórz **menu główne** DSM (ikona w lewym górnym rogu) i kliknij **BolloPrin
 Agent**. Otworzy się w nowej karcie z własną stroną agenta: przeczytasz na niej,
 że agent nie należy jeszcze do żadnego warsztatu, i zobaczysz krótki **kod**.
 
-![Strona agenta, jeszcze niepowiązanego, z jego kodem i przyciskiem Powiąż z BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png)
+![Strona agenta, jeszcze niepowiązanego, z jego kodem i przyciskiem Powiąż z BolloPrint](/blog/media/2026-09-10-agente-synology/04-agent-page.png "60%")
 
 Kliknij **Powiąż z BolloPrint**. Otworzy się BolloPrint (zaloguj się, jeśli
 trzeba) i zapyta, do którego warsztatu trafia agent. Potem pokaże ci
 **urządzenie** — nazwę twojego NAS-a i „Synology” — oraz **kod**. Sprawdź, czy to
 **ten sam kod**, który pokazała strona agenta, i kliknij **Dodaj do warsztatu**.
 
-<!-- SCREENSHOT: 05-confirm.png — BolloPrint (English UI) «Add an agent to <workshop>» confirmation: Device «<NAS name> · Synology», the same code as 04-agent-page, and the «Add to workshop» button. -->
+![BolloPrint prosi o potwierdzenie agenta: urządzenie AST-SYN01 · Synology, ten sam kod co na stronie agenta i przycisk dodania](/blog/media/2026-09-10-agente-synology/05-confirm.png "60%")
 
 Wrócisz na stronę agenta, która teraz pokazuje **Powiązany z** i twój warsztat.
 
@@ -128,7 +128,7 @@ W BolloPrint, w **Ustawienia → Drukarki → Agent lokalny**, agent jest już n
 liście z nazwą twojego NAS-a i logo Synology, w stanie **Online**. To jest ten
 sygnał, który się liczy: cały obieg działa.
 
-![Agent Synology w stanie Online w Ustawienia → Drukarki → Agent lokalny, a pod nim drukarki znalezione w sieci lokalnej](/blog/media/2026-09-10-agente-synology/06-agent-online.png)
+![Agent Synology w stanie Online w Ustawienia → Drukarki → Agent lokalny, a pod nim drukarki znalezione w sieci lokalnej](/blog/media/2026-09-10-agente-synology/06-agent-online.png "75%")
 
 Mniej więcej po minucie zaczyna znajdować drukarki w twojej sieci. Pojawiają się
 w **Drukarki w sieci lokalnej** i stamtąd je dodajesz; te, które nie pojawią się

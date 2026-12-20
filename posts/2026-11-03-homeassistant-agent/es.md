@@ -28,7 +28,7 @@ taller con un botón.
 - **Home Assistant OS**, que es la instalación que trae tienda de apps. Si tu
   Home Assistant va en Docker («Container»), no tiene apps: instala el agente
   con Docker, como cuenta
-  [Agente en Docker](/help/agente-en-docker).
+  [el artículo de Docker](/blog/install-bolloprint-agent-docker).
 - **Un equipo de 64 bits**: un mini-PC o un PC con Intel o AMD, una Raspberry
   Pi 4 o 5, o un Home Assistant Green o Yellow. Una Raspberry Pi 3 o cualquier
   sistema de 32 bits no sirve.
@@ -185,7 +185,8 @@ hace el agente y, si se para, por qué. Los tropiezos más habituales:
 - **Al vincular no aparece tu taller**: solo el propietario del taller puede
   vincular un agente.
 
-Todo lo demás, paso a paso, está en la guía
+Para dar de alta tus impresoras marca por marca, sigue el
+[tutorial de red local](/blog/connect-printers-local-network-agent). Todo lo demás, paso a paso, está en la guía
 [**Agente en Home Assistant**](/help/agente-en-home-assistant).
 
 Que disfrutes de tener tus impresoras a la vista, con Home Assistant haciendo de puente.

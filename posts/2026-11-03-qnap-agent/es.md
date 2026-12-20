@@ -217,5 +217,5 @@ Que disfrutes de tener tus impresoras a la vista, con tu QNAP haciendo de puente
 
 - [Agente en QNAP](/help/agente-en-qnap): la guía completa, con la actualización y los problemas habituales
 - [El agente local](/help/el-agente-local): la referencia completa
-- [Agente en Docker](/help/agente-en-docker): si prefieres usar Container Station (Docker)
+- [Docker: conecta todas tus impresoras 3D](/blog/install-bolloprint-agent-docker): si prefieres usar Container Station (Docker)
 - [Impresoras compatibles](/help/impresoras-compatibles): busca aquí tu modelo

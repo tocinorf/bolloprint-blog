@@ -3,7 +3,7 @@ slug: connect-printers-local-network-agent
 title: "Liga as tuas impressoras 3D pela tua rede, sem a nuvem"
 description: "Com o BolloPrint ligas Prusa, Klipper, Elegoo, Anycubic e Bambu Lab (em modo LAN) pela tua rede local, sem a Bambu Cloud: cada impressão e a sua câmara num só painel."
 date: 2026-10-12
-updated: 2026-10-16
+updated: 2026-12-20
 tags: [tutoriais]
 cover: 01-portada.webp
 ---
@@ -25,88 +25,55 @@ BolloPrint o que vê.
 
 ## Onde o instalar
 
-O agente vive em **qualquer computador da oficina que não desligues**: um NAS, um
-mini-PC, um Raspberry Pi ou o PC da oficina. Só precisa de estar **sempre ligado**
-e de ter **Docker**.
+O agente vive em **qualquer computador da oficina que não desligues**. Não
+precisas de comprar nada: quase sempre serve algo que já tens. O ideal é que
+esteja **na mesma rede que as impressoras**, porque assim encontra-as sozinho. Se
+não for possível, adiciona-las à mão e funcionam igual.
 
-O ideal é que esteja **na mesma rede que as impressoras**, porque assim
-encontra-as sozinho. Se não for possível, adiciona-las à mão e funcionam igual.
+Escolhe o teu. Cada guia leva-te passo a passo:
+
+- **[PC com Windows](/blog/install-bolloprint-agent-windows)**: um instalador, como qualquer programa.
+- **[Synology](/help/agente-en-synology)**: um pacote do DSM, a partir do Centro de pacotes.
+- **[QNAP](/help/agente-en-qnap)**: uma aplicação do App Center.
+- **[TrueNAS](/help/agente-en-truenas)**: uma app que se instala colando um YAML.
+- **[Home Assistant](/help/agente-en-home-assistant)**: uma app do Home Assistant OS.
+- **[Docker](/help/agente-en-docker)**: em qualquer computador com Docker ou Portainer, como um mini-PC, um Raspberry Pi ou um servidor.
+- **[Kubernetes](/help/agente-en-kubernetes)**: se já tens um cluster, k3s incluído.
+
+Nos cinco primeiros, instalas o agente como qualquer outra aplicação do teu
+equipamento, abres a página dele e carregas em **Ligar ao BolloPrint**: não há
+códigos para copiar. Em Docker e Kubernetes, o BolloPrint dá-te um **manifesto**
+com as chaves do agente já postas, e colas-o no teu computador.
+
+:::info 💡 Se o teu equipamento tem pacote, usa o pacote
+Instala-se com menos passos e liga-se com um clique. O Docker é a opção para
+todo o resto.
+:::
 
 ## Cria o agente no BolloPrint
 
-Começa no BolloPrint. Vai a **Configurações → Impressoras**. Vais ver três
-separadores: **Impressoras** (todas as tuas máquinas, venham por onde vierem),
-**Agente local** e **Bambu Cloud**. Abre **Agente local** e carrega em **Novo
-agente**.
-
-Dá-lhe um nome que ainda te diga alguma coisa daqui a seis meses: **dá-lhe o nome
-do sítio onde está, não do que é**. «Rés do chão» ou «Pavilhão 2» servem;
-«Agente 1», não. Depois carrega em **Criar agente**.
+Todos os guias começam no mesmo sítio: **Configurações → Impressoras**. Vais ver
+três separadores: **Impressoras** (todas as tuas máquinas, venham por onde
+vierem), **Agente local** e **Bambu Cloud**. Abre **Agente local**, carrega em
+**Novo agente** e escolhe onde o vais instalar.
 
 ![O separador Agente local, com dois agentes online e o botão Novo agente](/blog/media/2026-09-08-impresoras-red-local-agente/02-nuevo-agente-pt.png)
 
-## Copia o manifesto
-
-Ao criá-lo, o BolloPrint mostra-te um **manifesto**: um texto que já traz
-**escrito** tudo o que é teu, as chaves do teu agente e a versão certa. Não há
-nada para substituir nem para preencher.
-
-Escolhe o formato que usas (**Docker Compose** é o habitual), carrega em
-**Copiar** e, quando o tiveres guardado num sítio seguro, em **Guardar**.
-
-![O manifesto de instalação do novo agente, com o botão Copiar](/blog/media/2026-09-08-impresoras-red-local-agente/03-plantilla-pt.png "75%")
-
-:::warning 🔐 Copia-o agora: as chaves só são mostradas uma vez
-Não as guardamos, por isso não te podemos voltar a mostrá-las. Se perderes o
-manifesto, não há problema: abre o agente com **Editar** (no menu **⋮** dele), vai
-ao separador **Instalação** e carrega em **Regenerar chaves**. Se ainda nunca se
-ligou, não se corta nada.
-:::
-
-## Cola o manifesto no teu computador
-
-Isto já é no teu computador, não no BolloPrint, e depende de onde o instalares:
-
-- **NAS Synology**: instala o **Container Manager** a partir do **Centro de
-  Pacotes**, vai a **Projeto → Criar**, cola o manifesto e cria o projeto. Sem
-  escrever nenhum comando.
-- **Windows ou Mac**: instala o **Docker Desktop**, guarda o manifesto numa pasta
-  como `docker-compose.yml` e, a partir dessa pasta, executa
-  `docker compose up -d`.
-- **Linux**: instala o **Docker** com o gestor de pacotes da tua distribuição,
-  guarda o manifesto como `docker-compose.yml` e executa aí
-  `docker compose up -d`.
-- **Portainer**: cola o mesmo manifesto numa stack e faz deploy.
-
-:::info 💡 Em Windows e Mac, as impressoras não são encontradas sozinhas
-Aí o Docker corre dentro de uma máquina virtual, que não vê os anúncios que as
-impressoras enviam para a tua rede. O agente funciona igual, mas as impressoras
-adiciona-las tu, como se explica mais abaixo.
-:::
-
-## Ficaste preso? Carrega em «Instalar»
-
-Enquanto o agente não se tiver ligado pelo menos uma vez, a linha dele diz **Por
-instalar**. Não é um erro: não caiu nada, só falta instalá-lo.
-
-Nessa mesma linha tens o botão **Instalar**. Ao carregares nele, abrem-se os
-passos que acabaste de ler, em resumo, com uma ligação para a **Ajuda**, outra
-para este **Artigo do blog** e um botão para nos perguntares no **Discord**. Se
-não guardaste o manifesto, o passo 3 leva-te diretamente a gerar um novo.
-
-![Um agente por instalar com o painel Instalar aberto: os três passos, a ajuda e o Discord](/blog/media/2026-09-08-impresoras-red-local-agente/04-instalar-pt.png)
+Se tens mais do que um agente, **dá-lhe o nome do sítio onde está, não do que
+é**: «Rés do chão» ou «Pavilhão 2» ainda te vão dizer alguma coisa daqui a seis
+meses; «Agente 1», não.
 
 ## Confirma que está online
 
-Volta ao BolloPrint: em menos de um minuto, o agente passa a **Online**, com o
-nome do computador onde corre e a versão que tem.
+Quando acabares o guia do teu equipamento, volta ao BolloPrint: em menos de um
+minuto, o agente passa a **Online**, com o nome do computador onde corre e a
+versão que tem.
 
 ![O agente no estado Online](/blog/media/2026-09-08-impresoras-red-local-agente/05-en-linea-pt.png)
 
-Se não passar, é quase sempre por uma de três causas: o manifesto **colado só em
-parte**, o computador **sem internet** ou uma **firewall** a bloquear a saída. Se
-quiseres ver o que o próprio agente reporta, abre-o com **Editar**: o separador
-**Estado** dá-te os detalhes.
+Se não passar, é quase sempre porque o computador está **sem internet** ou uma
+**firewall** está a bloquear a saída. Se quiseres ver o que o próprio agente
+reporta, abre-o com **Editar**: o separador **Estado** dá-te os detalhes.
 
 ## As tuas impressoras aparecem sozinhas
 
@@ -130,7 +97,8 @@ agora**. Se uma impressora te vai pedir um código, a própria linha avisa-te an
 
 - **Está noutra rede.** Os anúncios das impressoras não passam de uma rede para
   outra.
-- **O agente corre em Windows ou Mac.** Aí o Docker corre numa máquina virtual.
+- **O agente corre no Docker Desktop**, em Windows ou Mac. Aí o Docker corre
+  numa máquina virtual. Com o instalador de Windows isto não acontece.
 
 Não perdes nada com isso: adiciona-la tu e funciona exatamente igual, com câmara e
 com comandos, se essa máquina os tiver. Carrega em **Adicionar por IP**. São três
@@ -257,18 +225,18 @@ qual a liga.
 ### O que acontece se desligar o computador ou sair uma versão nova?
 
 Quando o voltares a ligar, o agente volta sozinho. Também se atualiza sozinho:
-quando sai uma versão nova, descarrega-a e reinicia com ela, sem teres de mexer no
-manifesto. Só terás de fazer alguma coisa se te avisarmos no ecrã.
+quando sai uma versão nova, descarrega-a e reinicia com ela, sem teres de mexer em
+nada. Só terás de fazer alguma coisa se te avisarmos no ecrã.
 
 ### Porque é que não consigo carregar em «Adicionar por IP»?
 
 Porque nenhum dos teus agentes está ligado, e o texto por baixo do botão diz-to.
-Se ainda não o instalaste, usa **Instalar** na linha dele; se já funcionava,
+Se ainda não o instalaste, segue o guia do teu equipamento; se já funcionava,
 confirma que o computador está ligado e com internet.
 
 :::info 💡 Precisas de ajuda?
 Escreve-nos a partir da [página de contacto](/contact) ou abre um tópico no
-[nosso Discord](/help/soporte-por-discord). Se nos disseres que impressoras tens,
+[nosso Discord](/help/soporte). Se nos disseres que impressoras tens,
 dizemos-te exatamente o que fazer com cada uma.
 :::
 
@@ -279,7 +247,6 @@ Bom trabalho com toda a tua frota à vista, estejas onde estiveres.
 ## Documentação relacionada
 
 - [Ligar impressoras](/help/conectar-impresoras): as duas vias e qual te convém
-- [O agente local](/help/el-agente-local): a referência completa
-- [Instalar o agente](/help/desplegar-el-agente): o detalhe técnico, se precisares
+- [O agente local](/help/el-agente-local): a referência completa, com todos os equipamentos onde o instalar
 - [Tipos de ligação](/help/tipos-de-conexion): o que cada família de impressora permite
 - [Impressoras compatíveis](/help/impresoras-compatibles): procura aqui o teu modelo

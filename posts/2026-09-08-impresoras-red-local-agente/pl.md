@@ -3,7 +3,7 @@ slug: connect-printers-local-network-agent
 title: "Podłącz drukarki 3D przez swoją sieć, bez chmury"
 description: "Z BolloPrint podłączysz Prusę, Klippera, Elegoo, Anycubic i Bambu Lab (w trybie LAN) przez sieć lokalną, bez Bambu Cloud: każdy wydruk i jego kamera w jednym panelu."
 date: 2026-10-12
-updated: 2026-10-16
+updated: 2026-12-20
 tags: [poradniki]
 cover: 01-portada.webp
 ---
@@ -25,88 +25,53 @@ to, co widzi.
 
 ## Gdzie go zainstalować
 
-Agent działa na **dowolnym komputerze w warsztacie, którego nie wyłączasz**: na
-NAS-ie, mini-PC, Raspberry Pi albo zwykłym pececie. Potrzebuje tylko, żeby był
-**zawsze włączony** i miał **Dockera**.
+Agent działa na **dowolnym komputerze w warsztacie, którego nie wyłączasz**. Nie
+musisz nic kupować: prawie zawsze wystarczy coś, co już masz. Najlepiej, żeby był
+**w tej samej sieci co drukarki**, bo wtedy sam je znajdzie. Jeśli to
+niemożliwe, dodajesz je ręcznie i działają tak samo.
 
-Najlepiej, żeby był **w tej samej sieci co drukarki**, bo wtedy sam je znajdzie.
-Jeśli to niemożliwe, dodajesz je ręcznie i działają tak samo.
+Wybierz swój. Każdy poradnik prowadzi krok po kroku:
+
+- **[Komputer z Windows](/blog/install-bolloprint-agent-windows)**: instalator, jak każdy inny program.
+- **[Synology](/help/agente-en-synology)**: pakiet DSM z Centrum pakietów.
+- **[QNAP](/help/agente-en-qnap)**: aplikacja z App Center.
+- **[TrueNAS](/help/agente-en-truenas)**: aplikacja, którą instalujesz, wklejając YAML.
+- **[Home Assistant](/help/agente-en-home-assistant)**: aplikacja Home Assistant OS.
+- **[Docker](/help/agente-en-docker)**: na dowolnym komputerze z Dockerem lub Portainerem, np. mini-PC, Raspberry Pi albo serwerze.
+- **[Kubernetes](/help/agente-en-kubernetes)**: jeśli masz już klaster, także k3s.
+
+W pierwszych pięciu instalujesz go jak każdą inną aplikację na swoim
+urządzeniu, otwierasz jego stronę i klikasz **Powiąż z BolloPrint**: nie ma kodów
+do kopiowania. W Dockerze i Kubernetesie BolloPrint daje ci **manifest** z już
+wpisanymi kluczami agenta, a ty wklejasz go na swoim komputerze.
+
+:::info 💡 Jeśli twoje urządzenie ma pakiet, użyj pakietu
+Instaluje się w mniejszej liczbie kroków i wiąże jednym kliknięciem. Docker to
+opcja na całą resztę.
+:::
 
 ## Utwórz agenta w BolloPrint
 
-Zacznij w BolloPrint. Przejdź do **Ustawienia → Drukarki**. Zobaczysz trzy
-zakładki: **Drukarki** (wszystkie twoje maszyny, niezależnie od tego, którędy
-przychodzą), **Agent lokalny** i **Bambu Cloud**. Otwórz **Agent lokalny** i kliknij
-**Nowy agent**.
-
-Nadaj mu nazwę, która za pół roku nadal będzie ci coś mówić: **nazwij go od
-miejsca, w którym stoi, a nie od tego, czym jest**. „Parter” albo „Hala 2” są
-dobre; „Agent 1” — nie. Potem kliknij **Utwórz agenta**.
+Każdy poradnik zaczyna się w tym samym miejscu: **Ustawienia → Drukarki**.
+Zobaczysz trzy zakładki: **Drukarki** (wszystkie twoje maszyny, niezależnie od
+tego, którędy przychodzą), **Agent lokalny** i **Bambu Cloud**. Otwórz **Agent
+lokalny**, kliknij **Nowy agent** i wybierz, gdzie go zainstalujesz.
 
 ![Zakładka Agent lokalny z dwoma agentami online i przyciskiem Nowy agent](/blog/media/2026-09-08-impresoras-red-local-agente/02-nuevo-agente-en.png)
 
-## Skopiuj szablon
-
-Po utworzeniu agenta BolloPrint pokaże ci **szablon**: tekst, w którym jest już
-**wpisane** wszystko, co twoje — klucze twojego agenta i właściwa wersja. Nie
-trzeba niczego podmieniać ani uzupełniać.
-
-Wybierz format, którego używasz (**Docker Compose** to ten najczęstszy), kliknij
-**Kopiuj**, a gdy szablon będzie już bezpieczny, **Zapisz**.
-
-![Szablon wdrożenia nowego agenta z przyciskiem Kopiuj](/blog/media/2026-09-08-impresoras-red-local-agente/03-plantilla-en.png "75%")
-
-:::warning 🔐 Skopiuj go teraz: klucze są pokazywane tylko raz
-Nie przechowujemy ich, więc nie możemy pokazać ci ich ponownie. Jeśli zgubisz
-szablon, nic się nie stało: otwórz agenta przez **Edytuj** (w jego menu **⋮**),
-przejdź do zakładki **Wdrożenie** i kliknij **Wygeneruj klucze ponownie**. Jeśli
-agent jeszcze nigdy się nie połączył, nic nie zostanie przerwane.
-:::
-
-## Wklej szablon na swoim komputerze
-
-To robisz już na swoim komputerze, nie w BolloPrint, a sposób zależy od tego,
-gdzie instalujesz agenta:
-
-- **NAS Synology**: zainstaluj **Container Manager** z **Centrum pakietów**,
-  przejdź do **Projekt → Utwórz**, wklej szablon i utwórz projekt. Bez wpisywania
-  żadnych poleceń.
-- **Windows lub Mac**: zainstaluj **Docker Desktop**, zapisz szablon w folderze
-  jako `docker-compose.yml` i z tego folderu uruchom
-  `docker compose up -d`.
-- **Linux**: zainstaluj **Dockera** menedżerem pakietów swojej dystrybucji,
-  zapisz szablon jako `docker-compose.yml` i uruchom tam
-  `docker compose up -d`.
-- **Portainer**: wklej ten sam szablon do stacka i go wdróż.
-
-:::info 💡 W Windows i na Macu drukarki nie wykrywają się same
-Tam Docker działa wewnątrz maszyny wirtualnej, która nie widzi komunikatów
-wysyłanych przez drukarki w twojej sieci. Agent działa tak samo, ale drukarki
-dodajesz ręcznie, jak opisujemy niżej.
-:::
-
-## Coś nie idzie? Kliknij „Zainstaluj”
-
-Dopóki agent ani razu się nie połączył, w jego wierszu widnieje **Niezainstalowany**.
-To nie błąd: nic nie padło, po prostu trzeba go jeszcze zainstalować.
-
-W tym samym wierszu masz przycisk **Zainstaluj**. Po kliknięciu rozwijają się
-w skrócie kroki opisane powyżej, z odnośnikiem **Pomoc**, drugim — **Artykuł na
-blogu** — prowadzącym do tego tekstu, i przyciskiem, żeby zapytać nas na
-**Discordzie**. Jeśli nie masz już szablonu, krok 3 zaprowadzi cię prosto do
-wygenerowania nowego.
-
-![Niezainstalowany agent z otwartym panelem Zainstaluj: trzy kroki, pomoc i Discord](/blog/media/2026-09-08-impresoras-red-local-agente/04-instalar-en.png)
+Jeśli masz więcej niż jednego agenta, **nazwij go od miejsca, w którym stoi, a
+nie od tego, czym jest**: „Parter” albo „Hala 2” za pół roku nadal będą ci coś
+mówić; „Agent 1” — nie.
 
 ## Sprawdź, czy jest online
 
-Wróć do BolloPrint: w niecałą minutę agent przejdzie w stan **Online** i pokaże
-nazwę komputera, na którym działa, oraz swoją wersję.
+Po skończeniu poradnika dla swojego urządzenia wróć do BolloPrint: w niecałą
+minutę agent przejdzie w stan **Online** i pokaże nazwę komputera, na którym
+działa, oraz swoją wersję.
 
 ![Agent w stanie Online](/blog/media/2026-09-08-impresoras-red-local-agente/05-en-linea-en.png)
 
-Jeśli tak się nie stanie, prawie zawsze winna jest jedna z trzech przyczyn:
-szablon został **wklejony tylko częściowo**, komputer **nie ma internetu** albo
+Jeśli tak się nie stanie, prawie zawsze komputer **nie ma internetu** albo
 **zapora** blokuje ruch wychodzący. Jeśli chcesz zobaczyć, co mówi sam agent,
 otwórz go przez **Edytuj**: szczegóły znajdziesz w zakładce **Stan**.
 
@@ -131,8 +96,8 @@ To, że drukarka nie pojawia się sama, jest **normalne** w dwóch przypadkach:
 
 - **Jest w innej sieci.** Komunikaty drukarek nie przechodzą z jednej sieci do
   drugiej.
-- **Agent działa w Windows lub na Macu.** Tam Docker działa w maszynie
-  wirtualnej.
+- **Agent działa w Docker Desktop**, w Windows lub na Macu. Tam Docker działa
+  w maszynie wirtualnej. Z instalatorem dla Windows to się nie zdarza.
 
 Nic przez to nie tracisz: dodajesz ją ręcznie i działa dokładnie tak samo,
 z kamerą i sterowaniem, jeśli dana maszyna je ma. Kliknij **Dodaj po IP**. To
@@ -260,18 +225,18 @@ który z nich łączy daną drukarkę.
 ### Co się stanie, jeśli wyłączę komputer albo wyjdzie nowa wersja?
 
 Po włączeniu komputera agent wraca sam. Aktualizuje się też sam: gdy wychodzi
-nowa wersja, pobiera ją i uruchamia się z nią ponownie, bez ruszania szablonu.
+nowa wersja, pobiera ją i uruchamia się z nią ponownie, bez ruszania czegokolwiek.
 Coś zrobić trzeba tylko wtedy, gdy poprosimy o to na ekranie.
 
 ### Dlaczego nie mogę kliknąć „Dodaj po IP”?
 
 Bo żaden z twoich agentów nie jest połączony — mówi o tym tekst pod przyciskiem.
-Jeśli agent nie jest jeszcze zainstalowany, użyj **Zainstaluj** w jego wierszu;
+Jeśli agent nie jest jeszcze zainstalowany, skorzystaj z poradnika dla swojego urządzenia;
 jeśli już wcześniej działał, sprawdź, czy komputer jest włączony i ma internet.
 
 :::info 💡 Potrzebujesz pomocy?
 Napisz do nas przez [stronę kontaktową](/contact) albo otwórz wątek na
-[naszym Discordzie](/help/soporte-por-discord). Jeśli powiesz nam, jakie masz
+[naszym Discordzie](/help/soporte). Jeśli powiesz nam, jakie masz
 drukarki, podpowiemy dokładnie, co zrobić z każdą z nich.
 :::
 
@@ -282,7 +247,6 @@ Ciesz się widokiem całej floty, gdziekolwiek jesteś.
 ## Powiązana dokumentacja
 
 - [Podłączanie drukarek](/help/conectar-impresoras): dwie drogi i która jest dla ciebie
-- [Agent lokalny](/help/el-agente-local): pełny opis
-- [Wdrażanie agenta](/help/desplegar-el-agente): szczegóły techniczne, jeśli ich potrzebujesz
+- [Agent lokalny](/help/el-agente-local): pełny opis, ze wszystkimi urządzeniami, na których go zainstalujesz
 - [Typy połączeń](/help/tipos-de-conexion): na co pozwala każda rodzina drukarek
 - [Kompatybilne drukarki](/help/impresoras-compatibles): tu znajdziesz swój model

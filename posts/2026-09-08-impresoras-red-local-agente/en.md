@@ -3,7 +3,7 @@ slug: connect-printers-local-network-agent
 title: "Connect your 3D printers over your own network, no cloud"
 description: "With BolloPrint you connect Prusa, Klipper, Elegoo, Anycubic and Bambu Lab (in LAN mode) over your local network, without Bambu Cloud: every print and its camera in one dashboard."
 date: 2026-10-12
-updated: 2026-10-16
+updated: 2026-12-20
 tags: [tutorials]
 cover: 01-portada.webp
 ---
@@ -25,88 +25,56 @@ what it sees.
 
 ## Where to install it
 
-The agent lives on **any computer in the workshop that you don't switch off**: a
-NAS, a mini-PC, a Raspberry Pi or the workshop PC. It only needs to be **always
-on** and to have **Docker**.
+The agent lives on **any computer in the workshop that you don't switch off**.
+You don't need to buy anything: something you already have almost always does
+the job. Ideally it should be **on the same network as the printers**, because
+then it finds them by itself. If that isn't possible, you add them by hand and
+they work just the same.
 
-Ideally it should be **on the same network as the printers**, because then it
-finds them by itself. If that isn't possible, you add them by hand and they work
-just the same.
+Pick yours. Each guide takes you through it step by step:
+
+- **[Windows PC](/blog/install-bolloprint-agent-windows)**: an installer, like any other program.
+- **[Synology](/help/agente-en-synology)**: a DSM package, from Package Center.
+- **[QNAP](/help/agente-en-qnap)**: an App Center app.
+- **[TrueNAS](/help/agente-en-truenas)**: an app you install by pasting a YAML.
+- **[Home Assistant](/help/agente-en-home-assistant)**: a Home Assistant OS app.
+- **[Docker](/help/agente-en-docker)**: on any computer with Docker or Portainer, such as a mini-PC, a Raspberry Pi or a server.
+- **[Kubernetes](/help/agente-en-kubernetes)**: if you already run a cluster, k3s included.
+
+On the first five, you install it like any other app on that device, open its
+page and click **Link with BolloPrint**: no codes to copy. With Docker and
+Kubernetes, BolloPrint gives you a **manifest** with the agent's keys already
+filled in, and you paste it on your computer.
+
+:::info 💡 If your device has a package, use the package
+It takes fewer steps and links in one click. Docker is the option for everything
+else.
+:::
 
 ## Create the agent in BolloPrint
 
-Start in BolloPrint. Go to **Settings → Printers**. You'll see three tabs:
-**Printers** (all your machines, however they're connected), **Local agent** and
-**Bambu Cloud**. Open **Local agent** and click **New agent**.
-
-Give it a name that will still mean something to you in six months: **name it
-after where it is, not what it is**. "Ground floor" or "Unit 2" work; "Agent 1"
-doesn't. Then click **Create agent**.
+Every guide starts in the same place: **Settings → Printers**. You'll see three
+tabs: **Printers** (all your machines, however they're connected), **Local
+agent** and **Bambu Cloud**. Open **Local agent**, click **New agent** and choose
+where you're going to install it.
 
 ![The Local agent tab, with two agents online and the New agent button](/blog/media/2026-09-08-impresoras-red-local-agente/02-nuevo-agente-en.png)
 
-## Copy the manifest
-
-When you create it, BolloPrint shows you a **manifest**: a piece of text with
-everything of yours **already filled in**, your agent's keys and the right
-version. There's nothing to replace or fill out.
-
-Choose the format you use (**Docker Compose** is the usual one), click **Copy**
-and, once it's somewhere safe, **Save**.
-
-![The new agent's deployment manifest, with the Copy button](/blog/media/2026-09-08-impresoras-red-local-agente/03-plantilla-en.png "75%")
-
-:::warning 🔐 Copy it now: the keys are only shown once
-We don't store them, so we can't show them to you again. If you lose the
-manifest, no harm done: open the agent with **Edit** (in its **⋮** menu), go to
-the **Deployment** tab and click **Regenerate keys**. If it has never connected,
-nothing gets cut off.
-:::
-
-## Paste the manifest on your computer
-
-This part happens on your computer, not in BolloPrint, and depends on where you
-install it:
-
-- **Synology NAS**: install **Container Manager** from the **Package Center**, go
-  to **Project → Create**, paste the manifest and create it. No commands to type.
-- **Windows or Mac**: install **Docker Desktop**, save the manifest in a folder as
-  `docker-compose.yml` and, from that folder, run
-  `docker compose up -d`.
-- **Linux**: install **Docker** with your distribution's package manager, save the
-  manifest as `docker-compose.yml` and run
-  `docker compose up -d` there.
-- **Portainer**: paste the same manifest into a stack and deploy it.
-
-:::info 💡 On Windows and Mac, printers aren't discovered on their own
-There, Docker runs inside a virtual machine, which can't see the announcements
-printers send out on your network. The agent works just the same, but you add the
-printers yourself, as explained further down.
-:::
-
-## Stuck? Click "Install"
-
-Until the agent has connected at least once, its row says **Not installed**.
-That isn't an error: nothing has gone down, it just hasn't been installed yet.
-
-On that same row there's an **Install** button. Click it and you get the steps
-you've just read, in short, with a link to the **Help**, another to this **Blog
-article** and a button to ask us on **Discord**. If you didn't keep the manifest,
-step 3 takes you straight to generating a new one.
-
-![An agent that isn't installed yet, with the Install panel open: the three steps, the help and Discord](/blog/media/2026-09-08-impresoras-red-local-agente/04-instalar-en.png)
+If you have more than one agent, **name it after where it is, not what it is**:
+"Ground floor" or "Unit 2" will still mean something to you in six months;
+"Agent 1" won't.
 
 ## Check that it's online
 
-Go back to BolloPrint: in less than a minute, the agent switches to **Online**,
-showing the name of the computer it runs on and the version it's on.
+Once you've finished the guide for your device, go back to BolloPrint: in less
+than a minute, the agent switches to **Online**, showing the name of the computer
+it runs on and the version it's on.
 
 ![The agent with Online status](/blog/media/2026-09-08-impresoras-red-local-agente/05-en-linea-en.png)
 
-If it doesn't, it's almost always one of three causes: the manifest was **only
-half pasted**, the computer has **no internet** or a **firewall** is blocking
-outgoing traffic. If you want to see what the agent itself reports, open it with
-**Edit**: the **Status** tab has the details.
+If it doesn't, it's almost always because the computer has **no internet** or a
+**firewall** is blocking outgoing traffic. If you want to see what the agent
+itself reports, open it with **Edit**: the **Status** tab has the details.
 
 ## Your printers show up on their own
 
@@ -130,7 +98,8 @@ It's **normal** for a printer not to appear on its own in two cases:
 
 - **It's on another network.** Printers' announcements don't cross from one
   network to another.
-- **The agent runs on Windows or Mac.** Docker runs in a virtual machine there.
+- **The agent runs in Docker Desktop**, on Windows or Mac. Docker runs in a
+  virtual machine there. This doesn't happen with the Windows installer.
 
 You don't lose anything because of it: you add it yourself and it works exactly
 the same, with camera and controls if that machine has them. Click **Add by IP**.
@@ -259,18 +228,18 @@ asks you which one connects the printer.
 
 When you switch it back on, the agent comes back by itself. It also updates
 itself: when a new version comes out, it downloads it and restarts with it,
-without you touching the manifest. You'll only have to do something if we tell
+without you touching anything. You'll only have to do something if we tell
 you on screen.
 
 ### Why can't I click "Add by IP"?
 
 Because none of your agents is connected, and the text under the button says so.
-If you haven't installed it yet, use **Install** on its row; if it was already
+If you haven't installed it yet, follow the guide for your device; if it was already
 working, check that the computer is on and has internet.
 
 :::info 💡 Need help?
 Write to us from the [contact page](/contact) or open a thread on
-[our Discord](/help/soporte-por-discord). If you tell us which printers you have,
+[our Discord](/help/soporte). If you tell us which printers you have,
 we'll tell you exactly what to do with each one.
 :::
 
@@ -281,7 +250,6 @@ Enjoy having your whole fleet in view, wherever you are.
 ## Related documentation
 
 - [Connecting printers](/help/conectar-impresoras): the two routes and which one suits you
-- [The local agent](/help/el-agente-local): the full reference
-- [Deploying the agent](/help/desplegar-el-agente): the technical detail, if you need it
+- [The local agent](/help/el-agente-local): the full reference, with every device it installs on
 - [Connection types](/help/tipos-de-conexion): what each printer family allows
 - [Compatible printers](/help/impresoras-compatibles): look up your model here

@@ -3,7 +3,7 @@ slug: connect-printers-local-network-agent
 title: "Conecta tus impresoras 3D por tu red, sin la nube"
 description: "Con BolloPrint conectas Prusa, Klipper, Elegoo, Anycubic y Bambu Lab (en Modo LAN) por tu red local, sin Bambu Cloud: cada impresión y su cámara en un solo panel."
 date: 2026-10-12
-updated: 2026-10-16
+updated: 2026-12-20
 tags: [tutoriales]
 cover: 01-portada.webp
 ---
@@ -24,87 +24,55 @@ lo que ve.
 
 ## Dónde instalarlo
 
-El agente vive en **cualquier equipo del taller que no apagues**: un NAS, un
-mini-PC, una Raspberry Pi o el PC del taller. Solo necesita que esté **siempre
-encendido** y que tenga **Docker**.
+El agente vive en **cualquier equipo del taller que no apagues**. No hace falta
+comprar nada: casi siempre sirve algo que ya tienes. Lo ideal es que esté **en la
+misma red que las impresoras**, porque así las encuentra él solo. Si no es
+posible, las añades a mano y funcionan igual.
 
-Lo ideal es que esté **en la misma red que las impresoras**, porque así las
-encuentra él solo. Si no es posible, las añades a mano y funcionan igual.
+Elige el tuyo. Cada guía te lleva paso a paso:
+
+- **[PC con Windows](/blog/install-bolloprint-agent-windows)**: un instalador, como cualquier programa.
+- **[Synology](/help/agente-en-synology)**: un paquete de DSM, desde el Centro de paquetes.
+- **[QNAP](/help/agente-en-qnap)**: una aplicación del App Center.
+- **[TrueNAS](/help/agente-en-truenas)**: una app que se instala pegando un YAML.
+- **[Home Assistant](/help/agente-en-home-assistant)**: una app de Home Assistant OS.
+- **[Docker](/help/agente-en-docker)**: en cualquier equipo con Docker o Portainer, como un mini-PC, una Raspberry Pi o un servidor.
+- **[Kubernetes](/help/agente-en-kubernetes)**: si ya tienes un clúster, k3s incluido.
+
+En los cinco primeros lo instalas como cualquier otra aplicación de tu equipo,
+abres su página y pulsas **Vincular con BolloPrint**: no hay códigos que copiar.
+En Docker y Kubernetes, BolloPrint te da un **manifiesto** con las claves del
+agente ya puestas, y lo pegas en tu equipo.
+
+:::info 💡 Si tu equipo tiene paquete, usa el paquete
+Se instala con menos pasos y se vincula con un clic. Docker es la opción para
+todo lo demás.
+:::
 
 ## Crea el agente en BolloPrint
 
-Empieza en BolloPrint. Ve a **Configuración → Impresoras**. Verás tres pestañas:
-**Impresoras** (todas tus máquinas, lleguen por donde lleguen), **Agente local** y
-**Bambu Cloud**. Abre **Agente local** y pulsa **Nuevo agente**.
-
-Ponle un nombre que te siga diciendo algo dentro de seis meses: **nómbralo por
-dónde está, no por lo que es**. «Planta baja» o «Nave 2» sirven; «Agente 1», no.
-Luego pulsa **Crear agente**.
+Todas las guías empiezan en el mismo sitio: **Configuración → Impresoras**. Verás
+tres pestañas: **Impresoras** (todas tus máquinas, lleguen por donde lleguen),
+**Agente local** y **Bambu Cloud**. Abre **Agente local**, pulsa **Nuevo agente**
+y elige dónde lo vas a instalar.
 
 ![La pestaña Agente local, con dos agentes en línea y el botón Nuevo agente](/blog/media/2026-09-08-impresoras-red-local-agente/02-nuevo-agente-es.png)
 
-## Copia la plantilla
-
-Al crearlo, BolloPrint te muestra una **plantilla**: un texto que ya lleva
-**escrito** todo lo tuyo, las claves de tu agente y la versión que toca. No hay
-nada que sustituir ni que rellenar.
-
-Elige el formato que uses (**Docker Compose** es el habitual), pulsa **Copiar** y,
-cuando la tengas a salvo, **Guardar**.
-
-![La plantilla de despliegue del agente nuevo, con el botón Copiar](/blog/media/2026-09-08-impresoras-red-local-agente/03-plantilla-es.png "75%")
-
-:::warning 🔐 Cópiala ahora: las claves solo se muestran una vez
-No las guardamos, así que no podemos volver a enseñártelas. Si pierdes la
-plantilla, no pasa nada: abre el agente con **Editar** (en su menú **⋮**), ve a la
-pestaña **Despliegue** y pulsa **Regenerar claves**. Si todavía no se ha
-conectado nunca, no se corta nada.
-:::
-
-## Pega la plantilla en tu equipo
-
-Esto ya se hace en tu equipo, no en BolloPrint, y depende de dónde lo instales:
-
-- **NAS Synology**: instala **Container Manager** desde el **Centro de paquetes**,
-  ve a **Proyecto → Crear**, pega la plantilla y créalo. Sin escribir ningún
-  comando.
-- **Windows o Mac**: instala **Docker Desktop**, guarda la plantilla en una
-  carpeta como `docker-compose.yml` y, desde esa carpeta, ejecuta
-  `docker compose up -d`.
-- **Linux**: instala **Docker** con el gestor de paquetes de tu distribución,
-  guarda la plantilla como `docker-compose.yml` y ejecuta ahí
-  `docker compose up -d`.
-- **Portainer**: pega la misma plantilla en un stack y despliégalo.
-
-:::info 💡 En Windows y Mac, las impresoras no se descubren solas
-Ahí Docker corre dentro de una máquina virtual, que no ve los avisos que las
-impresoras envían a tu red. El agente funciona igual, pero las impresoras las
-añades tú, como se explica más abajo.
-:::
-
-## Si te atascas, pulsa «Instalar»
-
-Mientras el agente no se haya conectado ni una vez, su fila dice **Sin
-instalar**. No es un error: no se ha caído nada, solo falta instalarlo.
-
-En esa misma fila tienes el botón **Instalar**. Al pulsarlo se despliegan los
-pasos que acabas de leer, en corto, con un enlace a la **Ayuda**, otro a este
-**Artículo del blog** y un botón para preguntarnos en **Discord**. Si no guardaste
-la plantilla, el paso 3 te lleva directo a generar una nueva.
-
-![Un agente sin instalar con el panel Instalar abierto: los tres pasos, la ayuda y Discord](/blog/media/2026-09-08-impresoras-red-local-agente/04-instalar-es.png)
+Si tienes más de un agente, **nómbralo por dónde está, no por lo que es**:
+«Planta baja» o «Nave 2» te seguirán diciendo algo dentro de seis meses;
+«Agente 1», no.
 
 ## Comprueba que está en línea
 
-Vuelve a BolloPrint: en menos de un minuto, el agente pasa a **En línea**, con el
-nombre del equipo donde corre y la versión que lleva.
+Al terminar la guía de tu equipo, vuelve a BolloPrint: en menos de un minuto, el
+agente pasa a **En línea**, con el nombre del equipo donde corre y la versión que
+lleva.
 
 ![El agente en estado En línea](/blog/media/2026-09-08-impresoras-red-local-agente/05-en-linea-es.png)
 
-Si no lo hace, casi siempre es por una de tres causas: la plantilla se **pegó a
-medias**, el equipo **no tiene internet** o un **cortafuegos** bloquea la salida.
-Si quieres ver qué cuenta el propio agente, ábrelo con **Editar**: la pestaña
-**Estado** lo detalla.
+Si no lo hace, casi siempre es porque el equipo **no tiene internet** o un
+**cortafuegos** bloquea la salida. Si quieres ver qué cuenta el propio agente,
+ábrelo con **Editar**: la pestaña **Estado** lo detalla.
 
 ## Tus impresoras aparecen solas
 
@@ -126,8 +94,8 @@ código de acceso»), para que lo tengas a mano.
 Que una impresora no aparezca sola es **normal** en dos casos:
 
 - **Está en otra red.** Los avisos de las impresoras no pasan de una red a otra.
-- **El agente funciona en Windows o Mac.** Ahí Docker corre en una máquina
-  virtual.
+- **El agente funciona en Docker Desktop**, en Windows o en Mac. Ahí Docker
+  corre en una máquina virtual. Con el instalador de Windows no pasa.
 
 No pierdes nada por ello: la añades tú y funciona exactamente igual, con cámara y
 con mandos si esa máquina los tiene. Pulsa **Añadir por IP**. Son tres pasos.
@@ -253,18 +221,18 @@ cuál la conecta.
 ### ¿Qué pasa si apago el equipo o sale una versión nueva?
 
 Al encenderlo, el agente vuelve solo. También se actualiza solo: cuando sale una
-versión nueva, la descarga y se reinicia con ella, sin que tengas que tocar la
-plantilla. Solo tendrás que hacer algo si te avisamos en pantalla.
+versión nueva, la descarga y se reinicia con ella, sin que tengas que tocar
+nada. Solo tendrás que hacer algo si te avisamos en pantalla.
 
 ### ¿Por qué no puedo pulsar «Añadir por IP»?
 
 Porque ninguno de tus agentes está conectado, y debajo del botón te lo dice. Si
-todavía no lo has instalado, usa **Instalar** en su fila; si ya funcionaba,
+todavía no lo has instalado, sigue la guía de tu equipo; si ya funcionaba,
 comprueba que el equipo esté encendido y con internet.
 
 :::info 💡 ¿Necesitas ayuda?
 Escríbenos desde la [página de contacto](/contact) o abre un hilo en
-[nuestro Discord](/help/soporte-por-discord). Si nos dices qué impresoras tienes,
+[nuestro Discord](/help/soporte). Si nos dices qué impresoras tienes,
 te decimos exactamente qué hacer con cada una.
 :::
 
@@ -275,7 +243,6 @@ Que disfrutes de tener toda tu flota a la vista, estés donde estés.
 ## Documentación relacionada
 
 - [Conectar impresoras](/help/conectar-impresoras): las dos vías y cuál te conviene
-- [El agente local](/help/el-agente-local): la referencia completa
-- [Desplegar el agente](/help/desplegar-el-agente): el detalle técnico, si lo necesitas
+- [El agente local](/help/el-agente-local): la referencia completa, con todos los equipos donde se instala
 - [Tipos de conexión](/help/tipos-de-conexion): qué permite cada familia de impresora
 - [Impresoras compatibles](/help/impresoras-compatibles): busca aquí tu modelo

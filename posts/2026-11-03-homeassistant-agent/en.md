@@ -27,7 +27,7 @@ workshop with one button.
 - **Home Assistant OS**. That's the installation type with an app store. If your
   Home Assistant runs in Docker ("Container"), it has no apps: install the agent
   with Docker instead, as explained in
-  [Agent on Docker](/help/agente-en-docker).
+  [the Docker article](/blog/install-bolloprint-agent-docker).
 - **A 64-bit machine**: a mini-PC or PC with an Intel or AMD processor, a
   Raspberry Pi 4 or 5, or a Home Assistant Green or Yellow. A Raspberry Pi 3 or
   any 32-bit system won't do.
@@ -178,7 +178,8 @@ what the agent is doing and, if it stops, why. The most common snags:
 - **Your workshop isn't listed when linking**: only the workshop owner can link
   an agent.
 
-Everything else, step by step, is in the guide
+To add your printers brand by brand, follow the
+[local network tutorial](/blog/connect-printers-local-network-agent). Everything else, step by step, is in the guide
 [**Agent on Home Assistant**](/help/agente-en-home-assistant).
 
 Enjoy having your printers in view, with Home Assistant as the bridge.

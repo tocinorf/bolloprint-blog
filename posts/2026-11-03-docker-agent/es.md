@@ -22,8 +22,8 @@ que usa **Docker**, ese equipo es todo lo que necesita el agente.
 
 :::info 💡 ¿Tu equipo es una Synology, un QNAP, un TrueNAS, un PC con Windows o Home Assistant?
 Entonces mira antes su paquete: se instala como cualquier otra aplicación y se
-vincula con un clic, sin manifiesto de por medio. Tienes todas las opciones en
-[el agente local](/help/el-agente-local). Docker es para todo lo demás.
+vincula con un clic, sin manifiesto de por medio. Los tienes todos en el
+[tutorial de red local](/blog/connect-printers-local-network-agent). Docker es para todo lo demás.
 :::
 
 ## Qué necesitas
@@ -40,7 +40,7 @@ de 512 MB de memoria y la imagen funciona igual en Intel/AMD que en ARM.
 Ahí Docker corre dentro de una máquina virtual que no ve tu red, así que las
 impresoras no se descubren solas. El agente funciona exactamente igual; solo que
 añades cada impresora por su IP. En Windows, el
-[instalador de Windows](/help/agente-en-windows) no tiene esa limitación.
+[instalador de Windows](/blog/install-bolloprint-agent-windows) no tiene esa limitación.
 :::
 
 ## 1. Crea el agente en BolloPrint

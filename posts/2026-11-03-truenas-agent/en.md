@@ -165,4 +165,4 @@ Enjoy having your printers in view, with your TrueNAS as the bridge.
 - [Agent on TrueNAS](/help/agente-en-truenas): the full reference, with troubleshooting
 - [The local agent](/help/el-agente-local): what it is and which printers it connects
 - [Local network printers](/help/impresoras-por-red-local): adding each brand once the agent is online
-- [Agent on Docker](/help/agente-en-docker): if you'd rather run it on any computer with Docker
+- [Docker: connect all your 3D printers](/blog/install-bolloprint-agent-docker): if you'd rather run it on any computer with Docker

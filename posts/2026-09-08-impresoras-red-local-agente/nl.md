@@ -3,7 +3,7 @@ slug: connect-printers-local-network-agent
 title: "Verbind je 3D-printers via je eigen netwerk, zonder cloud"
 description: "Met BolloPrint verbind je Prusa, Klipper, Elegoo, Anycubic en Bambu Lab (in LAN-modus) via je lokale netwerk, zonder Bambu Cloud: elke print en zijn camera in één overzicht."
 date: 2026-10-12
-updated: 2026-10-16
+updated: 2026-12-20
 tags: [handleidingen]
 cover: 01-portada.webp
 ---
@@ -27,90 +27,54 @@ vertelt wat hij ziet.
 
 ## Waar je hem installeert
 
-De agent draait op **elke computer in de werkplaats die je niet uitzet**: een
-NAS, een mini-pc, een Raspberry Pi of de pc van de werkplaats. Hij moet alleen
-**altijd aanstaan** en **Docker** hebben.
+De agent draait op **elke computer in de werkplaats die je niet uitzet**. Je
+hoeft niets te kopen: bijna altijd volstaat iets wat je al hebt. Het mooist is
+het als hij **op hetzelfde netwerk zit als de printers**, want dan vindt hij ze
+zelf. Lukt dat niet, dan voeg je ze met de hand toe en werken ze precies zo.
 
-Het mooist is het als hij **op hetzelfde netwerk zit als de printers**, want dan
-vindt hij ze zelf. Lukt dat niet, dan voeg je ze met de hand toe en werken ze
-precies zo.
+Kies de jouwe. Elke handleiding neemt je stap voor stap mee:
+
+- **[Windows-pc](/blog/install-bolloprint-agent-windows)**: een installatieprogramma, zoals bij elk ander programma.
+- **[Synology](/help/agente-en-synology)**: een DSM-pakket uit het Package Center.
+- **[QNAP](/help/agente-en-qnap)**: een app uit het App Center.
+- **[TrueNAS](/help/agente-en-truenas)**: een app die je installeert door een YAML te plakken.
+- **[Home Assistant](/help/agente-en-home-assistant)**: een app voor Home Assistant OS.
+- **[Docker](/help/agente-en-docker)**: op elke computer met Docker of Portainer, zoals een mini-pc, een Raspberry Pi of een server.
+- **[Kubernetes](/help/agente-en-kubernetes)**: als je al een cluster hebt, k3s inbegrepen.
+
+Bij de eerste vijf installeer je hem zoals elke andere app op je apparaat, open
+je zijn pagina en klik je op **Koppelen met BolloPrint**: geen codes om te
+kopiëren. Bij Docker en Kubernetes geeft BolloPrint je een **manifest** met de
+sleutels van de agent er al in, en dat plak je op je computer.
+
+:::info 💡 Heeft je apparaat een pakket, gebruik dan het pakket
+Het installeert in minder stappen en koppelt met één klik. Docker is de optie
+voor al het andere.
+:::
 
 ## Maak de agent aan in BolloPrint
 
-Je begint in BolloPrint. Ga naar **Instellingen → Printers**. Je ziet drie
-tabbladen: **Printers** (al je machines, hoe ze ook binnenkomen), **Lokale agent**
-en **Bambu Cloud**. Open **Lokale agent** en klik op **Nieuwe agent**.
-
-Geef hem een naam die je over zes maanden nog iets zegt: **noem hem naar waar hij
-staat, niet naar wat hij is**. “Begane grond” of “Hal 2” zijn prima; “Agent 1”
-niet. Klik daarna op **Agent aanmaken**.
+Alle handleidingen beginnen op dezelfde plek: **Instellingen → Printers**. Je
+ziet drie tabbladen: **Printers** (al je machines, hoe ze ook binnenkomen),
+**Lokale agent** en **Bambu Cloud**. Open **Lokale agent**, klik op **Nieuwe
+agent** en kies waar je hem gaat installeren.
 
 ![Het tabblad Lokale agent, met twee agents online en de knop Nieuwe agent](/blog/media/2026-09-08-impresoras-red-local-agente/02-nuevo-agente-en.png)
 
-## Kopieer het sjabloon
-
-Bij het aanmaken laat BolloPrint je een **sjabloon** zien: een tekst waarin alles
-van jou al **is ingevuld**, de sleutels van je agent en de juiste versie. Er hoeft
-niets vervangen of ingevuld te worden.
-
-Kies het formaat dat je gebruikt (**Docker Compose** is het gebruikelijke), klik op
-**Kopiëren** en, als je het veilig hebt opgeslagen, op **Opslaan**.
-
-![Het installatiesjabloon van de nieuwe agent, met de knop Kopiëren](/blog/media/2026-09-08-impresoras-red-local-agente/03-plantilla-en.png "75%")
-
-:::warning 🔐 Kopieer het nu: de sleutels worden maar één keer getoond
-We bewaren ze niet, dus we kunnen ze je niet nog een keer laten zien. Ben je het
-sjabloon kwijt, geen probleem: open de agent met **Bewerken** (in zijn menu
-**⋮**), ga naar het tabblad **Installatie** en klik op **Sleutels opnieuw
-genereren**. Als hij nog nooit verbonden is geweest, wordt er niets onderbroken.
-:::
-
-## Plak het sjabloon op je computer
-
-Dit doe je op je computer, niet in BolloPrint, en het hangt af van waar je hem
-installeert:
-
-- **Synology-NAS**: installeer **Container Manager** via het **Pakketcentrum**,
-  ga naar **Project → Maken**, plak het sjabloon en maak het project aan. Zonder
-  één commando te typen.
-- **Windows of Mac**: installeer **Docker Desktop**, sla het sjabloon in een map
-  op als `docker-compose.yml` en voer in die map
-  `docker compose up -d` uit.
-- **Linux**: installeer **Docker** met de pakketbeheerder van je distributie,
-  sla het sjabloon op als `docker-compose.yml` en voer daar
-  `docker compose up -d` uit.
-- **Portainer**: plak hetzelfde sjabloon in een stack en implementeer die.
-
-:::info 💡 Op Windows en Mac worden printers niet vanzelf gevonden
-Daar draait Docker in een virtuele machine, die de signalen niet ziet die de
-printers op je netwerk uitsturen. De agent werkt net zo goed, maar de printers
-voeg je zelf toe, zoals hieronder staat uitgelegd.
-:::
-
-## Kom je er niet uit, klik dan op “Installeren”
-
-Zolang de agent nog nooit verbinding heeft gemaakt, staat er in zijn rij **Niet
-geïnstalleerd**. Dat is geen fout: er is niets uitgevallen, hij moet alleen nog
-geïnstalleerd worden.
-
-In diezelfde rij staat de knop **Installeren**. Als je erop klikt, klappen de
-stappen open die je net hebt gelezen, in het kort, met een link naar de
-**Hulp**, een naar dit **Blogartikel** en een knop om het ons op **Discord** te
-vragen. Heb je het sjabloon niet bewaard, dan brengt stap 3 je meteen naar het
-maken van een nieuw sjabloon.
-
-![Een niet-geïnstalleerde agent met het paneel Installeren open: de drie stappen, de hulp en Discord](/blog/media/2026-09-08-impresoras-red-local-agente/04-instalar-en.png)
+Heb je meer dan één agent, **noem hem dan naar waar hij staat, niet naar wat
+hij is**: “Begane grond” of “Hal 2” zeggen je over zes maanden nog iets;
+“Agent 1” niet.
 
 ## Controleer of hij online is
 
-Ga terug naar BolloPrint: binnen een minuut springt de agent op **Online**, met
-de naam van de computer waarop hij draait en de versie die hij heeft.
+Ben je klaar met de handleiding voor je apparaat, ga dan terug naar BolloPrint:
+binnen een minuut springt de agent op **Online**, met de naam van de computer
+waarop hij draait en de versie die hij heeft.
 
 ![De agent met de status Online](/blog/media/2026-09-08-impresoras-red-local-agente/05-en-linea-en.png)
 
-Gebeurt dat niet, dan is het bijna altijd een van deze drie oorzaken: het
-sjabloon is **maar half geplakt**, de computer **heeft geen internet** of een
-**firewall** blokkeert het uitgaande verkeer. Wil je zien wat de agent zelf
+Gebeurt dat niet, dan heeft de computer bijna altijd **geen internet** of
+blokkeert een **firewall** het uitgaande verkeer. Wil je zien wat de agent zelf
 meldt, open hem dan met **Bewerken**: het tabblad **Status** geeft alle details.
 
 ## Je printers verschijnen vanzelf
@@ -134,8 +98,8 @@ Dat een printer niet vanzelf verschijnt, is in twee gevallen **normaal**:
 
 - **Hij zit op een ander netwerk.** De signalen van printers gaan niet van het
   ene netwerk naar het andere.
-- **De agent draait op Windows of Mac.** Daar draait Docker in een virtuele
-  machine.
+- **De agent draait in Docker Desktop**, op Windows of Mac. Daar draait Docker
+  in een virtuele machine. Met het Windows-installatieprogramma gebeurt dat niet.
 
 Je verliest er niets door: je voegt hem zelf toe en hij werkt precies hetzelfde,
 met camera en bediening als die machine dat heeft. Klik op **Toevoegen via IP**.
@@ -269,18 +233,18 @@ via IP** je welke agent de printer verbindt.
 
 Als je hem weer aanzet, komt de agent vanzelf terug. Hij werkt zichzelf ook bij:
 als er een nieuwe versie uitkomt, downloadt hij die en start hij ermee opnieuw,
-zonder dat je aan het sjabloon hoeft te komen. Je hoeft alleen iets te doen als
+zonder dat je ergens aan hoeft te komen. Je hoeft alleen iets te doen als
 we je dat op het scherm laten weten.
 
 ### Waarom kan ik niet op “Toevoegen via IP” klikken?
 
 Omdat geen van je agents verbonden is, en dat staat ook onder de knop. Heb je hem
-nog niet geïnstalleerd, gebruik dan **Installeren** in zijn rij; werkte hij al,
+nog niet geïnstalleerd, volg dan de handleiding voor je apparaat; werkte hij al,
 controleer dan of de computer aanstaat en internet heeft.
 
 :::info 💡 Hulp nodig?
 Schrijf ons via de [contactpagina](/contact) of open een draad op
-[onze Discord](/help/soporte-por-discord). Als je ons vertelt welke printers je
+[onze Discord](/help/soporte). Als je ons vertelt welke printers je
 hebt, zeggen we je precies wat je met elk ervan moet doen.
 :::
 
@@ -291,7 +255,6 @@ Veel plezier met je hele vloot in beeld, waar je ook bent.
 ## Gerelateerde documentatie
 
 - [Printers verbinden](/help/conectar-impresoras): de twee routes en welke bij je past
-- [De lokale agent](/help/el-agente-local): de volledige naslag
-- [De agent installeren](/help/desplegar-el-agente): de technische details, als je ze nodig hebt
+- [De lokale agent](/help/el-agente-local): de volledige naslag, met alle apparaten waarop hij draait
 - [Verbindingstypen](/help/tipos-de-conexion): wat elke printerfamilie mogelijk maakt
 - [Compatibele printers](/help/impresoras-compatibles): zoek hier je model

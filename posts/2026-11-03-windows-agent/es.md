@@ -2,10 +2,9 @@
 slug: install-bolloprint-agent-windows
 title: "Windows: conecta todas tus impresoras 3D"
 description: "¿Un PC del taller que nunca se apaga? Instala el agente con su asistente, vincúlalo y conecta tus Bambu Lab, Prusa o Klipper por tu red local, sin la nube."
-date: 2026-11-03
-updated: 2026-11-03
+date: 2026-12-20
+updated: 2026-12-20
 tags: [tutoriales]
-draft: true
 ---
 
 Casi todos los talleres tienen uno: el PC del rincón que hace funcionar el
@@ -73,7 +72,8 @@ Entonces tu PC tiene activado el **Control inteligente de aplicaciones**
 (*Smart App Control*). Bloquea los programas sin firma y no deja hacer
 excepciones. No te recomendamos desactivarlo. Mejor pon el agente en **otro
 equipo siempre encendido de la misma red** (un NAS, una Raspberry Pi, otro PC):
-las opciones están en [El agente local](/help/el-agente-local).
+los tienes todos en el
+[tutorial de red local](/blog/connect-printers-local-network-agent).
 :::
 
 ## 3. Sigue el asistente

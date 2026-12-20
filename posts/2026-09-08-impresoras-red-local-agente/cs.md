@@ -3,7 +3,7 @@ slug: connect-printers-local-network-agent
 title: "Připojte 3D tiskárny přes svou síť, bez cloudu"
 description: "S BolloPrint připojíte Prusu, Klipper, Elegoo, Anycubic i Bambu Lab (v režimu LAN) přes místní síť, bez Bambu Cloud: každý tisk a jeho kamera na jednom panelu."
 date: 2026-10-12
-updated: 2026-10-16
+updated: 2026-12-20
 tags: [návody]
 cover: 01-portada.webp
 ---
@@ -25,89 +25,54 @@ to, co vidí.
 
 ## Kam ho nainstalovat
 
-Agent běží na **jakémkoli počítači v dílně, který nevypínáte**: na NAS, mini-PC,
-Raspberry Pi nebo dílenském PC. Potřebuje jen, aby byl **stále zapnutý** a měl
-**Docker**.
+Agent běží na **jakémkoli počítači v dílně, který nevypínáte**. Nemusíte nic
+kupovat: skoro vždy poslouží něco, co už máte. Ideální je, když je **ve stejné
+síti jako tiskárny**, protože pak je najde sám. Pokud to nejde, přidáte je ručně
+a fungují stejně.
 
-Ideální je, když je **ve stejné síti jako tiskárny**, protože pak je najde sám.
-Pokud to nejde, přidáte je ručně a fungují stejně.
+Vyberte si ten svůj. Každý návod vás provede krok za krokem:
+
+- **[PC s Windows](/blog/install-bolloprint-agent-windows)**: instalátor jako u každého jiného programu.
+- **[Synology](/help/agente-en-synology)**: balíček DSM z Centra balíčků.
+- **[QNAP](/help/agente-en-qnap)**: aplikace z App Center.
+- **[TrueNAS](/help/agente-en-truenas)**: aplikace, kterou nainstalujete vložením YAML.
+- **[Home Assistant](/help/agente-en-home-assistant)**: aplikace pro Home Assistant OS.
+- **[Docker](/help/agente-en-docker)**: na jakémkoli počítači s Dockerem nebo Portainerem, třeba na mini-PC, Raspberry Pi nebo serveru.
+- **[Kubernetes](/help/agente-en-kubernetes)**: pokud už máte cluster, včetně k3s.
+
+U prvních pěti ho nainstalujete jako jakoukoli jinou aplikaci svého zařízení,
+otevřete jeho stránku a kliknete na **Propojit s BolloPrint**: žádné kódy ke
+kopírování. U Dockeru a Kubernetes vám BolloPrint dá **manifest** s už
+doplněnými klíči agenta a vy ho vložíte na svém počítači.
+
+:::info 💡 Má-li vaše zařízení balíček, použijte balíček
+Instaluje se na méně kroků a propojí se jedním kliknutím. Docker je volba pro
+všechno ostatní.
+:::
 
 ## Vytvořte agenta v BolloPrint
 
-Začněte v BolloPrint. Přejděte do **Nastavení → Tiskárny**. Uvidíte tři karty:
-**Tiskárny** (všechny vaše stroje, ať jsou připojené jakkoli), **Místní agent**
-a **Bambu Cloud**. Otevřete **Místní agent** a klikněte na **Nový agent**.
-
-Dejte mu název, který vám bude něco říkat i za půl roku: **pojmenujte ho podle
-toho, kde stojí, ne podle toho, co je**. „Přízemí“ nebo „Hala 2“ poslouží,
-„Agent 1“ ne. Potom klikněte na **Vytvořit agenta**.
+Všechny návody začínají na stejném místě: **Nastavení → Tiskárny**. Uvidíte tři
+karty: **Tiskárny** (všechny vaše stroje, ať jsou připojené jakkoli), **Místní
+agent** a **Bambu Cloud**. Otevřete **Místní agent**, klikněte na **Nový agent**
+a vyberte, kam ho nainstalujete.
 
 ![Karta Místní agent se dvěma agenty online a tlačítkem Nový agent](/blog/media/2026-09-08-impresoras-red-local-agente/02-nuevo-agente-en.png)
 
-## Zkopírujte šablonu
-
-Po vytvoření vám BolloPrint ukáže **šablonu**: text, ve kterém je už **vyplněno**
-všechno vaše, tedy klíče vašeho agenta a správná verze. Nic není potřeba
-nahrazovat ani doplňovat.
-
-Vyberte formát, který používáte (**Docker Compose** je nejběžnější), klikněte na
-**Kopírovat** a jakmile ji budete mít v bezpečí, na **Uložit**.
-
-![Šablona nasazení nového agenta s tlačítkem Kopírovat](/blog/media/2026-09-08-impresoras-red-local-agente/03-plantilla-en.png "75%")
-
-:::warning 🔐 Zkopírujte ji hned: klíče se zobrazí jen jednou
-Neukládáme je, takže vám je nemůžeme ukázat znovu. Pokud šablonu ztratíte, nic
-se neděje: otevřete agenta přes **Upravit** (v jeho nabídce **⋮**), přejděte na
-kartu **Nasazení** a klikněte na **Přegenerovat klíče**. Pokud se agent ještě
-nikdy nepřipojil, nic se nepřeruší.
-:::
-
-## Vložte šablonu do svého počítače
-
-Tohle už se dělá na vašem počítači, ne v BolloPrint, a postup závisí na tom, kam
-agenta instalujete:
-
-- **NAS Synology**: nainstalujte **Container Manager** z **Centra balíčků**,
-  přejděte do **Projekt → Vytvořit**, vložte šablonu a projekt vytvořte. Bez
-  psaní jediného příkazu.
-- **Windows nebo Mac**: nainstalujte **Docker Desktop**, uložte šablonu do
-  složky jako `docker-compose.yml` a z této složky spusťte
-  `docker compose up -d`.
-- **Linux**: nainstalujte **Docker** pomocí správce balíčků své distribuce,
-  uložte šablonu jako `docker-compose.yml` a ve stejné složce spusťte
-  `docker compose up -d`.
-- **Portainer**: vložte stejnou šablonu do stacku a nasaďte ho.
-
-:::info 💡 Ve Windows a na Macu se tiskárny nenajdou samy
-Docker tam běží uvnitř virtuálního stroje, který nevidí oznámení, jež tiskárny
-posílají do vaší sítě. Agent funguje stejně, ale tiskárny přidáte ručně, jak je
-popsáno níže.
-:::
-
-## Pokud si nevíte rady, klikněte na „Instalovat“
-
-Dokud se agent ani jednou nepřipojí, je v jeho řádku stav **Nenainstalováno**.
-Není to chyba: nic nespadlo, jen ho ještě zbývá nainstalovat.
-
-Ve stejném řádku je tlačítko **Instalovat**. Po kliknutí se ve zkratce rozbalí
-kroky popsané výše, s odkazem **Nápověda**, dalším odkazem **Článek na blogu**,
-který vede na tento text, a tlačítkem, kterým se nás můžete zeptat na
-**Discordu**. Pokud šablonu nemáte uloženou, krok 3 vás zavede rovnou
-k vygenerování nové.
-
-![Nenainstalovaný agent s otevřeným panelem Instalovat: tři kroky, nápověda a Discord](/blog/media/2026-09-08-impresoras-red-local-agente/04-instalar-en.png)
+Máte-li víc agentů, **pojmenujte ho podle toho, kde stojí, ne podle toho, co
+je**: „Přízemí“ nebo „Hala 2“ vám bude něco říkat i za půl roku, „Agent 1“ ne.
 
 ## Ověřte, že je online
 
-Vraťte se do BolloPrint: za necelou minutu přejde agent do stavu **Online**
-a ukáže název počítače, na kterém běží, a svou verzi.
+Až dokončíte návod pro své zařízení, vraťte se do BolloPrint: za necelou minutu
+přejde agent do stavu **Online** a ukáže název počítače, na kterém běží, a svou
+verzi.
 
 ![Agent ve stavu Online](/blog/media/2026-09-08-impresoras-red-local-agente/05-en-linea-en.png)
 
-Pokud se to nestane, téměř vždy jde o jednu ze tří příčin: šablona byla **vložena
-jen zčásti**, počítač **nemá internet** nebo odchozí provoz blokuje **firewall**.
-Chcete-li vidět, co hlásí sám agent, otevřete ho přes **Upravit**: podrobnosti
-najdete na kartě **Stav**.
+Pokud se to nestane, téměř vždy počítač **nemá internet** nebo odchozí provoz
+blokuje **firewall**. Chcete-li vidět, co hlásí sám agent, otevřete ho přes
+**Upravit**: podrobnosti najdete na kartě **Stav**.
 
 ## Tiskárny se objeví samy
 
@@ -129,8 +94,8 @@ přístupový kód“), ať máte kód po ruce.
 To, že se tiskárna neobjeví sama, je **normální** ve dvou případech:
 
 - **Je v jiné síti.** Oznámení tiskáren nepřecházejí z jedné sítě do druhé.
-- **Agent běží ve Windows nebo na Macu.** Docker tam běží ve virtuálním
-  stroji.
+- **Agent běží v Docker Desktop**, ve Windows nebo na Macu. Docker tam běží
+  ve virtuálním stroji. S instalátorem pro Windows se to nestává.
 
 Nic tím neztrácíte: tiskárnu přidáte ručně a funguje úplně stejně, s kamerou
 i ovládáním, pokud je daný stroj má. Klikněte na **Přidat podle IP**. Jsou to tři
@@ -258,18 +223,18 @@ zeptá, který z nich tiskárnu připojuje.
 ### Co když vypnu počítač nebo vyjde nová verze?
 
 Po zapnutí počítače se agent vrátí sám. Aktualizuje se také sám: když vyjde nová
-verze, stáhne ji a restartuje se s ní a na šablonu přitom není potřeba sahat.
+verze, stáhne ji a restartuje se s ní a na nic přitom není potřeba sahat.
 Něco udělat budete muset, jen pokud vás na to upozorníme na obrazovce.
 
 ### Proč nemohu kliknout na „Přidat podle IP“?
 
 Protože žádný z vašich agentů není připojený a pod tlačítkem se to také píše.
-Pokud agenta ještě nemáte nainstalovaného, použijte **Instalovat** v jeho řádku.
+Pokud agenta ještě nemáte nainstalovaného, postupujte podle návodu pro své zařízení.
 Pokud už fungoval, zkontrolujte, že je počítač zapnutý a má internet.
 
 :::info 💡 Potřebujete pomoc?
 Napište nám přes [kontaktní stránku](/contact) nebo založte vlákno na
-[našem Discordu](/help/soporte-por-discord). Když nám řeknete, jaké tiskárny
+[našem Discordu](/help/soporte). Když nám řeknete, jaké tiskárny
 máte, poradíme vám přesně, co s každou z nich udělat.
 :::
 
@@ -280,7 +245,6 @@ Užijte si přehled o celé flotile, ať jste kdekoli.
 ## Související dokumentace
 
 - [Připojení tiskáren](/help/conectar-impresoras): dvě cesty a která se vám hodí
-- [Místní agent](/help/el-agente-local): kompletní referenční popis
-- [Nasazení agenta](/help/desplegar-el-agente): technické podrobnosti, pokud je potřebujete
+- [Místní agent](/help/el-agente-local): kompletní referenční popis se všemi zařízeními, kam ho lze nainstalovat
 - [Typy připojení](/help/tipos-de-conexion): co umožňuje která rodina tiskáren
 - [Kompatibilní tiskárny](/help/impresoras-compatibles): tady najdete svůj model

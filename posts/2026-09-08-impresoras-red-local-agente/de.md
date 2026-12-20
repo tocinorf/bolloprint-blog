@@ -3,7 +3,7 @@ slug: connect-printers-local-network-agent
 title: "Verbinde deine 3D-Drucker über dein Netzwerk, ohne Cloud"
 description: "Mit BolloPrint verbindest du Prusa, Klipper, Elegoo, Anycubic und Bambu Lab (im LAN-Modus) über dein lokales Netzwerk, ohne Bambu Cloud: jeder Druck und seine Kamera in einem Dashboard."
 date: 2026-10-12
-updated: 2026-10-16
+updated: 2026-12-20
 tags: [anleitungen]
 cover: 01-portada.webp
 ---
@@ -25,92 +25,58 @@ und BolloPrint mitteilt, was er sieht.
 
 ## Wo du ihn installierst
 
-Der Agent läuft auf **jedem Rechner in der Werkstatt, den du nicht ausschaltest**:
-einem NAS, einem Mini-PC, einem Raspberry Pi oder dem Werkstatt-PC. Er muss nur
-**immer eingeschaltet** sein und **Docker** haben.
+Der Agent läuft auf **jedem Rechner in der Werkstatt, den du nicht ausschaltest**.
+Kaufen musst du nichts: Fast immer reicht etwas, das du schon hast. Ideal ist es,
+wenn er **im selben Netzwerk wie die Drucker** steht, denn dann findet er sie von
+selbst. Wenn das nicht geht, fügst du sie von Hand hinzu, und sie funktionieren
+genauso.
 
-Ideal ist es, wenn er **im selben Netzwerk wie die Drucker** steht, denn dann
-findet er sie von selbst. Wenn das nicht geht, fügst du sie von Hand hinzu, und sie
-funktionieren genauso.
+Such dir deinen aus. Jede Anleitung führt dich Schritt für Schritt:
+
+- **[Windows-PC](/blog/install-bolloprint-agent-windows)**: ein Installer, wie bei jedem anderen Programm.
+- **[Synology](/help/agente-en-synology)**: ein DSM-Paket aus dem Paket-Zentrum.
+- **[QNAP](/help/agente-en-qnap)**: eine App aus dem App Center.
+- **[TrueNAS](/help/agente-en-truenas)**: eine App, die du installierst, indem du ein YAML einfügst.
+- **[Home Assistant](/help/agente-en-home-assistant)**: eine App für Home Assistant OS.
+- **[Docker](/help/agente-en-docker)**: auf jedem Rechner mit Docker oder Portainer, etwa einem Mini-PC, einem Raspberry Pi oder einem Server.
+- **[Kubernetes](/help/agente-en-kubernetes)**: wenn du schon einen Cluster hast, k3s eingeschlossen.
+
+Bei den ersten fünf installierst du ihn wie jede andere App auf deinem Gerät,
+öffnest seine Seite und klickst auf **Mit BolloPrint verknüpfen**: Es gibt keine
+Codes zu kopieren. Bei Docker und Kubernetes gibt dir BolloPrint ein **Manifest**,
+in dem die Schlüssel des Agenten schon stehen, und du fügst es auf deinem Rechner
+ein.
+
+:::info 💡 Hat dein Gerät ein Paket, nimm das Paket
+Es braucht weniger Schritte und wird mit einem Klick verknüpft. Docker ist die
+Option für alles andere.
+:::
 
 ## Leg den Agenten in BolloPrint an
 
-Du beginnst in BolloPrint. Geh zu **Einstellungen → Drucker**. Dort siehst du drei
-Reiter: **Drucker** (alle deine Maschinen, egal wie sie verbunden sind), **Lokaler
-Agent** und **Bambu Cloud**. Öffne **Lokaler Agent** und klick auf **Neuer Agent**.
-
-Gib ihm einen Namen, der dir auch in sechs Monaten noch etwas sagt: **Benenn ihn
-danach, wo er steht, nicht danach, was er ist.** „Erdgeschoss“ oder „Halle 2“
-passen; „Agent 1“ nicht. Dann klick auf **Agent anlegen**.
+Alle Anleitungen beginnen an derselben Stelle: **Einstellungen → Drucker**. Dort
+siehst du drei Reiter: **Drucker** (alle deine Maschinen, egal wie sie verbunden
+sind), **Lokaler Agent** und **Bambu Cloud**. Öffne **Lokaler Agent**, klick auf
+**Neuer Agent** und wähl aus, wo du ihn installierst.
 
 ![Der Reiter Lokaler Agent mit zwei Agenten online und dem Button Neuer Agent](/blog/media/2026-09-08-impresoras-red-local-agente/02-nuevo-agente-de.png)
 
-## Kopier das Manifest
-
-Beim Anlegen zeigt dir BolloPrint ein **Manifest**: einen Text, in dem alles, was
-zu dir gehört, **bereits eingetragen** ist, die Schlüssel deines Agenten und die
-passende Version. Es gibt nichts zu ersetzen oder auszufüllen.
-
-Wähl das Format, das du nutzt (**Docker Compose** ist der Normalfall), klick auf
-**Kopieren** und, sobald du es sicher abgelegt hast, auf **Speichern**.
-
-![Das Bereitstellungs-Manifest des neuen Agenten mit dem Button Kopieren](/blog/media/2026-09-08-impresoras-red-local-agente/03-plantilla-de.png "75%")
-
-:::warning 🔐 Kopier es jetzt: Die Schlüssel werden nur einmal angezeigt
-Wir speichern sie nicht, deshalb können wir sie dir nicht noch einmal zeigen. Wenn
-du das Manifest verlierst, ist das kein Drama: Öffne den Agenten mit
-**Bearbeiten** (in seinem **⋮**-Menü), geh zum Reiter **Bereitstellung** und klick
-auf **Schlüssel neu erzeugen**. Hat er sich noch nie verbunden, wird nichts
-unterbrochen.
-:::
-
-## Füg das Manifest auf deinem Rechner ein
-
-Das passiert auf deinem Rechner, nicht in BolloPrint, und hängt davon ab, wo du
-ihn installierst:
-
-- **Synology-NAS**: Installier **Container Manager** aus dem **Paket-Zentrum**,
-  geh zu **Projekt → Erstellen**, füg das Manifest ein und erstell das Projekt.
-  Ohne einen einzigen Befehl.
-- **Windows oder Mac**: Installier **Docker Desktop**, speicher das Manifest in
-  einem Ordner als `docker-compose.yml` und führ in diesem Ordner
-  `docker compose up -d` aus.
-- **Linux**: Installier **Docker** mit dem Paketmanager deiner Distribution,
-  speicher das Manifest als `docker-compose.yml` und führ dort
-  `docker compose up -d` aus.
-- **Portainer**: Füg dasselbe Manifest in einen Stack ein und stell ihn bereit.
-
-:::info 💡 Auf Windows und Mac werden die Drucker nicht von selbst gefunden
-Docker läuft dort in einer virtuellen Maschine, die die Meldungen nicht sieht, die
-die Drucker in dein Netzwerk schicken. Der Agent funktioniert genauso, aber die
-Drucker fügst du selbst hinzu, wie weiter unten erklärt.
-:::
-
-## Du hängst fest? Klick auf „Installieren“
-
-Solange sich der Agent kein einziges Mal verbunden hat, steht in seiner Zeile
-**Nicht installiert**. Das ist kein Fehler: Es ist nichts ausgefallen, er muss nur
-noch installiert werden.
-
-In derselben Zeile hast du den Button **Installieren**. Klickst du ihn an, klappen
-die Schritte auf, die du gerade gelesen hast, in Kurzform, mit einem Link zur
-**Hilfe**, einem zu diesem **Blogartikel** und einem Button, um uns auf **Discord**
-zu fragen. Hast du das Manifest nicht aufbewahrt, bringt dich Schritt 3 direkt
-dorthin, wo du ein neues erzeugst.
-
-![Ein noch nicht installierter Agent mit aufgeklapptem Installieren-Bereich: die drei Schritte, die Hilfe und Discord](/blog/media/2026-09-08-impresoras-red-local-agente/04-instalar-de.png)
+Wenn du mehr als einen Agenten hast, **benenn ihn danach, wo er steht, nicht
+danach, was er ist**: „Erdgeschoss“ oder „Halle 2“ sagen dir auch in sechs
+Monaten noch etwas, „Agent 1“ nicht.
 
 ## Prüf, ob er online ist
 
-Geh zurück zu BolloPrint: In weniger als einer Minute springt der Agent auf
-**Online**, mit dem Namen des Rechners, auf dem er läuft, und seiner Version.
+Wenn du mit der Anleitung für dein Gerät fertig bist, geh zurück zu BolloPrint:
+In weniger als einer Minute springt der Agent auf **Online**, mit dem Namen des
+Rechners, auf dem er läuft, und seiner Version.
 
 ![Der Agent im Status Online](/blog/media/2026-09-08-impresoras-red-local-agente/05-en-linea-de.png)
 
-Wenn nicht, liegt es fast immer an einer von drei Ursachen: Das Manifest wurde
-**nur halb eingefügt**, der Rechner hat **kein Internet**, oder eine **Firewall**
-blockiert den ausgehenden Verkehr. Wenn du sehen willst, was der Agent selbst
-meldet, öffne ihn mit **Bearbeiten**: Der Reiter **Status** zeigt die Details.
+Wenn nicht, liegt es fast immer daran, dass der Rechner **kein Internet** hat
+oder eine **Firewall** den ausgehenden Verkehr blockiert. Wenn du sehen willst, was
+der Agent selbst meldet, öffne ihn mit **Bearbeiten**: Der Reiter **Status** zeigt
+die Details.
 
 ## Deine Drucker erscheinen von selbst
 
@@ -134,8 +100,8 @@ Dass ein Drucker nicht von selbst erscheint, ist in zwei Fällen **normal**:
 
 - **Er ist in einem anderen Netzwerk.** Die Meldungen der Drucker gehen nicht von
   einem Netz ins andere.
-- **Der Agent läuft auf Windows oder Mac.** Docker läuft dort in einer virtuellen
-  Maschine.
+- **Der Agent läuft in Docker Desktop**, auf Windows oder Mac. Docker läuft dort
+  in einer virtuellen Maschine. Mit dem Windows-Installer passiert das nicht.
 
 Dir entgeht dadurch nichts: Du fügst ihn selbst hinzu, und er funktioniert
 genauso, mit Kamera und Steuerung, wenn die Maschine das hat. Klick auf **Per IP
@@ -269,18 +235,18 @@ hinzufügen**, welcher den Drucker verbindet.
 
 Beim Einschalten ist der Agent von selbst wieder da. Er aktualisiert sich auch
 selbst: Wenn eine neue Version herauskommt, lädt er sie herunter und startet damit
-neu, ohne dass du das Manifest anfassen musst. Du musst nur etwas tun, wenn wir dir
+neu, ohne dass du etwas anfassen musst. Du musst nur etwas tun, wenn wir dir
 auf dem Bildschirm Bescheid geben.
 
 ### Warum kann ich nicht auf „Per IP hinzufügen“ klicken?
 
 Weil keiner deiner Agenten verbunden ist, und das steht auch unter dem Button.
-Hast du ihn noch nicht installiert, nutz **Installieren** in seiner Zeile; lief er
+Hast du ihn noch nicht installiert, folg der Anleitung für dein Gerät; lief er
 schon, prüf, ob der Rechner eingeschaltet ist und Internet hat.
 
 :::info 💡 Brauchst du Hilfe?
 Schreib uns über die [Kontaktseite](/contact) oder eröffne einen Thread in
-[unserem Discord](/help/soporte-por-discord). Wenn du uns sagst, welche Drucker du
+[unserem Discord](/help/soporte). Wenn du uns sagst, welche Drucker du
 hast, sagen wir dir genau, was du mit jedem tun musst.
 :::
 
@@ -291,7 +257,6 @@ Viel Freude damit, deine ganze Flotte im Blick zu haben, wo immer du bist.
 ## Verwandte Dokumentation
 
 - [Drucker verbinden](/help/conectar-impresoras): die zwei Wege und welcher zu dir passt
-- [Der lokale Agent](/help/el-agente-local): die vollständige Referenz
-- [Den Agenten ausrollen](/help/desplegar-el-agente): die technischen Details, falls du sie brauchst
+- [Der lokale Agent](/help/el-agente-local): die vollständige Referenz, mit allen Geräten, auf denen er läuft
 - [Verbindungsarten](/help/tipos-de-conexion): was jede Druckerfamilie kann
 - [Kompatible Drucker](/help/impresoras-compatibles): such hier dein Modell

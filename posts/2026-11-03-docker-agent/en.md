@@ -21,8 +21,8 @@ workshop that already runs **Docker**, that machine is all the agent needs.
 
 :::info 💡 Is your machine a Synology, QNAP, TrueNAS, Windows PC or Home Assistant?
 Then look at its own package first: it installs like any other app and links with
-one click, no manifest involved. You'll find all the options in
-[the local agent](/help/el-agente-local). Docker is for everything else.
+one click, no manifest involved. They're all listed in the
+[local network tutorial](/blog/connect-printers-local-network-agent). Docker is for everything else.
 :::
 
 ## What you need
@@ -39,7 +39,7 @@ it at 512 MB of memory, and the image runs on Intel/AMD and ARM alike.
 There, Docker runs inside a virtual machine that can't see your network, so
 printers aren't discovered on their own. The agent works just the same; you add
 each printer by its IP address instead. On Windows, the
-[Windows installer](/help/agente-en-windows) doesn't have this limitation.
+[Windows installer](/blog/install-bolloprint-agent-windows) doesn't have this limitation.
 :::
 
 ## 1. Create the agent in BolloPrint

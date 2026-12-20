@@ -167,4 +167,4 @@ Que disfrutes de tener tus impresoras a la vista, con tu TrueNAS haciendo de pue
 - [Agente en TrueNAS](/help/agente-en-truenas): la referencia completa, con lo que hacer si algo falla
 - [El agente local](/help/el-agente-local): qué es y qué impresoras conecta
 - [Impresoras por red local](/help/impresoras-por-red-local): dar de alta cada marca cuando el agente ya está en línea
-- [Agente en Docker](/help/agente-en-docker): si prefieres ponerlo en cualquier ordenador con Docker
+- [Docker: conecta todas tus impresoras 3D](/blog/install-bolloprint-agent-docker): si prefieres ponerlo en cualquier ordenador con Docker

@@ -2,10 +2,9 @@
 slug: install-bolloprint-agent-windows
 title: "Windows: connect all your 3D printers"
 description: "A workshop PC that's always on? Run the installer, link the agent, and connect your Bambu Lab, Prusa or Klipper printers over your local network, no cloud."
-date: 2026-11-03
-updated: 2026-11-03
+date: 2026-12-20
+updated: 2026-12-20
 tags: [tutorials]
-draft: true
 ---
 
 Most workshops already have one: the PC in the corner that runs the slicer,
@@ -67,12 +66,12 @@ Windows then asks whether the app may make changes to your device. Click
 **Yes**: the agent needs it to install itself as a service and to be allowed to
 find your printers on the network.
 
-:::warning No «Run anyway» button?
+:::warning No "Run anyway" button?
 Then your PC has **Smart App Control** turned on. It blocks unsigned programs
 and doesn't allow exceptions. We don't recommend turning it off. Put the agent
 on **another always-on device on the same network** instead (a NAS, a
-Raspberry Pi, another PC): the options are in
-[The local agent](/help/el-agente-local).
+Raspberry Pi, another PC): they're all listed in the
+[local network tutorial](/blog/connect-printers-local-network-agent).
 :::
 
 ## 3. Click through the installer

@@ -34,7 +34,7 @@ they work just the same.
 Pick yours. Each guide takes you through it step by step:
 
 - **[Windows PC](/blog/install-bolloprint-agent-windows)**: an installer, like any other program.
-- **[Synology](/help/agente-en-synology)**: a DSM package, from Package Center.
+- **[Synology](/blog/install-bolloprint-agent-synology)**: a DSM package, from Package Center.
 - **[QNAP](/help/agente-en-qnap)**: an App Center app.
 - **[TrueNAS](/help/agente-en-truenas)**: an app you install by pasting a YAML.
 - **[Home Assistant](/help/agente-en-home-assistant)**: a Home Assistant OS app.

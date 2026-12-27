@@ -2,10 +2,9 @@
 slug: install-bolloprint-agent-synology
 title: "Synology: conecta todas tus impresoras 3D"
 description: "Un paquete de DSM: lo instalas desde el Centro de paquetes y lo vinculas con un clic. Tus Bambu Lab, Prusa o Klipper, por tu red local y sin la nube."
-date: 2026-11-02
-updated: 2026-11-02
+date: 2026-12-27
+updated: 2026-12-27
 tags: [tutoriales]
-draft: true
 ---
 
 Si tienes una Synology en el taller, ya tienes dónde poner el agente de

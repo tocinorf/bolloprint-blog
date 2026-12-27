@@ -26,7 +26,7 @@ L'agent vit sur **n'importe quel ordinateur de l'atelier que vous n'éteignez pa
 Choisissez le vôtre. Chaque guide vous accompagne pas à pas :
 
 - **[PC Windows](/blog/install-bolloprint-agent-windows)** : un installateur, comme n'importe quel programme.
-- **[Synology](/help/agente-en-synology)** : un paquet DSM, depuis le Centre de paquets.
+- **[Synology](/blog/install-bolloprint-agent-synology)** : un paquet DSM, depuis le Centre de paquets.
 - **[QNAP](/help/agente-en-qnap)** : une application de l'App Center.
 - **[TrueNAS](/help/agente-en-truenas)** : une application qui s'installe en collant un YAML.
 - **[Home Assistant](/help/agente-en-home-assistant)** : une application de Home Assistant OS.

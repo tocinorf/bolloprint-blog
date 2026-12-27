@@ -2,10 +2,9 @@
 slug: install-bolloprint-agent-synology
 title: "Synology NAS: connect all your 3D printers"
 description: "A native DSM package: install it from Package Center, link it in one click. Your Bambu Lab, Prusa or Klipper printers over your local network, no cloud."
-date: 2026-11-02
-updated: 2026-11-02
+date: 2026-12-27
+updated: 2026-12-27
 tags: [tutorials]
-draft: true
 ---
 
 If you have a Synology in the workshop, you already have the right place for the

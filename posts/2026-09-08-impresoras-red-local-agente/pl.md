@@ -33,7 +33,7 @@ niemożliwe, dodajesz je ręcznie i działają tak samo.
 Wybierz swój. Każdy poradnik prowadzi krok po kroku:
 
 - **[Komputer z Windows](/blog/install-bolloprint-agent-windows)**: instalator, jak każdy inny program.
-- **[Synology](/help/agente-en-synology)**: pakiet DSM z Centrum pakietów.
+- **[Synology](/blog/install-bolloprint-agent-synology)**: pakiet DSM z Centrum pakietów.
 - **[QNAP](/help/agente-en-qnap)**: aplikacja z App Center.
 - **[TrueNAS](/help/agente-en-truenas)**: aplikacja, którą instalujesz, wklejając YAML.
 - **[Home Assistant](/help/agente-en-home-assistant)**: aplikacja Home Assistant OS.

@@ -33,7 +33,7 @@ a fungují stejně.
 Vyberte si ten svůj. Každý návod vás provede krok za krokem:
 
 - **[PC s Windows](/blog/install-bolloprint-agent-windows)**: instalátor jako u každého jiného programu.
-- **[Synology](/help/agente-en-synology)**: balíček DSM z Centra balíčků.
+- **[Synology](/blog/install-bolloprint-agent-synology)**: balíček DSM z Centra balíčků.
 - **[QNAP](/help/agente-en-qnap)**: aplikace z App Center.
 - **[TrueNAS](/help/agente-en-truenas)**: aplikace, kterou nainstalujete vložením YAML.
 - **[Home Assistant](/help/agente-en-home-assistant)**: aplikace pro Home Assistant OS.

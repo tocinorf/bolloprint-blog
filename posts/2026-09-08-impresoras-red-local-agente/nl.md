@@ -35,7 +35,7 @@ zelf. Lukt dat niet, dan voeg je ze met de hand toe en werken ze precies zo.
 Kies de jouwe. Elke handleiding neemt je stap voor stap mee:
 
 - **[Windows-pc](/blog/install-bolloprint-agent-windows)**: een installatieprogramma, zoals bij elk ander programma.
-- **[Synology](/help/agente-en-synology)**: een DSM-pakket uit het Package Center.
+- **[Synology](/blog/install-bolloprint-agent-synology)**: een DSM-pakket uit het Package Center.
 - **[QNAP](/help/agente-en-qnap)**: een app uit het App Center.
 - **[TrueNAS](/help/agente-en-truenas)**: een app die je installeert door een YAML te plakken.
 - **[Home Assistant](/help/agente-en-home-assistant)**: een app voor Home Assistant OS.

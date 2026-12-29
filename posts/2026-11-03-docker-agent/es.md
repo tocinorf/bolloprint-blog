@@ -2,10 +2,9 @@
 slug: install-bolloprint-agent-docker
 title: "Docker: conecta todas tus impresoras 3D"
 description: "En un NAS, un mini-PC o una Raspberry Pi con Docker: pega el docker-compose que te da BolloPrint y conecta tus Bambu Lab, Prusa o Klipper por tu red local."
-date: 2026-11-03
-updated: 2026-11-03
+date: 2026-12-29
+updated: 2026-12-29
 tags: [tutoriales]
-draft: true
 ---
 
 El **agente local** es el programa pequeño que habla con tus impresoras por tu

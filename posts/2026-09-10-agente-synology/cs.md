@@ -194,7 +194,7 @@ tiskáren znovu přidáte, vrátí se se svým číslem a svou historií.
 
 Pokud na vašem NAS už běží Container Manager a chcete mít všechno
 v kontejnerech, agent funguje i jako kontejner. Postup najdete v článku
-[Agent v Dockeru](/help/agente-en-docker). Pro většinu dílen je ale balíček
+[Agent v Dockeru](/blog/install-bolloprint-agent-docker). Pro většinu dílen je ale balíček
 jednodušší: je to aplikace DSM jako každá jiná a propojí se jedním kliknutím.
 
 Ať se vám líbí mít tiskárny stále na očích, se Synology jako prostředníkem.

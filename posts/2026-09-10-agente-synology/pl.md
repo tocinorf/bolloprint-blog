@@ -195,7 +195,7 @@ którąś z jego drukarek, wróci ona ze swoim numerem i swoją historią.
 
 Jeśli na twoim NAS-ie działa już Container Manager i wolisz trzymać wszystko
 w kontenerach, agent działa też jako kontener. Kroki znajdziesz w
-[Agent w Dockerze](/help/agente-en-docker). W większości warsztatów pakiet
+[Agent w Dockerze](/blog/install-bolloprint-agent-docker). W większości warsztatów pakiet
 jest prostszy: to aplikacja DSM jak każda inna, którą wiążesz jednym kliknięciem.
 
 Ciesz się drukarkami zawsze na oku, a Synology niech służy za most.

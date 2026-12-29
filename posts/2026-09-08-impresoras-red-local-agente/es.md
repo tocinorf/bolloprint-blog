@@ -36,7 +36,7 @@ Elige el tuyo. Cada guía te lleva paso a paso:
 - **[QNAP](/help/agente-en-qnap)**: una aplicación del App Center.
 - **[TrueNAS](/help/agente-en-truenas)**: una app que se instala pegando un YAML.
 - **[Home Assistant](/help/agente-en-home-assistant)**: una app de Home Assistant OS.
-- **[Docker](/help/agente-en-docker)**: en cualquier equipo con Docker o Portainer, como un mini-PC, una Raspberry Pi o un servidor.
+- **[Docker](/blog/install-bolloprint-agent-docker)**: en cualquier equipo con Docker o Portainer, como un mini-PC, una Raspberry Pi o un servidor.
 - **[Kubernetes](/help/agente-en-kubernetes)**: si ya tienes un clúster, k3s incluido.
 
 En los cinco primeros lo instalas como cualquier otra aplicación de tu equipo,

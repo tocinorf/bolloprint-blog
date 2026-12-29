@@ -193,7 +193,7 @@ again later, it comes back with its number and its history.
 
 If your NAS already runs Container Manager and you'd rather keep everything in
 containers, the agent also runs as a container. The steps are in
-[Agent on Docker](/help/agente-en-docker). For most workshops, the
+[Agent on Docker](/blog/install-bolloprint-agent-docker). For most workshops, the
 package is simpler: it's a DSM app like any other, and it's linked in one click.
 
 Enjoy having your printers in view, with your Synology as the bridge.

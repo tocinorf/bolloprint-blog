@@ -201,7 +201,7 @@ et son historique.
 
 Si votre NAS utilise déjà Container Manager et que vous préférez tout avoir dans
 des conteneurs, l'agent fonctionne aussi comme conteneur. Les étapes sont dans
-[Agent sur Docker](/help/agente-en-docker). Pour la plupart des ateliers, le
+[Agent sur Docker](/blog/install-bolloprint-agent-docker). Pour la plupart des ateliers, le
 paquet est plus simple : c'est une application DSM comme une autre, et elle
 s'associe en un clic.
 

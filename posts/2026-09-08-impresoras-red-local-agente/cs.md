@@ -37,7 +37,7 @@ Vyberte si ten svůj. Každý návod vás provede krok za krokem:
 - **[QNAP](/help/agente-en-qnap)**: aplikace z App Center.
 - **[TrueNAS](/help/agente-en-truenas)**: aplikace, kterou nainstalujete vložením YAML.
 - **[Home Assistant](/help/agente-en-home-assistant)**: aplikace pro Home Assistant OS.
-- **[Docker](/help/agente-en-docker)**: na jakémkoli počítači s Dockerem nebo Portainerem, třeba na mini-PC, Raspberry Pi nebo serveru.
+- **[Docker](/blog/install-bolloprint-agent-docker)**: na jakémkoli počítači s Dockerem nebo Portainerem, třeba na mini-PC, Raspberry Pi nebo serveru.
 - **[Kubernetes](/help/agente-en-kubernetes)**: pokud už máte cluster, včetně k3s.
 
 U prvních pěti ho nainstalujete jako jakoukoli jinou aplikaci svého zařízení,

@@ -36,7 +36,7 @@ Vyberte si ten svůj. Každý návod vás provede krok za krokem:
 - **[Synology](/blog/install-bolloprint-agent-synology)**: balíček DSM z Centra balíčků.
 - **[QNAP](/help/agente-en-qnap)**: aplikace z App Center.
 - **[TrueNAS](/help/agente-en-truenas)**: aplikace, kterou nainstalujete vložením YAML.
-- **[Home Assistant](/help/agente-en-home-assistant)**: aplikace pro Home Assistant OS.
+- **[Home Assistant](/blog/install-bolloprint-agent-home-assistant)**: aplikace pro Home Assistant OS.
 - **[Docker](/blog/install-bolloprint-agent-docker)**: na jakémkoli počítači s Dockerem nebo Portainerem, třeba na mini-PC, Raspberry Pi nebo serveru.
 - **[Kubernetes](/help/agente-en-kubernetes)**: pokud už máte cluster, včetně k3s.
 

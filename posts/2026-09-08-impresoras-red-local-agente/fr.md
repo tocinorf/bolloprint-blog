@@ -29,7 +29,7 @@ Choisissez le vôtre. Chaque guide vous accompagne pas à pas :
 - **[Synology](/blog/install-bolloprint-agent-synology)** : un paquet DSM, depuis le Centre de paquets.
 - **[QNAP](/help/agente-en-qnap)** : une application de l'App Center.
 - **[TrueNAS](/help/agente-en-truenas)** : une application qui s'installe en collant un YAML.
-- **[Home Assistant](/help/agente-en-home-assistant)** : une application de Home Assistant OS.
+- **[Home Assistant](/blog/install-bolloprint-agent-home-assistant)** : une application de Home Assistant OS.
 - **[Docker](/blog/install-bolloprint-agent-docker)** : sur n'importe quel ordinateur avec Docker ou Portainer, comme un mini-PC, un Raspberry Pi ou un serveur.
 - **[Kubernetes](/help/agente-en-kubernetes)** : si vous avez déjà un cluster, k3s compris.
 

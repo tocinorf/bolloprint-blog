@@ -2,10 +2,9 @@
 slug: install-bolloprint-agent-home-assistant
 title: "Home Assistant: connect all your 3D printers"
 description: "The agent as a Home Assistant OS app: add it with one button, link it, and connect your Bambu Lab, Prusa or Klipper over your local network, no cloud."
-date: 2026-11-03
-updated: 2026-11-03
+date: 2027-01-02
+updated: 2027-01-02
 tags: [tutorials]
-draft: true
 ---
 
 If there's a Home Assistant box humming away in your workshop, you've already

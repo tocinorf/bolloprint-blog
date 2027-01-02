@@ -2,10 +2,9 @@
 slug: install-bolloprint-agent-home-assistant
 title: "Home Assistant: conecta todas tus impresoras 3D"
 description: "El agente como app de Home Assistant OS: añádelo con un botón, vincúlalo y conecta tus Bambu Lab, Prusa o Klipper por tu red local, sin la nube."
-date: 2026-11-03
-updated: 2026-11-03
+date: 2027-01-02
+updated: 2027-01-02
 tags: [tutoriales]
-draft: true
 ---
 
 Si en tu taller hay un Home Assistant encendido día y noche, ya tienes resuelta
